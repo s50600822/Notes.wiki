@@ -1,0 +1,5 @@
+- do they scale differently
+- do they likely to evolve seperately or together
+- do you want to share the task impl with someone else, and confident your worker will fit other's needs, do you commit to support others with mantenance/feature of this worker. Think of a task like an API with input and output. Note that the mentioned condition is harder to meet if the worker purpose is to produce side effect. (1)
+- is the extra box worth the HTTP round trip, the extra objects and storages around this extra node in the graph everywhere the data is presented.
+- do the extra node in the workflow tell a more meaningful and relevant story to the person who inspect the workflow, for the majority of the time. Or would it rather confusing to them for exposing the implementation that has nothing to do.
