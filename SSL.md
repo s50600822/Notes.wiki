@@ -1,0 +1,16 @@
+SYS
+```
+```
+
+JAVA
+```
+bash-4.3# cat /etc/os-release
+NAME="Alpine Linux"
+ID=alpine
+VERSION_ID=3.4.6
+PRETTY_NAME="Alpine Linux v3.4"
+HOME_URL="http://alpinelinux.org"
+BUG_REPORT_URL="http://bugs.alpinelinux.org"
+
+keytool -list -v -keystore /opt/jdk/jre/lib/security/cacerts
+```
