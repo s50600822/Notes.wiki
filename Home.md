@@ -1,4 +1,7 @@
 Interesting:
 
 https://issues.apache.org/jira/browse/KAFKA-10335
+
+https://assets.confluent.io/m/14397e757459a58d/original/20200205-WP-Best_Practices_for_Developing_Apache_Kafka_Applications_on_Confluent_Cloud.pdf
+
 https://www.confluent.io/blog/how-choose-number-topics-partitions-kafka-cluster/
