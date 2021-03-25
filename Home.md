@@ -1,7 +1,3 @@
-Welcome to the Notes wiki!
+Interesting:
 
-K8
-Common container
-Bash
-Database
-Kafka
+https://issues.apache.org/jira/browse/KAFKA-10335
