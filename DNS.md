@@ -1,3 +1,12 @@
+/etc/resolv.conf
+
+
+check DNS Server
+```
+scutil --dns
+```
+
+
 look up mail exchange server
 
 
