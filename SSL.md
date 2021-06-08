@@ -14,4 +14,6 @@ HOME_URL="http://alpinelinux.org"
 BUG_REPORT_URL="http://bugs.alpinelinux.org"
 
 keytool -list -v -keystore /opt/jdk/jre/lib/security/cacerts
+
+#https://docs.oracle.com/javase/8/docs/api/java/net/doc-files/net-properties.html
 ```
