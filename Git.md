@@ -1,0 +1,15 @@
+```
+# Node
+npm-debug.log
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# WebStorm
+.idea/
+
+```
+git config --global core.excludesfile ~/.gitignore
