@@ -86,6 +86,7 @@ class BSService(webclientB: WebClient.Builder) {
 ```
 
 TLS 1.3
+![](https://kinsta.com/wp-content/uploads/2016/10/tls-1.3-handshake-performance-401x306.png)
 
 https://www.oracle.com/java/technologies/javase/8u261-relnotes.html
 
