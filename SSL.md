@@ -22,3 +22,64 @@ keytool -list -v -keystore /opt/jdk/jre/lib/security/cacerts
 
 #https://docs.oracle.com/javase/8/docs/api/java/net/doc-files/net-properties.html
 ```
+
+
+REACTIVE netty
+```kotlin
+package com.example.reactivewebclient
+
+import io.netty.channel.ChannelOption.CONNECT_TIMEOUT_MILLIS
+import io.netty.handler.timeout.ReadTimeoutHandler
+import io.netty.handler.timeout.WriteTimeoutHandler
+import mu.KotlinLogging
+import org.springframework.http.HttpMethod.GET
+import org.springframework.http.MediaType
+import org.springframework.http.client.reactive.ReactorClientHttpConnector
+import org.springframework.stereotype.Service
+import org.springframework.web.reactive.function.BodyInserters
+import org.springframework.web.reactive.function.client.WebClient
+import reactor.core.publisher.Mono
+import reactor.netty.http.client.HttpClient
+import java.time.Duration.ofMillis
+import java.util.concurrent.TimeUnit
+
+
+@Service
+class BSService(webclientB: WebClient.Builder) {
+    private val log = KotlinLogging.logger {}
+
+    lateinit var webClient: WebClient
+
+    init {
+        val httpClient: HttpClient = HttpClient.create()
+            .option(CONNECT_TIMEOUT_MILLIS, 5000)
+            .responseTimeout(ofMillis(5000))
+            .doOnConnected { conn ->
+                conn.addHandlerLast(ReadTimeoutHandler(5000, TimeUnit.MILLISECONDS))
+                    .addHandlerLast(WriteTimeoutHandler(5000, TimeUnit.MILLISECONDS))
+            }
+        //warm the fuck up
+        httpClient.warmup()
+
+        webClient = webclientB
+            .clientConnector(ReactorClientHttpConnector(httpClient))
+            .baseUrl("https://data.nsw.gov.au/data/api/3/action/datastore_search")
+            .build()
+        log.info { "webclient BUILT" }
+    }
+
+    fun get(): Mono<String> {
+        return webClient.method(GET)
+            .contentType(MediaType.APPLICATION_JSON)
+            .body(BodyInserters.fromValue("{\"resource_id\": \"2776dbb8-f807-4fb2-b1ed-184a6fc2c8aa\", \"limit\": 5, \"q\": \"jones\" }"))
+            .retrieve()
+            .bodyToMono(String::class.java)
+            .onErrorResume { handleErr(it) }
+    }
+
+    private fun handleErr(t:Throwable):Mono<String> {
+        log.error("MOTHERFUCVKER", t)
+        return Mono.just("BLEEP")
+    }
+}
+```
