@@ -92,3 +92,8 @@ https://www.oracle.com/java/technologies/javase/8u261-relnotes.html
 https://bugs.openjdk.java.net/browse/JDK-8248721
 
 https://github.com/netty/netty/commit/b1d3aad404a39143da7a86c121d60f35c0d21108
+
+Sample:
+openssl s_client -connect data.nsw.gov.au:443 -prexit #TLSv1.2 
+openssl s_client -connect okta.com:443 -prexit        #TLSv1.2
+openssl s_client -connect aalto.fi:443 -prexit        #TLSv1.3
