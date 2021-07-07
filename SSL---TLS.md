@@ -84,3 +84,7 @@ class BSService(webclientB: WebClient.Builder) {
     }
 }
 ```
+
+TLS 1.3
+https://www.oracle.com/java/technologies/javase/8u261-relnotes.html
+https://bugs.openjdk.java.net/browse/JDK-8248721
