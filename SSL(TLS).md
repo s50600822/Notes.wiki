@@ -60,7 +60,7 @@ class BSService(webclientB: WebClient.Builder) {
                     .addHandlerLast(WriteTimeoutHandler(5000, TimeUnit.MILLISECONDS))
             }
         //warm the fuck up
-        httpClient.warmup()
+        httpClient.warmup().subscribe()
 
         webClient = webclientB
             .clientConnector(ReactorClientHttpConnector(httpClient))
