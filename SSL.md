@@ -8,6 +8,7 @@ COST of TLS handshake
 curl -w "dns_resolution: %{time_namelookup}, tcp_established: %{time_connect}, ssl_handshake_done: %{time_appconnect}, TTFB: %{time_starttransfer}\n" -o /dev/null -s "https://sushi.herokuapp.com/"
 ```
 
+https://github.com/reactor/reactor-netty/pull/1455
 JAVA
 ```
 bash-4.3# cat /etc/os-release
