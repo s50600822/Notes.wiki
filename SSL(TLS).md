@@ -85,6 +85,10 @@ class BSService(webclientB: WebClient.Builder) {
 }
 ```
 
+https://github.com/benjaminknauer/spring-mvc-web-client-first-request-slow-demo
+
+
+
 TLS 1.3
 
 
