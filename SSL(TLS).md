@@ -104,3 +104,7 @@ Sample:
 openssl s_client -connect data.nsw.gov.au:443 -prexit #TLSv1.2 
 openssl s_client -connect okta.com:443 -prexit        #TLSv1.2
 openssl s_client -connect aalto.fi:443 -prexit        #TLSv1.3
+
+
+
+curl -w "dns_resolution: %{time_namelookup}, tcp_established: %{time_connect}, ssl_handshake_done: %{time_appconnect}, TTFB: %{time_starttransfer}\n" -o /dev/null -s "https://iag-nrma-silver-prd.okta.com/"
