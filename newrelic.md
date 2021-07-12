@@ -1,3 +1,36 @@
+SELECT count(*) FROM SpringBootSample WHERE metricName like 'reactor%' FACET metricName SINCE 1 week ago LIMIT MAX
+
+```
+METRIC NAME
+COUNT
+reactorNettyConnectionProviderTotalConnections
+49.9 k
+reactorNettyConnectionProviderActiveConnections
+49.9 k
+reactorNettyConnectionProviderIdleConnections
+49.9 k
+reactorNettyConnectionProviderPendingConnections
+49.9 k
+reactorNettyHttpClientDataSent
+3.8 k
+reactorNettyHttpClientDataReceived
+3.78 k
+reactorNettyHttpClientAddressResolver
+2.97 k
+reactorNettyHttpClientTlsHandshakeTime
+2.84 k
+reactorNettyBytebufAllocatorHeapArenas
+2.17 k
+reactorNettyBytebufAllocatorNormalCacheSize
+2.17 k
+reactorNettyBytebufAllocatorDirectArenas
+2.17 k
+reactorNettyBytebufAllocatorThreadlocalCaches
+2.17 k
+```
+
+
+
 https://docs.newrelic.com/docs/apis/rest-api-v2/basic-functions/api-overload-protection-handling-429-errors/
 
 
