@@ -1,3 +1,7 @@
+```
+SELECT max(value) from SpringBootSample where metricName='reactorNettyConnectionProviderTotalConnections' SINCE 1 days ago TIMESERIES 30 minutes
+
+```
 SELECT count(*) FROM SpringBootSample WHERE metricName like 'reactor%' FACET metricName SINCE 1 week ago LIMIT MAX
 SELECT * FROM SpringBootSample WHERE metricName = 'reactorNettyConnectionProviderTotalConnections'  SINCE 1 week ago
 
