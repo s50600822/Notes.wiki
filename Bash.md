@@ -1,3 +1,7 @@
+Find all file types under dir
+```
+find . -type f | perl -ne 'print $1 if m/\.([^.\/]+)$/' | sort -u
+```
 
 
 SED find and replace
