@@ -30,3 +30,18 @@
     </root>
 </configuration>
 ```
+
+
+LogstashEncoder
+```
+<configuration>
+    <appender name="stdout" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder class="net.logstash.logback.encoder.LogstashEncoder">
+            <customFields>{"commit" : "${git.commit.id}", "customer":"X", "appname":"Y", "environment":"dev"}</customFields>
+        </encoder>
+    </appender>
+    <root level="debug">
+        <appender-ref ref="stdout"/>
+    </root>
+</configuration>
+```
