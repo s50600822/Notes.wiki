@@ -21,7 +21,7 @@ val codeCoverageExclusions: Array<String> = arrayOf(
 )
 
 repositories {
-    maven(url = "https://maven.nexus3.auhoa.corp")
+    maven(url = "https://maven.nexus3.hoa...")
 }
 
 dependencies {
@@ -60,7 +60,6 @@ dependencies {
     implementation("io.github.microutils:kotlin-logging:$kotlinLoggingVersion")
     implementation("io.projectreactor.kotlin:reactor-kotlin-extensions:$reactorKotlinExtensionVersion")
     implementation("com.fasterxml.jackson.module:jackson-module-kotlin")
-    // Okta
     implementation("com.okta.jwt:okta-jwt-verifier:$oktaVersion")
     implementation("com.okta.jwt:okta-jwt-verifier-impl:$oktaVersion")
     implementation("io.jsonwebtoken:jjwt-api:$jjwtVersion")
