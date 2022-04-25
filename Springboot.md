@@ -7,7 +7,8 @@ https://gobyexample.com/environment-variables
 
 
 Netty Server metric
-`import org.springframework.boot.web.embedded.netty.NettyReactiveWebServerFactory
+`
+import org.springframework.boot.web.embedded.netty.NettyReactiveWebServerFactory
 import org.springframework.boot.web.embedded.netty.NettyServerCustomizer
 import org.springframework.boot.web.server.WebServerFactoryCustomizer
 import org.springframework.context.annotation.Bean
@@ -27,4 +28,5 @@ class NettyCustomizer : WebServerFactoryCustomizer<NettyReactiveWebServerFactory
             httpServer.metrics(true) { x -> x }
         })
     }
-}`
+}
+`
