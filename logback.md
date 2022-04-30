@@ -45,3 +45,41 @@ LogstashEncoder
     </root>
 </configuration>
 ```
+
+
+With timestamp
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <appender name="stdout_json" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder class="net.logstash.logback.encoder.LoggingEventCompositeJsonEncoder">
+            <providers>
+                <timestamp>
+                    <fieldName>time</fieldName>
+                    <!--
+                    net.logstash.logback.composite.AbstractFormattedTimestampJsonProvider
+                    -->
+                    <pattern>[UNIX_TIMESTAMP_AS_STRING]</pattern>
+                </timestamp>
+                <pattern>
+                    <omitEmptyFields>true</omitEmptyFields>
+                    <pattern>
+                        {
+                        "timestamp": "%date{ISO8601}",
+                        "logger": "%logger",
+                        "level": "%level",
+                        "thread": "%thread",
+                        "message": "%message",
+                        "traceId": "%mdc{traceId}",
+                        "spanId": "%mdc{spanId}"
+                        }
+                    </pattern>
+                </pattern>
+            </providers>
+        </encoder>    </appender>
+    <root level="info">
+        <appender-ref ref="stdout_json" />
+    </root>
+</configuration>
+```
