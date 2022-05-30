@@ -37,7 +37,6 @@ fun saveBin(keyPair: KeyPair){
     val outPl =  FileOutputStream(outFile + ".pub");
     outPl.write(keyPair.public.encoded);
     outPl.close();
-    println("Hello World!")
 }
 
 fun saveBase64(keyPair: KeyPair){
