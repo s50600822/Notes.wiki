@@ -108,3 +108,67 @@ openssl s_client -connect aalto.fi:443 -prexit        #TLSv1.3
 
 
 curl -w "dns_resolution: %{time_namelookup}, tcp_established: %{time_connect}, ssl_handshake_done: %{time_appconnect}, TTFB: %{time_starttransfer}\n" -o /dev/null -s "https://iag-nrma-silver-prd.okta.com/"
+
+
+
+MTLS client
+
+supposed
+```
+curl -vvv --cacert /Users/hoaphan/dev/code/springboot-tls/client.pem \
+    --key /Users/hoaphan/openssl/client-key1.pem \
+    --cert /Users/hoaphan/openssl/client-cert1.pem \
+    https://localhost:8080/actuator
+```
+
+now this in Kotlin:
+```
+kotlin
+
+    fun testMTLS() {
+        val sslContext: SslContext = sslContext()!!
+
+        val httpClient: HttpClient = HttpClient.create().secure {
+                sslSpec -> sslSpec.sslContext(sslContext)
+        }
+
+        val client = WebClient.builder()
+            .clientConnector(ReactorClientHttpConnector(httpClient))
+            .baseUrl("https://localhost:8080/actuator")
+            .build()
+        val res = client.get()
+            .retrieve()
+            .bodyToMono(String::class.java)
+        StepVerifier
+            .create(res)
+            .expectNext("""{"_links":{"self":{"href":"https://localhost:8080/actuator","templated":false},"health":{"href":"https://localhost:8080/actuator/health","templated":false},"health-path":{"href":"https://localhost:8080/actuator/health/{*path}","templated":true}}}""")
+            .expectComplete()
+            .verify()
+    }
+
+    private fun sslContext(): SslContext{
+        val clientSslKeyStorePassword = "changeit"
+        val clientSslTrustStorePassword:String = "changeit"
+
+        FileInputStream("/Users/hoaphan/dev/code/springboot-tls/client/cert.jks").use { keyStoreFileInputStream ->
+
+            FileInputStream("/Users/hoaphan/.sdkman/candidates/java/11.0.11.hs-adpt/lib/security/cacerts").use { trustStoreFileInputStream ->
+                val keyStore = KeyStore.getInstance("jks")
+                keyStore.load(keyStoreFileInputStream, clientSslKeyStorePassword.toCharArray())
+                val keyManagerFactory: KeyManagerFactory = KeyManagerFactory.getInstance("SunX509")
+                keyManagerFactory.init(keyStore, clientSslKeyStorePassword.toCharArray())
+
+                val trustStore = KeyStore.getInstance("jks")
+                trustStore.load(trustStoreFileInputStream, clientSslTrustStorePassword.toCharArray())
+                val trustManagerFactory: TrustManagerFactory = TrustManagerFactory.getInstance("SunX509")
+                trustManagerFactory.init(trustStore)
+
+                return SslContextBuilder
+                    .forClient()
+                    .keyManager(keyManagerFactory)
+                    .trustManager(trustManagerFactory)
+                    .build()
+            }
+        }
+    }
+```
