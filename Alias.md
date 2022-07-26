@@ -27,4 +27,8 @@ alias svc='k get svc'
 alias kgetYaml='k get -o yaml'
 alias kpfw='k port-forward'
 alias krestart='kubectl rollout restart deployment '
+
+alias subl="/Applications/Sublime\ Text.app/Contents/SharedSupport/bin/subl"
+alias sub=subl
+alias zshrc='sub ~/.zshrc'
 ```
