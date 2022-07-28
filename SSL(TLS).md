@@ -9,6 +9,12 @@ curl -w "dns_resolution: %{time_namelookup}, tcp_established: %{time_connect}, s
 ```
 
 JAVA
+
+
+https://docs.oracle.com/en/java/javase/11/security/java-secure-socket-extension-jsse-reference-guide.html#GUID-4D421910-C36D-40A2-8BA2-7D42CCBED3C6
+
+eg: -Djavax.net.debug=ssl,handshake,data,trustmanager
+
 ```
 bash-4.3# cat /etc/os-release
 NAME="Alpine Linux"
