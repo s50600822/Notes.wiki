@@ -9,7 +9,7 @@ curl -w "dns_resolution: %{time_namelookup}, tcp_established: %{time_connect}, s
 ```
 
 JAVA
-
+https://docs.oracle.com/cd/E24191_01/common/tutorials/authz_cert_attributes.html
 
 https://docs.oracle.com/en/java/javase/11/security/java-secure-socket-extension-jsse-reference-guide.html#GUID-4D421910-C36D-40A2-8BA2-7D42CCBED3C6
 
