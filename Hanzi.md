@@ -39,6 +39,6 @@
 ```
 不求英雄万世名
 但求知己同路行
-```
 (bất cầu anh hùng vạn thế danh
 đãn cầu tri kỉ đồng lộ hành)
+```
