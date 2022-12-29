@@ -1,4 +1,6 @@
 
+http://itre.cis.upenn.edu/~myl/languagelog/archives/002379.html
+
 ***
 
 
