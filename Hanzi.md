@@ -1,6 +1,6 @@
 
 http://itre.cis.upenn.edu/~myl/languagelog/archives/002379.html
-
+https://languagelog.ldc.upenn.edu/nll/?p=93
 ***
 
 
