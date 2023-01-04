@@ -41,6 +41,10 @@ https://languagelog.ldc.upenn.edu/nll/?p=93
 ```
 不求英雄万世名
 但求知己同路行
-(bất cầu anh hùng vạn thế danh
-đãn cầu tri kỉ đồng lộ hành)
+```
+
+###桃花庵歌
+```
+但愿老死花酒间，不愿鞠躬车马前
+车尘马足富者趣，酒盏花枝贫者缘
 ```
