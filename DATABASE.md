@@ -1,1 +1,2 @@
 https://arctype.com/blog/performance-difference-between-postgresql-and-mysql/
+https://kinsta.com/blog/postgresql-vs-mysql/#:~:text=MySQL%20is%20a%20purely%20relational,complex%20to%20work%20with%20PostgreSQL.
