@@ -1,0 +1,1 @@
+https://arctype.com/blog/performance-difference-between-postgresql-and-mysql/
