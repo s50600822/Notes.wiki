@@ -57,3 +57,5 @@ https://languagelog.ldc.upenn.edu/nll/?p=93
 
 Bullshit
 https://www.purpleculture.net/dictionary-details/?word=%E9%BE%96
+
+授受 shòushòu
