@@ -70,3 +70,7 @@ https://www.purpleculture.net/dictionary-details/?word=%E9%BE%96
 授受 shòushòu
 
 全权 quánquán
+
+意义 yìyì
+
+异议 yìyì
