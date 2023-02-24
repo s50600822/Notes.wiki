@@ -55,11 +55,16 @@ https://languagelog.ldc.upenn.edu/nll/?p=93
 ```
 
 
-Bullshit
+Bad design:
+
 https://www.purpleculture.net/dictionary-details/?word=%E9%BE%96
 
 
 秘密 mìmì
+
+世事 shìshì
+
+逝世 shìshì
 
 授受 shòushòu
 
