@@ -1,3 +1,7 @@
+### find where an exec is
+```
+(Get-Command SomeExec).Path
+```
 ### powershell profile script is at
 ```
 $PROFILE.CurrentUserAllHosts
