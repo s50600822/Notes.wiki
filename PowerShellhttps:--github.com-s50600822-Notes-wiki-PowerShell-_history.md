@@ -8,7 +8,7 @@ $PROFILE.CurrentUserAllHosts
 function cdy {
     Set-Location "Z:\dev\code\youtube-dl\"
 }
-``
+```
 
 Set Alias
 below is a bad example because the argument will not work
