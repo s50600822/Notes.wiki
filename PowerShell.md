@@ -10,10 +10,13 @@ function cdy {
 }
 ``
 
-Alias
+Set Alias
+below is a bad example because the argument will not work
 ```
-## note that arg won't work
+note that arg won't work
  Set-Alias -Name cdy -Value "cd Z:\dev\code\youtube-dl\"
-# To remove
+```
+Remove Alias
+```
 Remove-Item alias:cdy
 ```
