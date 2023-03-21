@@ -8,6 +8,14 @@ $PROFILE.CurrentUserAllHosts
 function cdy {
     Set-Location "Z:\dev\code\youtube-dl\"
 }
+
+function ydl {
+  param (
+    [string] $url
+  )
+
+  python3 -m youtube_dl $url
+}
 ```
 
 Set Alias
