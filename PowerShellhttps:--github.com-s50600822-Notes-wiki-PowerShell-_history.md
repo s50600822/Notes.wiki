@@ -16,6 +16,21 @@ function ydl {
 
   python3 -m youtube_dl $url
 }
+
+function flatten {
+    param (
+      [string] $Path
+    )
+  
+    Get-ChildItem $Path -Directory | ForEach-Object {
+      $ChildCount = (Get-ChildItem $_.FullName | Measure-Object).Count
+      if ($ChildCount -eq 1) {
+        $Child = Get-ChildItem $_.FullName
+        Move-Item $Child.FullName $_.Parent.FullName
+        Remove-Item $_.FullName
+      }
+    }
+  }
 ```
 
 Set Alias
