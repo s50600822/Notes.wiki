@@ -14,3 +14,4 @@ then
 ```
 this.handleClick = this.handleClick.bind(this);
 ```
+https://forum.freecodecamp.org/t/what-does-this-handleclick-this-handleclick-bind-this-exactly-do/377737/2
