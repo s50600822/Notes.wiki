@@ -1,4 +1,4 @@
-Reactjs# 
+# Reactjs 
 ```class Button extends React.Component{
 
   constructor(props) {
@@ -8,3 +8,8 @@ Reactjs#
 
   handleClick() {...}
 }```
+
+
+```
+this.handleClick = this.handleClick.bind(this);
+```
