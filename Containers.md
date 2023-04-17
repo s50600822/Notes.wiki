@@ -27,6 +27,7 @@ ifconfig -a
 
 apt-get install iptables
 #simulate firewall dropping
+iptables -A OUTPUT -p tcp --dport 443 -d services.gradle.org  -j DROP
 iptables -A OUTPUT -p tcp --dport 443 -d github.com -j DROP
 
 iptables -A OUTPUT -p tcp --dport 443 -d github.com -m string --string "/s50600822/conductor/tree/main" --algo bm -j DROP
