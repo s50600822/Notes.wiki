@@ -11,3 +11,11 @@ ANSI_COLOR="0;33"
 CPE_NAME="cpe:2.3:o:amazon:amazon_linux:2"
 HOME_URL="https://amazonlinux.com/"
 ```
+
+
+JDK Secured
+```
+eclipse-temurin:11-jdk-focal
+apt-get update && apt-get install -y net-tools
+ifconfig -a
+```
