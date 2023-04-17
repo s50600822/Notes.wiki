@@ -25,7 +25,8 @@ docker run -it  --privileged --cap-drop=ALL --cap-add=NET_BIND_SERVICE --cap-add
 apt-get update && apt-get install -y net-tools
 ifconfig -a
 
-apt-get install iptables
+apt-get install -y iptables
+
 #simulate firewall dropping
 iptables -A OUTPUT -p tcp --dport 443 -d services.gradle.org  -j DROP
 iptables -A OUTPUT -p tcp --dport 443 -d github.com -j DROP
