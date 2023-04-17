@@ -46,3 +46,11 @@ Remove Alias
 ```
 Remove-Item alias:cdy
 ```
+
+
+DNS
+```
+$domain = "services.gradle.org"
+$ip = Resolve-DnsName $domain | Where-Object {$_.IPAddress -ne $null} | Select-Object -First 1 -ExpandProperty IPAddress
+Write-Host "Resolved $domain to IP address: $ip"
+```
