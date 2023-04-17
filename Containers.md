@@ -16,6 +16,12 @@ HOME_URL="https://amazonlinux.com/"
 JDK Secured
 ```
 eclipse-temurin:11-jdk-focal
+```
+
+To fuck with the network
+```
+docker run -it  --privileged --cap-drop=ALL --cap-add=NET_BIND_SERVICE --cap-add=NET_ADMIN eclipse-temurin:11-jdk-focal bash
+
 apt-get update && apt-get install -y net-tools
 ifconfig -a
 
@@ -24,4 +30,5 @@ apt-get install iptables
 iptables -A OUTPUT -p tcp --dport 443 -d github.com -j DROP
 
 iptables -A OUTPUT -p tcp --dport 443 -d github.com -m string --string "/s50600822/conductor/tree/main" --algo bm -j DROP
+
 ```
