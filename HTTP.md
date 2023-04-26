@@ -21,4 +21,9 @@ When the request is made over a slow connection, such as a mobile network.
 When the request is made to a server that does not support HTTP/2.
 In general, HTTP/2 is the better choice for most web traffic. However, there are some cases where HTTP/1.1 can be a better option. If you are not sure which protocol to use, you can test both protocols and see which one provides better performance for your specific needs.
 ```
+
+#http1 vs http3
+https://github.com/reactor/reactor-netty/issues/2151
+
+
 https://aws.amazon.com/about-aws/whats-new/2022/08/amazon-cloudfront-supports-http-3-quic/
