@@ -179,6 +179,7 @@ spec:
 
 <details>
   <summary>Expand 2</summary>
+
 ```
 apiVersion: apiextensions.k8s.io/v1
 kind: CustomResourceDefinition
