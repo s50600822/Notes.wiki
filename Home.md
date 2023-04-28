@@ -1,6 +1,3 @@
-## List of Pages
-{{dir}}
-
 
 Interesting:
 
