@@ -175,3 +175,13 @@ spec:
 ```
 
 </details>
+
+
+<details id="expand2">
+  <summary>Expand 2</summary>
+  <p>Content 2</p>
+  <details>
+    <summary>Sub-Expand 2-1</summary>
+    <p>Sub-content 2-1</p>
+  </details>
+</details>
