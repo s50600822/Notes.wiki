@@ -4,7 +4,7 @@
 
 
 <details>
-<summary>AWS Load Balancer Controller</summary>
+<summary>AWS Load Balancer Controller - IngressClassParams</summary>
 
 ```
 apiVersion: apiextensions.k8s.io/v1
@@ -178,7 +178,7 @@ spec:
 
 
 <details>
-  <summary>Expand 2</summary>
+  <summary>AWS Load Balancer Controller - TargetGroupBinding</summary>
 
 ```
 apiVersion: apiextensions.k8s.io/v1
