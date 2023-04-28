@@ -77,3 +77,27 @@ function Get-H264Mp4Files {
     $h264Files | Sort-Object -Property Length
 }  
 ```
+
+ToH265Mp4
+```
+function Convert-ToH265Mp4 {
+    param(
+        [Parameter(Mandatory=$true, Position=0)]
+        [ValidateScript({ Test-Path $_ -PathType Leaf })]
+        [string]$SourceFile
+    )
+
+    $SourceFileNoExt = [IO.Path]::GetFileNameWithoutExtension($SourceFile)
+    $OutputFile = "$SourceFileNoExt-h265.mp4"
+
+    $Cmd = "ffmpeg.exe -i `"$SourceFile`" -c:v libx265 -crf 28 -preset medium -c:a copy `"$OutputFile`""
+    & $Cmd
+
+    if (Test-Path $OutputFile) {
+        Write-Host "File converted successfully. Output file: $OutputFile"
+    }
+    else {
+        Write-Host "Failed to convert file."
+    }
+}
+```
