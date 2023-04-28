@@ -54,3 +54,26 @@ $domain = "services.gradle.org"
 $ip = Resolve-DnsName $domain | Where-Object {$_.IPAddress -ne $null} | Select-Object -First 1 -ExpandProperty IPAddress
 Write-Host "Resolved $domain to IP address: $ip"
 ```
+
+
+get all H264
+```
+function Get-H264Mp4Files {
+    # Get all MP4 files in current directory and subdirectories
+    $files = Get-ChildItem -Path . -Recurse -Include *.mp4
+
+    # Loop through each file and check if it has H264 codec
+    $h264Files = foreach ($file in $files) {
+        # Use ffprobe to detect codec of the video stream
+        $codec = & ffprobe.exe -v error -select_streams v:0 -show_entries stream=codec_name -of default=noprint_wrappers=1:nokey=1 $file.FullName
+
+        # If codec is H264, output the file object
+        if ($codec -eq 'h264') {
+            $file
+        }
+    }
+
+    # Sort files by size
+    $h264Files | Sort-Object -Property Length
+}  
+```
