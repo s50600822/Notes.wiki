@@ -577,3 +577,5 @@ spec:
       status: {}
 ```
 </details>
+
+https://repost.aws/knowledge-center/eks-troubleshoot-sdk-workload
