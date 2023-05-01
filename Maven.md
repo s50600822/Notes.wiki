@@ -1,10 +1,15 @@
-PURGE
+##PURGE
 ```
 mvn dependency:purge-local-repository
 ```
 
+##LOGGING LEVEL
+```
+export MAVEN_OPTS="-Dorg.slf4j.simpleLogger.log.org.apache.maven.plugin.compiler=DEBUG -Dorg.slf4j.simpleLogger.defaultLogLevel=INFO"
+```
 
-JIB
+
+##JIB
 
 ```
      <plugin>
