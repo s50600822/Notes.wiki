@@ -9,6 +9,9 @@ https://github.com/swagger-api/swagger-codegen
 
 https://github.com/swagger-api/swagger-codegen/issues/11812
 
+
+## FUED
+swagger-codegen-maven-plugin vs openapi-generator-maven-plugin
 https://openapi-generator.tech/docs/swagger-codegen-migration/
 
 
