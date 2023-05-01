@@ -1,3 +1,8 @@
+## Online Editor
+https://editor-next.swagger.io/
+
+
+
 https://github.com/OpenAPITools/openapi-generator/blob/master/docs/qna.md
 
 https://github.com/swagger-api/swagger-codegen
@@ -7,7 +12,9 @@ https://github.com/swagger-api/swagger-codegen/issues/11812
 https://openapi-generator.tech/docs/swagger-codegen-migration/
 
 
-isssue:
+## isssue:
+
+### JDK 8 and above
 ```
 ➜  swagger-codegen git:(master) cd samples/server/petstore/spring-mvc
 ➜  spring-mvc git:(master) mvn clean package
@@ -116,7 +123,7 @@ isssue:
 [ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
 ```
 
-explain
+### explain
 ```
 javax.xml.bind.annotation was included in JDK 6 and JDK 7 as part of the Java API for XML Web Services (JAX-WS) and Java Architecture for XML Binding (JAXB) frameworks. However, starting from JDK 9, these APIs are no longer included in the JDK by default, and must be added as dependencies if needed.
 
