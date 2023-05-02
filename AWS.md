@@ -13,3 +13,6 @@ https://docs.aws.amazon.com/lambda/latest/dg/with-kinesis.html
 https://medium.com/flo-health/kinesis-vs-kafka-6709c968813 (there's no mention where this kafka is)
 https://github.com/thomas-schreiter/ingestion_benchmark
 
+## Attack
+
+https://docs.aws.amazon.com/pdfs/whitepapers/latest/aws-best-practices-ddos-resiliency/aws-best-practices-ddos-resiliency.pdf
