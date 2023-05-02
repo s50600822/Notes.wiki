@@ -2,7 +2,7 @@ https://d1.awsstatic.com/training-and-certification/docs-sa-assoc/AWS-Certified-
 
 
 ## Kinesis
-
+https://github.com/aws-samples/amazon-kinesis-data-analytics-flink-benchmarking-utility
 https://docs.aws.amazon.com/firehose/latest/dev/data-transformation.html
 https://docs.aws.amazon.com/lambda/latest/dg/with-kinesis.html
 ...Kinesis **pushes **records to Lambda over HTTP/2.... 
