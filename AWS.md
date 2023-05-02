@@ -7,3 +7,7 @@ https://docs.aws.amazon.com/firehose/latest/dev/data-transformation.html
 https://docs.aws.amazon.com/lambda/latest/dg/with-kinesis.html
 ...Kinesis **pushes **records to Lambda over HTTP/2.... 
 ![Screenshot 2023-05-03 035812](https://user-images.githubusercontent.com/5586453/235746805-68035e15-d507-4317-958b-9208163a7250.png)
+
+
+## VS Kafka
+https://medium.com/flo-health/kinesis-vs-kafka-6709c968813 (there's no mention where this kafka is)
