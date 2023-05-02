@@ -11,3 +11,5 @@ https://docs.aws.amazon.com/lambda/latest/dg/with-kinesis.html
 
 ## VS Kafka
 https://medium.com/flo-health/kinesis-vs-kafka-6709c968813 (there's no mention where this kafka is)
+https://github.com/thomas-schreiter/ingestion_benchmark
+
