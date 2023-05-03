@@ -4,6 +4,9 @@ https://d1.awsstatic.com/training-and-certification/docs-sa-assoc/AWS-Certified-
 ## ENI
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/scenarios-enis.html
 
+## *Gateway
+https://www.linkedin.com/pulse/saa-takeaways-where-use-different-gateways-when-connecting-alex-chang/
+
 ## Kinesis
 https://github.com/aws-samples/amazon-kinesis-data-analytics-flink-benchmarking-utility
 https://docs.aws.amazon.com/firehose/latest/dev/data-transformation.html
