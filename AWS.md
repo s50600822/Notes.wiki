@@ -5,7 +5,7 @@ https://d1.awsstatic.com/training-and-certification/docs-sa-assoc/AWS-Certified-
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/scenarios-enis.html
 
 ## EVENT BRIDGE
-https://docs.aws.amazon.com/acm/latest/userguide/supported-events.html - SSL RENEWAL REMINDER
+https://docs.aws.amazon.com/acm/latest/userguide/supported-events.html - TARGET ACM - SSL RENEWAL REMINDER
 
 ## *Gateway
 https://www.linkedin.com/pulse/saa-takeaways-where-use-different-gateways-when-connecting-alex-chang/
