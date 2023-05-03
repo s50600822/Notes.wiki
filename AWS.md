@@ -6,6 +6,7 @@ https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/scenarios-enis.html
 
 ## *Gateway
 https://www.linkedin.com/pulse/saa-takeaways-where-use-different-gateways-when-connecting-alex-chang/
+https://repost.aws/knowledge-center/transit-gateway-migrate-vpn
 
 ## Kinesis
 https://github.com/aws-samples/amazon-kinesis-data-analytics-flink-benchmarking-utility
