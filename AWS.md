@@ -4,6 +4,9 @@ https://d1.awsstatic.com/training-and-certification/docs-sa-assoc/AWS-Certified-
 ## ENI
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/scenarios-enis.html
 
+## EVENT BRIDGE
+https://docs.aws.amazon.com/acm/latest/userguide/supported-events.html - SSL RENEWAL REMINDER
+
 ## *Gateway
 https://www.linkedin.com/pulse/saa-takeaways-where-use-different-gateways-when-connecting-alex-chang/
 https://repost.aws/knowledge-center/transit-gateway-migrate-vpn
