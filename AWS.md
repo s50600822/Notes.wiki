@@ -1,6 +1,9 @@
 https://d1.awsstatic.com/training-and-certification/docs-sa-assoc/AWS-Certified-Solutions-Architect-Associate_Exam-Guide.pdf
 
 
+## ENI
+https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/scenarios-enis.html
+
 ## Kinesis
 https://github.com/aws-samples/amazon-kinesis-data-analytics-flink-benchmarking-utility
 https://docs.aws.amazon.com/firehose/latest/dev/data-transformation.html
@@ -9,10 +12,10 @@ https://docs.aws.amazon.com/lambda/latest/dg/with-kinesis.html
 ![Screenshot 2023-05-03 035812](https://user-images.githubusercontent.com/5586453/235746805-68035e15-d507-4317-958b-9208163a7250.png)
 
 
-## VS Kafka
+### VS Kafka
 https://medium.com/flo-health/kinesis-vs-kafka-6709c968813 (there's no mention where this kafka is)
 https://github.com/thomas-schreiter/ingestion_benchmark
 
-## Attack
+## Security
 
 https://docs.aws.amazon.com/pdfs/whitepapers/latest/aws-best-practices-ddos-resiliency/aws-best-practices-ddos-resiliency.pdf
