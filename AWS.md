@@ -1,5 +1,8 @@
 https://d1.awsstatic.com/training-and-certification/docs-sa-assoc/AWS-Certified-Solutions-Architect-Associate_Exam-Guide.pdf
 
+## DIRECT CONNECT 
+### DIRECT CONNECT GATEWAY
+https://www.youtube.com/watch?v=X_4ekgRc4C8
 
 ## ENI
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/scenarios-enis.html
