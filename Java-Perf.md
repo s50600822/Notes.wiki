@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/103564/the-performance-impact-of-using-instanceof-in-java?rq=2
