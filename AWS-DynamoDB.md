@@ -1,1 +1,3 @@
 https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/backuprestore_HowItWorksAWS.html
+
+![Use-a-single-table-design-to-provide-materialized-joins-in-Amazon-DynamoDB](https://user-images.githubusercontent.com/5586453/236648886-fef96b24-2edb-4e31-9282-8c3fe230580d.png)
