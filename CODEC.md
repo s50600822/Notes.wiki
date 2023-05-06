@@ -16,3 +16,39 @@ ffmpeg -i input.mp4 -c:v libx265 -crf 28 -preset medium -c:a copy output.mp4
 https://blog.wirelessmoves.com/2020/10/ffmpeg-and-those-16-cpu-cores-for-video-encoding.html
 
 https://mediaarea.net/en/MediaInfo/Download
+
+
+```
+use std::process::Command;
+
+fn check_video_codec(file_path: &str) {
+    let ffprobe_path = "Z:\\ffmpeg\\bin\\ffprobe.exe"; // Replace with the actual path to ffprobe.exe
+
+    let command = format!(
+        "{} -v error -select_streams v:0 -show_entries stream=codec_name -of default=nokey=1:noprint_wrappers=1 {}",
+        ffprobe_path, file_path
+    );
+    println!("command: {}", command);
+    let output = Command::new("sh").arg("-c").arg(&command).output();
+
+    match output {
+        Ok(output) => {
+            if output.status.success() {
+                let codec = String::from_utf8_lossy(&output.stdout).trim().to_string();
+                println!("Codec: {}", codec);
+            } else {
+                let error_message = String::from_utf8_lossy(&output.stderr).trim().to_string();
+                eprintln!("Error executing command: {}", error_message);
+            }
+        }
+        Err(error) => {
+            eprintln!("Error executing command: {}", error);
+        }
+    }
+}
+
+fn main() {
+    let file_path = "D:\\LONG\\test.mp4";
+    check_video_codec(file_path);
+}
+```
