@@ -9,6 +9,7 @@ https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/scenarios-enis.html
 
 ## EVENT BRIDGE
 https://docs.aws.amazon.com/acm/latest/userguide/supported-events.html - TARGET ACM - SSL RENEWAL REMINDER
+https://aws.amazon.com/blogs/security/how-to-monitor-expirations-of-imported-certificates-in-aws-certificate-manager-acm/
 
 ## *Gateway
 https://www.linkedin.com/pulse/saa-takeaways-where-use-different-gateways-when-connecting-alex-chang/
