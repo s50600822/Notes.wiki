@@ -26,7 +26,7 @@ https://docs.aws.amazon.com/lambda/latest/dg/with-kinesis.html
 https://medium.com/flo-health/kinesis-vs-kafka-6709c968813 (there's no mention where this kafka is)
 https://github.com/thomas-schreiter/ingestion_benchmark
 
-##RDS
+## RDS
 https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.MultiAZSingleStandby.html
 
 ## Security
