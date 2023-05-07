@@ -1,14 +1,14 @@
-SYS
+## PKING TOOL
 ```
 openssl s_client -connect  google.com:443
 ```
 
-COST of TLS handshake
+### COST of TLS handshake
 ```bash
 curl -w "dns_resolution: %{time_namelookup}, tcp_established: %{time_connect}, ssl_handshake_done: %{time_appconnect}, TTFB: %{time_starttransfer}\n" -o /dev/null -s "https://sushi.herokuapp.com/"
 ```
 
-JAVA
+### JAVA
 https://docs.oracle.com/cd/E24191_01/common/tutorials/authz_cert_attributes.html
 
 https://docs.oracle.com/en/java/javase/11/security/java-secure-socket-extension-jsse-reference-guide.html#GUID-4D421910-C36D-40A2-8BA2-7D42CCBED3C6
@@ -30,7 +30,7 @@ keytool -list -v -keystore /opt/jdk/jre/lib/security/cacerts
 ```
 
 
-REACTIVE netty
+### REACTIVE netty
 ```kotlin
 package com.example.reactivewebclient
 
@@ -95,7 +95,7 @@ https://github.com/benjaminknauer/spring-mvc-web-client-first-request-slow-demo
 
 
 
-TLS 1.3
+## TLS 1.3
 
 
 ![Perf](https://kinsta.com/wp-content/uploads/2016/10/tls-1.3-handshake-performance-401x306.png)
@@ -178,3 +178,5 @@ kotlin
         }
     }
 ```
+## Mis
+https://www.cloudflare.com/en-au/learning/ssl/what-is-sni/
