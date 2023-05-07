@@ -3,6 +3,17 @@ http://itre.cis.upenn.edu/~myl/languagelog/archives/002379.html
 https://languagelog.ldc.upenn.edu/nll/?p=93
 ***
 
+### 對酒
+```
+趺坐閒窗醉眼開，
+落花無數下蒼苔。
+生前不盡樽中酒，
+死後誰澆墓上杯。
+春色漸遷黃鳥去，
+年光暗逐白頭來。
+百期但得終朝醉，
+世事浮雲真可哀。
+```
 
 ### 無題
 ```
