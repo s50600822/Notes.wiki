@@ -33,6 +33,7 @@ https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/PostgreSQL-Lambda.html#Po
 https://www.linkedin.com/pulse/amazon-postgres-rds-integration-aws-lambda-match-made-anu-lyng/
 
 ## S3
+https://docs.aws.amazon.com/AmazonS3/latest/userguide/PresignedUrlUploadObject.html
 AWS S3 Presigned URL Upload Tutorial in Python
 https://www.youtube.com/watch?v=1D9ggTJ9Ejc
 
