@@ -29,6 +29,8 @@ https://github.com/thomas-schreiter/ingestion_benchmark
 
 ## RDS
 https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.MultiAZSingleStandby.html
+https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/PostgreSQL-Lambda.html#PostgreSQL-Lambda-invoke
+https://www.linkedin.com/pulse/amazon-postgres-rds-integration-aws-lambda-match-made-anu-lyng/
 
 ## Security
 
