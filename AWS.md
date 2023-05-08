@@ -32,6 +32,10 @@ https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.MultiAZSingleSta
 https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/PostgreSQL-Lambda.html#PostgreSQL-Lambda-invoke
 https://www.linkedin.com/pulse/amazon-postgres-rds-integration-aws-lambda-match-made-anu-lyng/
 
+## S3
+AWS S3 Presigned URL Upload Tutorial in Python
+https://www.youtube.com/watch?v=1D9ggTJ9Ejc
+
 ## Security
 
 https://docs.aws.amazon.com/pdfs/whitepapers/latest/aws-best-practices-ddos-resiliency/aws-best-practices-ddos-resiliency.pdf
