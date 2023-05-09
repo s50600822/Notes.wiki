@@ -44,3 +44,6 @@ https://www.youtube.com/watch?v=1D9ggTJ9Ejc
 ## Security
 
 https://docs.aws.amazon.com/pdfs/whitepapers/latest/aws-best-practices-ddos-resiliency/aws-best-practices-ddos-resiliency.pdf
+
+## WAF
+https://aws.amazon.com/blogs/security/centrally-manage-aws-waf-api-v2-and-aws-managed-rules-at-scale-with-firewall-manager/
