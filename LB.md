@@ -32,6 +32,7 @@ This algorithm sends requests to the server with the fastest response time.
 
 ## Weighted round robin: 
 This algorithm is similar to round-robin, but it allows you to assign weights to each server. This means that you can prioritize certain servers over others.
+
 ```
 def weighted_round_robin(servers, weights):
   """Weighted round robin load balancer.
