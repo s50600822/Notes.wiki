@@ -3,6 +3,7 @@
 AWS Service | GCP Counterpart
 -- | --
 Amazon Elastic Compute Cloud (EC2) | Google Compute Engine (GCE)
+Amazon DynamoDB | Google Cloud Firestore
 Amazon Simple Storage Service (S3) | Google Cloud Storage (GCS)
 Amazon Relational Database Service (RDS) | Google Cloud SQL
 Amazon Elastic Load Balancing (ELB) | Google Cloud Load Balancing
