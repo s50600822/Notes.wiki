@@ -8,6 +8,7 @@
 ```
 var x = NaN;
 console.log(x === x); // false
+//To check if a value is NaN, you can use the isNaN() function.
 ```
 ---
 
