@@ -2,6 +2,7 @@
 
 AWS Service | GCP Counterpart
 -- | --
+Amazon API Gateway | Google Cloud Endpoints
 Amazon Elastic Compute Cloud (EC2) | Google Compute Engine (GCE)
 Amazon DynamoDB | Google Cloud Firestore
 Amazon Simple Storage Service (S3) | Google Cloud Storage (GCS)
