@@ -32,6 +32,30 @@ This algorithm sends requests to the server with the fastest response time.
 
 ## Weighted round robin: 
 This algorithm is similar to round-robin, but it allows you to assign weights to each server. This means that you can prioritize certain servers over others.
+```
+def weighted_round_robin(servers, weights):
+  """Weighted round robin load balancer.
+
+  Args:
+    servers: A list of servers.
+    weights: A list of weights, one for each server.
+
+  Returns:
+    The next server in the weighted round robin rotation.
+  """
+
+  total_weight = sum(weights)
+  current_weight = 0
+  while True:
+    try:
+      server_index = current_weight // total_weight
+      return servers[server_index]
+    except IndexError:
+      current_weight = 0
+    else:
+      current_weight += weights[server_index]
+```
+
 
 ## Hashing: 
 This algorithm distributes requests based on a hash of the request data. This can be useful for ensuring that requests are distributed evenly across servers, even if the number of servers changes.
