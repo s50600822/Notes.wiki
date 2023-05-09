@@ -1,5 +1,6 @@
 # Algo
 Round robin: This is the simplest and most common load balancing algorithm. It simply distributes requests evenly across all available servers.
+
 ```
 def round_robin(servers):
   """Round robin load balancer.
