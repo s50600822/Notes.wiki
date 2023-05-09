@@ -12,6 +12,5 @@ console.log(x === x); // false
 ---
 
 ```
-null == undefined
-
+In set theory, the empty set is a subset of every set. This means that the empty set is even a subset of itself!
 ```
