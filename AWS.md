@@ -4,6 +4,10 @@ https://d1.awsstatic.com/training-and-certification/docs-sa-assoc/AWS-Certified-
 ### DIRECT CONNECT GATEWAY
 https://www.youtube.com/watch?v=X_4ekgRc4C8
 
+## EKS
+https://aws.amazon.com/blogs/compute/cost-optimization-and-resilience-eks-with-spot-instances/
+https://docs.aws.amazon.com/eks/latest/userguide/iam-roles-for-service-accounts.html
+
 ## ENI
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/scenarios-enis.html
 
