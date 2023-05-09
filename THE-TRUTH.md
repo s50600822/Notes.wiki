@@ -14,3 +14,9 @@ console.log(x === x); // false
 ```
 In set theory, the empty set is a subset of every set. This means that the empty set is even a subset of itself!
 ```
+
+---
+
+```
+In logic, the statement "This statement is false" is a paradox. If it is true, then it is false, and if it is false, then it is true.
+```
