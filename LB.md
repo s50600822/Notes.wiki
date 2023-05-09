@@ -35,26 +35,33 @@ This algorithm is similar to round-robin, but it allows you to assign weights to
 
 ```
 def weighted_round_robin(servers, weights):
-  """Weighted round robin load balancer.
+    """Weighted round robin load balancer.
 
-  Args:
-    servers: A list of servers.
-    weights: A list of weights, one for each server.
+    Args:
+        servers: A list of servers.
+        weights: A list of weights, one for each server.
 
-  Returns:
-    The next server in the weighted round robin rotation.
-  """
+    Returns:
+        The next server in the weighted round robin rotation.
+    """
 
-  total_weight = sum(weights)
-  current_weight = 0
-  while True:
-    try:
-      server_index = current_weight // total_weight
-      return servers[server_index]
-    except IndexError:
-      current_weight = 0
-    else:
-      current_weight += weights[server_index]
+    total_weight = sum(weights)
+    current_weight = 0
+
+    while True:
+        server_index = current_weight // total_weight
+        yield servers[server_index]
+        current_weight += weights[server_index]
+
+
+servers = ['Server 1', 'Server 2', 'Server 3']
+weights = [1, 2, 3]
+
+load_balancer = weighted_round_robin(servers, weights)
+
+for _ in range(10):
+    next_server = next(load_balancer)
+    print(next_server)  
 ```
 
 
