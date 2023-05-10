@@ -22,6 +22,14 @@ C. The instance will receive the same private IP address.
 D. The instance will be unable to reach other instances in its subnet.
 ```
 
+## p140
+```
+16. Which VPC resource performs network address translation?
+A. Internet gateway
+B. Route table
+C. EIP
+D. ENI
+```
 
 ## p380
 ```
