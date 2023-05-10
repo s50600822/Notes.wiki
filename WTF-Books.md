@@ -13,9 +13,11 @@ D. ec2.eu-west-1.amazonaws.com
 ```
 
 
-## p378
+## p380
 ```
-A, B, D. Ports and source and destinations addresses are considered by security group rules.
-Security group rules do not take packet size into consideration. Since a security group is
-directly associated with specific objects, there’s no need to reference the target address.
+Ask dura, answer avail???
+A. Standard-IA
+data has only a 99.9% availability rate, whereas the availability (and other
+features) of Intelligent-Tiering
+data will change across its life cycle.
 ```
