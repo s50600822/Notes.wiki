@@ -41,6 +41,9 @@ https://docs.aws.amazon.com/AmazonS3/latest/userguide/PresignedUrlUploadObject.h
 AWS S3 Presigned URL Upload Tutorial in Python
 https://www.youtube.com/watch?v=1D9ggTJ9Ejc
 
+## Storage gateway
+https://www.youtube.com/watch?v=QaCfOatTIDA
+
 ## Security
 
 https://docs.aws.amazon.com/pdfs/whitepapers/latest/aws-best-practices-ddos-resiliency/aws-best-practices-ddos-resiliency.pdf
