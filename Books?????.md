@@ -11,9 +11,9 @@ C. elasticcomputecloud.eu-west-2.amazonaws.com
 D. ec2.eu-west-1.amazonaws.com
 ```
 
-##p139
+## p139
 ```
-BAD
+WTF
 11. You create a Linux instance and have AWS automatically assign a private IP address but not
 a public IP address. What will happen when you stop and restart the instance?
 A. You won’t be able to establish an SSH session directly to the instance from the Internet.
