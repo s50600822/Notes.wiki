@@ -1,3 +1,6 @@
+
+
+
 # AWS Certified Solutions Architect Study Guide_ Associate (SAA-C03) Exam,-Wiley (2022).pdf - Shortcut
 
 ![saac03](https://github.com/s50600822/Notes/assets/5586453/ba9966af-6890-436d-9881-96b8cfde72db)
