@@ -39,3 +39,12 @@ data has only a 99.9% availability rate, whereas the availability (and other
 features) of Intelligent-Tiering
 data will change across its life cycle.
 ```
+
+
+## p385
+```
+. D. When you create a table, you can choose to create a global secondary index with a different partition and hash key. A local secondary index can be created after the table is created,
+but the partition key must be the same as the base table, although the hash key can be different. There is no such thing as a global primary index or eventually consistent index.
+```
+Local secondary indexes on a table are created when the table is created - https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/LSI.html
+You cannot add a local secondary index to an existing table. It must be provided at creation - https://www.dynamodbguide.com/local-secondary-indexes/#:~:text=You%20cannot%20add%20a%20local,10GB%20limit%20per%20HASH%20key.
