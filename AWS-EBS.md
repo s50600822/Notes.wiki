@@ -5,3 +5,6 @@ gp3 500 IOPS per GiB - https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/gener
 io2 50:1 - https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/provisioned-iops.html#EBSVolumeTypes_piops
 
 io3 500:1 - https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/provisioned-iops.html#EBSVolumeTypes_piops
+
+io1 volume 1,280 GiB in size or greater (50 × 1,280 GiB = 64,000 IOPS)
+io2 volume 128 GiB in size or greater (500 × 128 GiB = 64,000 IOPS)
