@@ -44,4 +44,5 @@ docker run -d --rm --name elasticsearch -p 9200:9200 -p 9300:9300 -e discovery.t
 
 docker run -ePOSTGRES_PASSWORD=mydb -ePOSTGRES_USER=mydb -e POSTGRES_DB=mydb -p 5432:5432 -i --rm postgres
 docker run -e MYSQL_ROOT_PASSWORD=conductor -eMYSQL_DATABASE=conductor -eMYSQL_USER=conductor -eMYSQL_PASSWORD=conductor  mysql:5.6
+
 ```
