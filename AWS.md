@@ -1,5 +1,15 @@
 https://d1.awsstatic.com/training-and-certification/docs-sa-assoc/AWS-Certified-Solutions-Architect-Associate_Exam-Guide.pdf
 
+
+
+## AURORA
+### AURORA SERVERLESS
+incurs no cost when idle
+https://www.jeremydaly.com/aurora-serverless-the-good-the-bad-and-the-scalable/
+
+![auroraserverless_capacity](https://github.com/s50600822/Notes/assets/5586453/8667330b-204b-4bc0-bf3c-6cb14d844c63)
+
+
 ## DIRECT CONNECT 
 ### DIRECT CONNECT GATEWAY
 https://www.youtube.com/watch?v=X_4ekgRc4C8
