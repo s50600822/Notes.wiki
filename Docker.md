@@ -24,3 +24,7 @@ If you are running a container that needs to access the host machine's hardware,
 If you are running a container that needs to make changes to the host machine's filesystem.
 If you are running a container that needs to run as root.
 If you are not sure whether or not you need to use the -privileged flag, you should consult with a security expert.
+
+---
+
+https://github.com/argoproj/argo-cd/pull/8831
