@@ -39,7 +39,8 @@ https://repost.aws/knowledge-center/transit-gateway-migrate-vpn
 https://github.com/aws-samples/amazon-kinesis-data-analytics-flink-benchmarking-utility
 https://docs.aws.amazon.com/firehose/latest/dev/data-transformation.html
 https://docs.aws.amazon.com/lambda/latest/dg/with-kinesis.html
-...Kinesis **pushes **records to Lambda over HTTP/2.... 
+
+Kinesis **pushes **records to Lambda over HTTP/2 - https://aws.amazon.com/blogs/aws/kds-enhanced-fanout/
 ![Screenshot 2023-05-03 035812](https://user-images.githubusercontent.com/5586453/235746805-68035e15-d507-4317-958b-9208163a7250.png)
 
 
