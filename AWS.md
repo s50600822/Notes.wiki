@@ -3,7 +3,9 @@ https://d1.awsstatic.com/training-and-certification/docs-sa-assoc/AWS-Certified-
 
 
 ## AURORA
+
 ### AURORA SERVERLESS
+
 incurs no cost when idle
 https://www.jeremydaly.com/aurora-serverless-the-good-the-bad-and-the-scalable/
 
