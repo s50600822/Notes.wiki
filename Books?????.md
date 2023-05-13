@@ -53,3 +53,11 @@ but the partition key must be the same as the base table, although the hash key 
 ```
 Local secondary indexes on a table are created when the table is created - https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/LSI.html
 You cannot add a local secondary index to an existing table. It must be provided at creation - https://www.dynamodbguide.com/local-secondary-indexes/#:~:text=You%20cannot%20add%20a%20local,10GB%20limit%20per%20HASH%20key.
+
+
+## p371
+```
+D. Run three reserve instances 12 months/year and purchase three scheduled reserve
+instances for the summer months.
+```
+https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-scheduled-instances.html - You cannot purchase Scheduled Reserved Instances at this time. AWS does not have any capacity available for Scheduled Reserved Instances or any plans to make it available in the future. To reserve capacity, use [On-Demand Capacity Reservations](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-capacity-reservations.html) instead. For discounted rates, use [Savings Plans](https://docs.aws.amazon.com/savingsplans/latest/userguide/).
