@@ -61,3 +61,8 @@ D. Run three reserve instances 12 months/year and purchase three scheduled reser
 instances for the summer months.
 ```
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-scheduled-instances.html - You cannot purchase Scheduled Reserved Instances at this time. AWS does not have any capacity available for Scheduled Reserved Instances or any plans to make it available in the future. To reserve capacity, use [On-Demand Capacity Reservations](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-capacity-reservations.html) instead. For discounted rates, use [Savings Plans](https://docs.aws.amazon.com/savingsplans/latest/userguide/).
+
+## p373
+```
+D. Tie a string to your finger.
+```
