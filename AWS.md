@@ -66,6 +66,9 @@ https://www.youtube.com/watch?v=QaCfOatTIDA
 
 https://docs.aws.amazon.com/pdfs/whitepapers/latest/aws-best-practices-ddos-resiliency/aws-best-practices-ddos-resiliency.pdf
 
+## SQS
+https://docs.aws.amazon.com/autoscaling/ec2/userguide/ec2-auto-scaling-target-tracking-metric-math.html
+
 ## WAF
 https://aws.amazon.com/blogs/security/centrally-manage-aws-waf-api-v2-and-aws-managed-rules-at-scale-with-firewall-manager/
 https://aws.amazon.com/about-aws/whats-new/2017/10/aws-waf-now-supports-geographic-match/
