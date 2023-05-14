@@ -10,7 +10,9 @@ incurs no cost when idle
 https://www.jeremydaly.com/aurora-serverless-the-good-the-bad-and-the-scalable/
 
 ![auroraserverless_capacity](https://github.com/s50600822/Notes/assets/5586453/8667330b-204b-4bc0-bf3c-6cb14d844c63)
-#### V2 https://www.youtube.com/watch?v=uZJMrciwBYo
+
+#### V2 
+https://www.youtube.com/watch?v=uZJMrciwBYo
 
 ## ASG
 ![auroraserverless_capacity](https://github.com/s50600822/Notes/assets/5586453/5a67781f-4029-4d2f-b182-af6cf6649083)
