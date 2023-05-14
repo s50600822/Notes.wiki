@@ -1,3 +1,5 @@
+
+https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/CheatSheet.html
 https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/backuprestore_HowItWorksAWS.html
 https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.ReadWriteCapacityMode.html#HowItWorks.OnDemand
 
