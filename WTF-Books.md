@@ -1,7 +1,7 @@
 
 
 
-# AWS Certified Solutions Architect Study Guide Associate (SAA-C03) Exam,-Wiley.pdf
+# AWS Certified Solutions Architect Study Guide Associate (SAA-C03) Exam.pdf
 
 ![saac03](https://github.com/s50600822/Notes/assets/5586453/ba9966af-6890-436d-9881-96b8cfde72db)
 
