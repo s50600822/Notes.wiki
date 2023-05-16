@@ -18,6 +18,9 @@ https://www.youtube.com/watch?v=uZJMrciwBYo
 ![auroraserverless_capacity](https://github.com/s50600822/Notes/assets/5586453/5a67781f-4029-4d2f-b182-af6cf6649083)
 Auto Scaling Ground extends across AZ for availbility
 
+## Cloudfront
+https://aws.amazon.com/cloudfront/streaming/
+
 ## DIRECT CONNECT 
 ### DIRECT CONNECT GATEWAY
 https://www.youtube.com/watch?v=X_4ekgRc4C8
