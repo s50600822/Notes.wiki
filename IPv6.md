@@ -9,3 +9,4 @@ https://ipv4.global/blog/everything-you-need-to-know-about-ipv4-vs-ipv6/#:~:text
 
 
 https://docs.aws.amazon.com/whitepapers/latest/ipv6-on-aws/amazon-vpc-internet-access.html
+https://aws.amazon.com/blogs/networking-and-content-delivery/introducing-ipv6-only-subnets-and-ec2-instances/
