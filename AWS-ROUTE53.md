@@ -1,0 +1,1 @@
+[How do I associate a Route 53 private hosted zone with a VPC on a different AWS account?](https://www.youtube.com/watch?v=2GvcB_1dI1o)
