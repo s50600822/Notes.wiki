@@ -1,0 +1,1 @@
+[How do I set up Auth0 as SAML identity provider with an Amazon Cognito user pool?](https://www.youtube.com/watch?v=NVKUQctvpUE)
