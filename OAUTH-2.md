@@ -5,3 +5,6 @@ https://developers.google.com/identity/protocols/oauth2/openid-connect#sendauthr
 https://www.youtube.com/watch?v=H6MxsFMAoP8
 https://www.youtube.com/watch?v=5th6CSQTdpM
 https://www.youtube.com/watch?v=xH6hAW3EqLk
+
+
+https://www.oauth.com/
