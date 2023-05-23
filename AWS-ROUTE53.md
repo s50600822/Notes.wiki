@@ -2,5 +2,7 @@
 
 [How can I redirect one domain to another in Route 53?](https://www.youtube.com/watch?v=N0oHSizpKBk)
 
+[Route 53 Resolver for Hybrid Clouds](https://aws.amazon.com/blogs/aws/new-amazon-route-53-resolver-for-hybrid-clouds/)
+
 https://aws.amazon.com/blogs/architecture/using-route-53-private-hosted-zones-for-cross-account-multi-region-architectures/
 https://aws.amazon.com/blogs/networking-and-content-delivery/centralized-dns-management-of-hybrid-cloud-with-amazon-route-53-and-aws-transit-gateway/
