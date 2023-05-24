@@ -8,7 +8,7 @@
 
 [Route 53 Resolver inbound endpoint to resolve DNS records in a private hosted zone](https://www.youtube.com/watch?v=GTwajBL0uzU)
 
-
+[create-vpc-association-authorization](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/route53/create-vpc-association-authorization.html)
 
 
 https://aws.amazon.com/blogs/architecture/using-route-53-private-hosted-zones-for-cross-account-multi-region-architectures/
