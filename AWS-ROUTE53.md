@@ -4,8 +4,12 @@
 
 [Route 53 Resolver for Hybrid Clouds](https://aws.amazon.com/blogs/aws/new-amazon-route-53-resolver-for-hybrid-clouds/)
 ![r53resolver](https://github.com/s50600822/Notes/assets/5586453/8ba524d1-6b35-4202-a9c7-6140345c5de1)
+![R53Resolver_TransitGW](https://github.com/s50600822/Notes/assets/5586453/93a8dedb-e96c-4399-84e0-b4d032fb4eaf)
 
 [Route 53 Resolver inbound endpoint to resolve DNS records in a private hosted zone](https://www.youtube.com/watch?v=GTwajBL0uzU)
+
+
+
 
 https://aws.amazon.com/blogs/architecture/using-route-53-private-hosted-zones-for-cross-account-multi-region-architectures/
 https://aws.amazon.com/blogs/networking-and-content-delivery/centralized-dns-management-of-hybrid-cloud-with-amazon-route-53-and-aws-transit-gateway/
