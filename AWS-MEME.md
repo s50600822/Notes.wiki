@@ -1,0 +1,9 @@
+![CARS_or_RAM](https://github.com/s50600822/Notes/assets/5586453/8e8b7723-5e9a-4e5c-ad3b-0f4de4c7142a)
+-------
+
+![redundant](https://github.com/s50600822/Notes/assets/5586453/aa623515-0b4a-4cf9-8cda-9008b81eece3)
+
+![lack](https://github.com/s50600822/Notes/assets/5586453/1d466b5a-994d-4ae0-89ff-d17d7123a765)
+
+-------
+![vehicule](https://github.com/s50600822/Notes/assets/5586453/c6cd042b-a4a6-4214-8529-3cafd296dc39)
