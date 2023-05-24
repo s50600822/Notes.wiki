@@ -1,3 +1,7 @@
+Spot it yourself :trollface: 
+
+
+
 ![CARS_or_RAM](https://github.com/s50600822/Notes/assets/5586453/8e8b7723-5e9a-4e5c-ad3b-0f4de4c7142a)
 -------
 
