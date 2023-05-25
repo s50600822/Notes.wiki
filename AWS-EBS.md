@@ -15,6 +15,6 @@ io1 volume 1,280 GiB in size or greater (50 × 1,280 GiB = 64,000 IOPS)
 
 io2 volume 128 GiB in size or greater (500 × 128 GiB = 64,000 IOPS)
 
-
+[IO2 tier pricing](https://aws.amazon.com/about-aws/whats-new/2020/12/aws-announces-tiered-pricing-for-input-output-operations-per-second-iops-charges-for-amazon-elastic-block-store-ebs-io2-volume-reducing-the-cost-of-provisioning-peak-iops-by-15-percent/)
 
 
