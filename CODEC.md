@@ -1,3 +1,5 @@
+https://d1.awsstatic.com/events/Summits/reinvent2022/CMP219_Accelerating-high-performance-video-transcoding-with-Amazon-EC2.pdf
+
 
 Codec | Pros | Cons
 -- | -- | --
