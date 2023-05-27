@@ -1,5 +1,5 @@
 
-
+Over 10Gbps eg: [AWS Direct Connect](https://aws.amazon.com/directconnect/faqs/)
 
 | Time (seconds) | Time (minutes) | Time (hours) | Time (days) | Data Transferred (GB) | Data Transferred |
 |----------------|----------------|--------------|-------------|----------------------|-----------------|
