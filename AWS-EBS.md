@@ -20,3 +20,5 @@ io2 volume 128 GiB in size or greater (500 × 128 GiB = 64,000 IOPS)
 [AWS AMER Summit Aug 2021: Managing Amazon EBS snapshots & AMIs with Amazon Data Lifecycle Manager](https://www.youtube.com/watch?v=ZLAVkv_oFcE)
 
 [ Automating Amazon EBS volume resizing with AWS Step Functions and AWS Systems Manager](https://aws.amazon.com/blogs/storage/automating-amazon-ebs-volume-resizing-with-aws-step-functions-and-aws-systems-manager/)
+
+https://github.com/awslabs/amazon-ebs-autoscale
