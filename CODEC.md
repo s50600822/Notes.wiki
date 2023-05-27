@@ -1,5 +1,6 @@
 https://d1.awsstatic.com/events/Summits/reinvent2022/CMP219_Accelerating-high-performance-video-transcoding-with-Amazon-EC2.pdf
-
+https://aws.amazon.com/blogs/aws/new-amazon-ec2-vt1-instances-for-live-multi-stream-video-transcoding/
+https://aws.amazon.com/ec2/instance-types/
 
 Codec | Pros | Cons
 -- | -- | --
