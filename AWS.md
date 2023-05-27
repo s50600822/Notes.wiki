@@ -1,5 +1,5 @@
 https://d1.awsstatic.com/training-and-certification/docs-sa-assoc/AWS-Certified-Solutions-Architect-Associate_Exam-Guide.pdf
-
+https://aws.amazon.com/blogs/mt/aws-offerings-available-to-support-your-cloud-migration/#:~:text=AWS%20Application%20Migration%20Service%20(MGN,premises%20and%20AWS%20storage%20services
 ## AMPLIFY
 https://aws.amazon.com/getting-started/hands-on/build-react-app-amplify-graphql/module-one/?e=gs2020&p=build-a-react-app-intro
 
