@@ -15,6 +15,8 @@ io1 volume 1,280 GiB in size or greater (50 × 1,280 GiB = 64,000 IOPS)
 
 io2 volume 128 GiB in size or greater (500 × 128 GiB = 64,000 IOPS)
 
+[AWS re:Invent 2015 | (STG403) Amazon EBS: Designing for Performance](https://www.youtube.com/watch?v=2wKgha8CZ_w)
+
 [IO2 tier pricing](https://aws.amazon.com/about-aws/whats-new/2020/12/aws-announces-tiered-pricing-for-input-output-operations-per-second-iops-charges-for-amazon-elastic-block-store-ebs-io2-volume-reducing-the-cost-of-provisioning-peak-iops-by-15-percent/)
 
 [AWS AMER Summit Aug 2021: Managing Amazon EBS snapshots & AMIs with Amazon Data Lifecycle Manager](https://www.youtube.com/watch?v=ZLAVkv_oFcE)
