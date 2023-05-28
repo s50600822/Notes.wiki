@@ -5,3 +5,5 @@ https://aws.amazon.com/blogs/database/schedule-amazon-rds-stop-and-start-using-a
 https://www.rapyder.com/blogs/scale-your-kafka-eks-consumers-with-amazon-lambda-functions/
 
 https://github.com/junbetterway/spring-cloud-func-aws-lambda-kafka-event-source-basic/blob/main/README.md
+
+https://aws.amazon.com/blogs/compute/operating-lambda-performance-optimization-part-1/
