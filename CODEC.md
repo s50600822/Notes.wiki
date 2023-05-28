@@ -51,7 +51,10 @@ fn check_video_codec(file_path: &str) {
 }
 
 fn main() {
-    let file_path = "D:\\LONG\\test.mp4";
+    let file_path = "D:\\test.mp4";
     check_video_codec(file_path);
 }
 ```
+
+
+https://aws.amazon.com/blogs/media/aws-elemental-live-encoder-4k-uhd-advancements-and-workflows/
