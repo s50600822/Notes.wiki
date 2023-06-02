@@ -1,0 +1,1 @@
+https://github.com/w3c/webvtt/issues/482
