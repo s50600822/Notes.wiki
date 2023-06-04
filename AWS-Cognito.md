@@ -11,3 +11,6 @@ https://docs.aws.amazon.com/pdfs/cognito/latest/developerguide/cognito-dg.pdf#co
 [Access the S3 folder specific to particular user authenticated using Cognito](https://repost.aws/questions/QUutSZgcSPQJiCL5p-ln_aVA/access-the-s3-folder-specific-to-particular-user-authenticated-using-cognito)
 
 [How to use AWS Cognito to access AWS Services](https://dev.to/zenika/how-to-use-aws-cognito-to-access-aws-services-150e)
+
+
+[How to Access Private S3 Objects with AWS Cognito](https://www.codeproject.com/Articles/5324952/How-to-Access-Private-S3-Objects-with-AWS-Cognito)
