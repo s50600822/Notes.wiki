@@ -9,3 +9,9 @@ https://github.com/junbetterway/spring-cloud-func-aws-lambda-kafka-event-source-
 https://aws.amazon.com/blogs/compute/operating-lambda-performance-optimization-part-1/
 
 https://stackoverflow.com/questions/53478200/is-there-any-way-to-catch-aws-lambda-timed-out-error-in-code-level
+
+```
+app.post('/xxx', function (req, res) {
+  req.setTimeout( context.getRemainingTimeInMills() - 500 ); 
+});
+```
