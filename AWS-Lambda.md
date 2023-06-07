@@ -7,3 +7,5 @@ https://www.rapyder.com/blogs/scale-your-kafka-eks-consumers-with-amazon-lambda-
 https://github.com/junbetterway/spring-cloud-func-aws-lambda-kafka-event-source-basic/blob/main/README.md
 
 https://aws.amazon.com/blogs/compute/operating-lambda-performance-optimization-part-1/
+
+https://stackoverflow.com/questions/53478200/is-there-any-way-to-catch-aws-lambda-timed-out-error-in-code-level
