@@ -1,3 +1,4 @@
+```
 sudo sh -c 'cat <<EOF >  /etc/aws-kinesis/agent.json
 {
   "flows": [
@@ -18,3 +19,4 @@ sudo service aws-kinesis-agent status
 
 
 sudo service aws-kinesis-agent restart
+```
