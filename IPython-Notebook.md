@@ -7,3 +7,11 @@ for package in installed_packages:
     print(package)
 
 ```
+
+
+
+```
+!python -m venv myenv
+!source myenv/bin/activate
+!pip install sagemaker-studio-image-build
+```
