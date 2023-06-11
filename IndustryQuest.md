@@ -4,5 +4,5 @@
 
 
 
-# Director has access, what is the check doing?
+# Director has access(see the top right window), what is the check doing?
 <img width="2567" alt="Screenshot 2023-06-11 at 11 49 38 pm" src="https://github.com/s50600822/Notes/assets/5586453/f987c848-0d3b-4539-b60c-7dc78a64524b">
