@@ -43,11 +43,6 @@ The validation would always fail, stating that Glue job isn't using encryption r
 <img width="1549" alt="Screenshot 2023-06-13 at 12 48 48 am" src="https://github.com/s50600822/Notes/assets/5586453/f1749223-5160-4978-8239-e93110f9f631">
 
 
-# 4. Boosting Banking Application Performance - LabUser have no permission to create RDS Parameter Group
- In this Quest, the Labuser have no permission to create Param and can't use default param for the validation
-![BoostingBanking_CAN_NOT_CREATE_PARAM](https://github.com/s50600822/Notes/assets/5586453/eb75f8ed-9dda-4302-8eb5-82e5cc6a16cc)
-
-
-# 5. Buy Now Pay Later as a Service - Auth Flow Config
+# 4. Buy Now Pay Later as a Service - Auth Flow Config
 There is NOTHING WRONG about the Authflow, but the Validation would always fail. 
 <img width="2613" alt="Screenshot 2023-06-12 at 4 43 50 am" src="https://github.com/s50600822/Notes/assets/5586453/a8c451ab-1388-47a3-8ef9-2aa9813e7c77">
