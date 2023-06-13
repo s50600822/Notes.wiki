@@ -55,6 +55,9 @@ There is NOTHING WRONG about the Authflow, but the Validation would always fail.
                           (╯°□°）╯︵ ┻━┻
 
 
+                                               ┻━┻︵ \(°□°)/ ︵ ┻━┻
+
+
 ![onion-head-flips-table](https://github.com/s50600822/Notes/assets/5586453/c3ac0602-07f0-4020-b288-055351190dba)
 
 Suddenly Login is broken and there are ts files on the client side ... 
