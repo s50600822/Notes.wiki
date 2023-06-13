@@ -46,3 +46,13 @@ The validation would always fail, stating that Glue job isn't using encryption r
 # 4. Buy Now Pay Later as a Service - Auth Flow Config
 There is NOTHING WRONG about the Authflow, but the Validation would always fail. 
 <img width="2613" alt="Screenshot 2023-06-12 at 4 43 50 am" src="https://github.com/s50600822/Notes/assets/5586453/a8c451ab-1388-47a3-8ef9-2aa9813e7c77">
+
+
+
+==========
+(╯°□°）╯︵ ┻━┻
+![onion-head-flips-table](https://github.com/s50600822/Notes/assets/5586453/c3ac0602-07f0-4020-b288-055351190dba)
+
+Suddenly Login is broken and there are ts files on the client side ... 
+<img width="1806" alt="Screenshot 2023-06-14 at 5 34 50 am" src="https://github.com/s50600822/Notes/assets/5586453/71802720-0fa3-4bfe-a41a-6a748c3f7b81">
+
