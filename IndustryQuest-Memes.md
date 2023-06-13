@@ -33,7 +33,7 @@ The script that will make use of this value is also broken, below was what expec
 <img width="1401" alt="Screenshot 2023-06-13 at 11 29 20 pm" src="https://github.com/s50600822/Notes/assets/5586453/d72838c4-0de3-4f25-a74a-79a0c6ef98eb">
 
 What actually will happen: the IAM have no permission to describe-key-pairs (a step inside generate_config.sh)
-
+It is possible to set other variables by yourself but ultimately the app.py requires the key.pem to run.
 
 <img width="1308" alt="Screenshot 2023-06-13 at 11 29 41 pm" src="https://github.com/s50600822/Notes/assets/5586453/7620ee32-4d45-427d-a396-91fab41cb2b1">
 
