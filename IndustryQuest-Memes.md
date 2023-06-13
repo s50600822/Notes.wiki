@@ -30,6 +30,7 @@ The lab asks that user config Congito domain with a String that would be INVALID
 
 
 # PCI DSS Compliant Logs Processing - Validation is broken
+The validation would always fail, stating that Glue job isn't using encryption regardless of the fact it actually does.
 <img width="1549" alt="Screenshot 2023-06-13 at 12 48 48 am" src="https://github.com/s50600822/Notes/assets/5586453/f1749223-5160-4978-8239-e93110f9f631">
 
 
