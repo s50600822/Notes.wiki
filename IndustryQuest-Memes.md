@@ -24,6 +24,8 @@ The check always fails regardless of the fact Director has access to the table a
 
 # Investing Research Content Distribution - Invalid value for Cognito Domain
 
+The lab asks that user config Congito domain with a String that would be INVALID for domain name. The provided String would always contain a '$'.
+
 <img width="1812" alt="InvestingResearchContent_IndustryQuest" src="https://github.com/s50600822/Notes/assets/5586453/81c9c20d-3017-4194-9939-a367ee0fd281">
 
 
