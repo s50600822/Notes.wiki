@@ -1,4 +1,4 @@
-# Securing a Banking Data Lake - Director has access(see the top right window), what is the check doing?
+# 1. Securing a Banking Data Lake - Director has access(see the top right window), what is the check doing?
 
 The check always fails regardless of the fact Director has access to the table and can query data as we can see from the screenshots.
 
@@ -22,17 +22,18 @@ The check always fails regardless of the fact Director has access to the table a
 ```
 
 
-# Investing Research Content Distribution - Invalid value for Cognito Domain
+# 2. Investing Research Content Distribution - Invalid value for Cognito Domain
 
 The lab asks that user config Congito domain with a String that would be INVALID for domain name. The provided String would always contain a '$'.
 
 <img width="1812" alt="InvestingResearchContent_IndustryQuest" src="https://github.com/s50600822/Notes/assets/5586453/81c9c20d-3017-4194-9939-a367ee0fd281">
 
 
-# PCI DSS Compliant Logs Processing - Validation is broken
+# 3. PCI DSS Compliant Logs Processing - Validation is broken
 The validation would always fail, stating that Glue job isn't using encryption regardless of the fact it actually does.
 <img width="1549" alt="Screenshot 2023-06-13 at 12 48 48 am" src="https://github.com/s50600822/Notes/assets/5586453/f1749223-5160-4978-8239-e93110f9f631">
 
 
-# Buy Now Pay Later as a Service - Auth Flow Config
+# 4. Buy Now Pay Later as a Service - Auth Flow Config
+There is NOTHING WRONG about the Authflow, but the Validation would always fail. 
 <img width="2613" alt="Screenshot 2023-06-12 at 4 43 50 am" src="https://github.com/s50600822/Notes/assets/5586453/a8c451ab-1388-47a3-8ef9-2aa9813e7c77">
