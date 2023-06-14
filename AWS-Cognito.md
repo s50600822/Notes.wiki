@@ -14,3 +14,7 @@ https://docs.aws.amazon.com/pdfs/cognito/latest/developerguide/cognito-dg.pdf#co
 
 
 [How to Access Private S3 Objects with AWS Cognito](https://www.codeproject.com/Articles/5324952/How-to-Access-Private-S3-Objects-with-AWS-Cognito)
+
+![openid](https://github.com/s50600822/Notes/assets/5586453/00e09579-148f-4bba-852b-42b436caeed5)
+
+![openid](https://github.com/s50600822/Notes/assets/5586453/3742ae46-2234-42c8-9915-986474d436b9)
