@@ -43,4 +43,7 @@ It is possible to set other variables by yourself but ultimately the app.py requ
 # 3. Buy Now Pay Later as a Service - Auth Flow Config
 There is NOTHING WRONG about the Authflow, but the Validation would always fail. 
 <img width="2613" alt="Screenshot 2023-06-12 at 4 43 50 am" src="https://github.com/s50600822/Notes/assets/5586453/a8c451ab-1388-47a3-8ef9-2aa9813e7c77">
+bnpluser2 can auth with specified password and query credit
+<img width="1294" alt="Screenshot 2023-06-15 at 5 33 28 am" src="https://github.com/s50600822/Notes/assets/5586453/55b5c371-9fbc-43e4-81e9-cc0c5cd29319">
+
 
