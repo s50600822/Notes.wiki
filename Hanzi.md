@@ -1,5 +1,7 @@
 https://en.wiktionary.org/wiki/Appendix:Mandarin_Pinyin/Table_of_General_Standard_Chinese_Characters
+
 http://itre.cis.upenn.edu/~myl/languagelog/archives/002379.html
+
 https://languagelog.ldc.upenn.edu/nll/?p=93
 ***
 无题
