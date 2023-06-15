@@ -2,26 +2,27 @@ https://en.wiktionary.org/wiki/Appendix:Mandarin_Pinyin/Table_of_General_Standar
 http://itre.cis.upenn.edu/~myl/languagelog/archives/002379.html
 https://languagelog.ldc.upenn.edu/nll/?p=93
 ***
-
-### 對酒
+无题
 ```
-趺坐閒窗醉眼開，
-落花無數下蒼苔。
-生前不盡樽中酒，
-死後誰澆墓上杯。
-春色漸遷黃鳥去，
-年光暗逐白頭來。
-百期但得終朝醉，
-世事浮雲真可哀。
+大梦谁先觉，
+平生我自知.
+草堂春睡足，
+窗外日迟迟.
 ```
 
-### 無題
+
+### 对酒
 ```
-大夢誰先覺
-平生我自知
-草堂春睡足
-窗外日遲遲
+趺坐闲窗醉眼开，
+落花无数下苍苔.
+生前不尽樽中酒，
+死后谁浇墓上杯.
+春色渐迁黄鸟去，
+年光暗逐白头来.
+百期但得终朝醉，
+世事浮云真可哀.
 ```
+
 
 
 ### 痴情冢
