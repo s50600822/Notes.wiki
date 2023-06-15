@@ -1,3 +1,18 @@
+
+
+
+Availability (%) | Downtime (per year)
+-- | --
+90% ("one nine") | 36.53 days
+99% ("two nines") | 3.65 days
+99.9% ("three nines") | 8.77 hours
+99.95% ("three and a half nines") | 4.38 hours
+99.99% ("four nines") | 52.60 minutes
+99.995% ("four and a half nines") | 26.30 minutes
+99.999% ("five nines") | 5.26 minutes
+
+
+
 https://d1.awsstatic.com/training-and-certification/docs-sa-assoc/AWS-Certified-Solutions-Architect-Associate_Exam-Guide.pdf
 
 https://aws.amazon.com/blogs/mt/aws-offerings-available-to-support-your-cloud-migration/#:~:text=AWS%20Application%20Migration%20Service%20(MGN,premises%20and%20AWS%20storage%20services
