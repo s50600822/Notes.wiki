@@ -20,4 +20,4 @@ Amazon Lambda | Google Cloud Functions
 Amazon CloudWatch | Google Cloud Monitoring
 Amazon CloudTrail | Google Cloud Audit Logging
 Amazon CloudFront | Google Cloud CDN
-
+AWS CloudFormation | Google Cloud Deployment Manager
