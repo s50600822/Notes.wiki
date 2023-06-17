@@ -16,9 +16,6 @@ alias knsc='k get ns|grep netflix-conductor'
 alias knsa='k get ns -A'
 alias ked='k edit deployment '
 
-
-
-
 alias kr='kubectl api-resources'
 alias kallpod='kubectl get pods -A'
 alias pod='k get pod --sort-by=.status.startTime'
