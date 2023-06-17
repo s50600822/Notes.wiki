@@ -27,7 +27,6 @@ https://languagelog.ldc.upenn.edu/nll/?p=93
 
 ### 观沧海
 ```
-观沧海  
 东临碣石，
 以观沧海.
 水何澹澹，
