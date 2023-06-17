@@ -18,3 +18,5 @@ https://docs.aws.amazon.com/pdfs/cognito/latest/developerguide/cognito-dg.pdf#co
 ![openid](https://github.com/s50600822/Notes/assets/5586453/00e09579-148f-4bba-852b-42b436caeed5)
 
 ![openid](https://github.com/s50600822/Notes/assets/5586453/3742ae46-2234-42c8-9915-986474d436b9)
+
+[Designing architectures for multi-tenancy](https://aws.amazon.com/blogs/architecture/lets-architect-multi-tenant-saas-architectures/?advocacy_source=everyonesocial&trk=global_employee_advocacy&sc_channel=sm&es_id=0f92685fed)
