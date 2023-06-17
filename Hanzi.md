@@ -4,7 +4,7 @@ http://itre.cis.upenn.edu/~myl/languagelog/archives/002379.html
 
 https://languagelog.ldc.upenn.edu/nll/?p=93
 ***
-无题
+### 无题
 ```
 大梦谁先觉，
 平生我自知.
@@ -25,7 +25,24 @@ https://languagelog.ldc.upenn.edu/nll/?p=93
 世事浮云真可哀.
 ```
 
-
+### 观沧海
+```
+观沧海  
+东临碣石，
+以观沧海.
+水何澹澹，
+山岛辣峙.
+树木丛生，
+百草丰茂.
+秋风萧瑟，
+洪波湧起.
+日月之行，
+若出其中；
+星汉灿烂，
+若出其里.
+幸甚至哉，
+歌以咏志.
+```
 
 ### 痴情冢
 ```
