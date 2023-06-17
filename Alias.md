@@ -16,6 +16,9 @@ alias knsc='k get ns|grep netflix-conductor'
 alias knsa='k get ns -A'
 alias ked='k edit deployment '
 
+
+
+
 alias kr='kubectl api-resources'
 alias kallpod='kubectl get pods -A'
 alias pod='k get pod --sort-by=.status.startTime'
@@ -27,6 +30,8 @@ alias svc='k get svc'
 alias kgetYaml='k get -o yaml'
 alias kpfw='k port-forward'
 alias krestart='kubectl rollout restart deployment '
+
+alias grm='git pull --rebase origin '
 
 alias subl="/Applications/Sublime\ Text.app/Contents/SharedSupport/bin/subl"
 alias sub=subl
