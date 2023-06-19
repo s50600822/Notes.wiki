@@ -41,6 +41,9 @@ Auto Scaling Ground extends across AZ for availability
 ## Cloudfront
 https://aws.amazon.com/cloudfront/streaming/
 
+## CloudWatch
+[Using CloudWatch Events to monitor noncompliant tags](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_tag-policies-cwe.html)
+
 ## DIRECT CONNECT 
 ### DIRECT CONNECT GATEWAY
 https://www.youtube.com/watch?v=X_4ekgRc4C8
