@@ -35,8 +35,9 @@ https://www.youtube.com/watch?v=uZJMrciwBYo
 
 ## ASG
 ![auroraserverless_capacity](https://github.com/s50600822/Notes/assets/5586453/5a67781f-4029-4d2f-b182-af6cf6649083)
-Auto Scaling Ground extends across AZ for availbility
+Auto Scaling Ground extends across AZ for availability
 
+[How do I delay Auto Scaling termination of unhealthy Amazon EC2 instances so I can troubleshoot them?](https://repost.aws/knowledge-center/auto-scaling-delay-termination)
 ## Cloudfront
 https://aws.amazon.com/cloudfront/streaming/
 
