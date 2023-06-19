@@ -56,6 +56,9 @@ https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/scenarios-enis.html
 https://docs.aws.amazon.com/acm/latest/userguide/supported-events.html - TARGET ACM - SSL RENEWAL REMINDER
 https://aws.amazon.com/blogs/security/how-to-monitor-expirations-of-imported-certificates-in-aws-certificate-manager-acm/
 
+## FIREWALL
+[Deployment models for AWS Network Firewall](https://aws.amazon.com/blogs/networking-and-content-delivery/deploy-centralized-traffic-filtering-using-aws-network-firewall/)
+
 ## *Gateway
 https://www.linkedin.com/pulse/saa-takeaways-where-use-different-gateways-when-connecting-alex-chang/
 https://repost.aws/knowledge-center/transit-gateway-migrate-vpn
