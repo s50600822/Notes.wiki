@@ -37,6 +37,7 @@ https://www.youtube.com/watch?v=uZJMrciwBYo
 Auto Scaling Ground extends across AZ for availability
 
 [auroraserverless_capacity](https://github.com/s50600822/Notes/assets/5586453/5a67781f-4029-4d2f-b182-af6cf6649083)
+
 [Scaling based on Amazon SQS]( https://docs.aws.amazon.com/autoscaling/latest/userguide/as-using-sqs-queue.html)
 
 [How do I delay Auto Scaling termination of unhealthy Amazon EC2 instances so I can troubleshoot them?](https://repost.aws/knowledge-center/auto-scaling-delay-termination)
