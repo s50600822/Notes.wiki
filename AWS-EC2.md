@@ -1,3 +1,4 @@
+https://us-east-1.console.aws.amazon.com/servicequotas/home/services/ec2/quotas
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/burstable-performance-instances-unlimited-mode.html
 
 
