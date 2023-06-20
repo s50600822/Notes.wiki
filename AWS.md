@@ -44,6 +44,10 @@ https://aws.amazon.com/cloudfront/streaming/
 ## CloudWatch
 [Using CloudWatch Events to monitor noncompliant tags](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_tag-policies-cwe.html)
 
+
+## Compute Optimizer
+[Optimizing AWS Lambda cost and performance using AWS Compute Optimizer](https://aws.amazon.com/blogs/compute/optimizing-aws-lambda-cost-and-performance-using-aws-compute-optimizer/)
+
 ## DIRECT CONNECT 
 ### DIRECT CONNECT GATEWAY
 https://www.youtube.com/watch?v=X_4ekgRc4C8
