@@ -2,6 +2,10 @@
 ## Secrets
 https://acloudguru.com/blog/engineering/an-inside-look-at-aws-secrets-manager-vs-parameter-store
 
+## DB
+
+### RDS Cluster vs Aurora
+<img width="803" alt="Screenshot 2023-06-22 at 3 22 53 am" src="https://github.com/s50600822/Notes/assets/5586453/7dd62687-eddd-4871-898f-f8f5c489de01">
 
 
 ## Migration
