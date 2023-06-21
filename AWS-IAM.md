@@ -4,4 +4,9 @@
 
 [Cross-Account Access to Amazon S3](https://www.youtube.com/watch?v=HP8XSRWrFQc)
 
+
+![ACM-PCA-Multi-Account-2020-ForSocial-400x800-1](https://github.com/s50600822/Notes/assets/5586453/47170870-5c0a-4ae3-ae6c-3f222f37d9d1)
+
+
+
 [MFA - CLI](https://repost.aws/en/knowledge-center/authenticate-mfa-cli)
