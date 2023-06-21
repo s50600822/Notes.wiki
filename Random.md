@@ -12,4 +12,4 @@ https://stackoverflow.com/questions/33289695/inetaddress-getlocalhost-slow-to-ru
 
 https://netflixtechblog.com/java-in-flames-e763b3d32166
 
-https://github.com/ulid/spec
+[Universally Unique Lexicographically Sortable Identifier](https://github.com/ulid/spec)
