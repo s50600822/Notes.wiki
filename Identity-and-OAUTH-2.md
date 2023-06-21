@@ -22,3 +22,10 @@ https://www.oauth.com/playground/index.html
 | Extensibility | Very extensible | Less extensible |
 | Complexity | More complex to implement | Less complex to implement |
 | Use cases | Enterprise applications, government applications | Consumer applications, mobile applications |
+
+Factors:
+Your existing infrastructure: If you already have an implementation of SAML, then it may be easier to continue using SAML. If you are starting from scratch, then OpenID Connect may be a better choice.
+
+Your developer resources: If you have a team of experienced developers, then you may be able to implement SAML. If you have limited developer resources, then OpenID Connect may be a better choice.
+
+Your compliance requirements: If you have strict compliance requirements, then SAML may be a better choice. OpenID Connect is still a relatively new standard, so it may not be the best choice for applications that need to meet strict compliance requirements.
