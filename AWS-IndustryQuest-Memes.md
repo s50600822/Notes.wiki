@@ -1,1 +1,1 @@
-AWS fixed it all after a week, which is pretty cool.
+AWS fixed it all within a week after the report, which is pretty cool.
