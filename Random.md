@@ -11,3 +11,5 @@ https://aws.amazon.com/blogs/developer/iterating-over-your-objects-with-amazon-s
 https://stackoverflow.com/questions/33289695/inetaddress-getlocalhost-slow-to-run-30-seconds
 
 https://netflixtechblog.com/java-in-flames-e763b3d32166
+
+https://github.com/ulid/spec
