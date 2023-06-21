@@ -12,3 +12,13 @@ https://www.youtube.com/watch?v=xH6hAW3EqLk
 
 
 https://www.oauth.com/playground/index.html
+
+
+| Feature | SAML | OpenID Connect |
+|---|---|---|
+| Protocol | XML | JSON |
+| Authentication data | Assertions | ID tokens |
+| Authorization data | Not included | Can be included |
+| Extensibility | Very extensible | Less extensible |
+| Complexity | More complex to implement | Less complex to implement |
+| Use cases | Enterprise applications, government applications | Consumer applications, mobile applications |
