@@ -1,6 +1,6 @@
 ## The job description:
 
-... blah blah.. exp... data structure ...blah blah...
+... blah blah.. exp... data structure, algorithm ...blah blah...
 
 
 ## The Career site: 
