@@ -13,5 +13,5 @@ You can't fix it manually as well, which is just great
 <img width="1601" alt="Screenshot 2023-06-12 at 7 10 53 pm" src="https://github.com/s50600822/Notes/assets/5586453/cc5983ca-32d6-4f32-a103-4658215d86d5">
 
 
-The content is not meaningful, also look at the tooltip:
+...the tooltip:
 <img width="1487" alt="Screenshot 2023-06-19 at 5 24 58 am" src="https://github.com/s50600822/Notes/assets/5586453/e064edbc-fb2e-40d1-8cc0-1723d993c2e3">
