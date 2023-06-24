@@ -15,3 +15,6 @@ app.post('/xxx', function (req, res) {
   req.setTimeout( context.getRemainingTimeInMills() - 500 ); 
 });
 ```
+
+
+https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-stages.html
