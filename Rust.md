@@ -1,1 +1,4 @@
-https://www.youtube.com/watch?v=784JWR4oxOI
+[Features](All Rust features explained)
+
+
+[Online Playground](https://play.rust-lang.org/?version=stable&mode=debug)
