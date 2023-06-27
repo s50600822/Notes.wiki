@@ -3,4 +3,7 @@
 
 [Onprem - Direct Connect - S3](https://repost.aws/knowledge-center/s3-bucket-access-direct-connect)
 
-[Copy S3](https://github.com/peak/s5cmd)
+S3 Migration:
+
+https://github.com/peak/s5cmd
+https://aws.amazon.com/blogs/storage/cross-account-bulk-transfer-of-files-using-amazon-s3-batch-operations/
