@@ -2,3 +2,5 @@
 
 
 [Onprem - Direct Connect - S3](https://repost.aws/knowledge-center/s3-bucket-access-direct-connect)
+
+[Copy S3](https://github.com/peak/s5cmd)
