@@ -579,3 +579,4 @@ spec:
 </details>
 
 https://repost.aws/knowledge-center/eks-troubleshoot-sdk-workload
+https://www.youtube.com/watch?v=_2X_2wqR6UY
