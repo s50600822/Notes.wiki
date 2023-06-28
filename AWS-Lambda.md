@@ -18,3 +18,6 @@ app.post('/xxx', function (req, res) {
 
 
 https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-stages.html
+
+
+[Complexities and Best Practices for AWS Lambda Logging](https://aws.amazon.com/blogs/apn/complexities-and-best-practices-for-aws-lambda-logging/)
