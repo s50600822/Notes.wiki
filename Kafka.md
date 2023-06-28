@@ -1,3 +1,6 @@
+https://docs.rackspace.com/blog/Apache-Kafka-Client-Benchmarks/
+
+Producer
 ```
 from confluent_kafka import Producer, KafkaError
 import json
