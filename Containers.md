@@ -12,6 +12,11 @@ CPE_NAME="cpe:2.3:o:amazon:amazon_linux:2"
 HOME_URL="https://amazonlinux.com/"
 ```
 
+CentOs
+```
+docker run -it --rm centos /bin/bash
+```
+
 
 JDK Secured
 ```
