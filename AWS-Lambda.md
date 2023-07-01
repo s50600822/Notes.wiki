@@ -21,3 +21,6 @@ https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-stages.htm
 
 
 [Complexities and Best Practices for AWS Lambda Logging](https://aws.amazon.com/blogs/apn/complexities-and-best-practices-for-aws-lambda-logging/)
+
+![lambdaInvocations](https://github.com/s50600822/Notes/assets/5586453/19b0e812-4323-4447-a4f1-3cf02cf0caa1)
+
