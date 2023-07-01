@@ -13,3 +13,5 @@
 
 
 [TAG Restricted IAM](https://repost.aws/en/knowledge-center/iam-tag-based-restriction-policies)
+
+[iam:PassRole](https://blog.rowanudell.com/iam-passrole-explained/)
