@@ -6,3 +6,6 @@ Field-level encryption adds an additional layer of security that lets you protec
 throughout system processing so that only certain applications can see it.
 
 ```
+
+
+[Failover - Origin Group](https://disaster-recovery.workshop.aws/en/labs/basics/cloudfront.html)
