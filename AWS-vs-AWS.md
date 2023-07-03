@@ -29,3 +29,6 @@ https://www.reddit.com/r/AWSCertifications/comments/uz4ow8/data_sync_vs_data_mig
 
 <img width="935" alt="Screenshot 2023-06-30 at 6 52 22 am" src="https://github.com/s50600822/Notes/assets/5586453/71a638d5-641c-4f99-9cd8-9136353a49e4">
 
+## LB
+[ALB vs NLB vs CLB ](https://aws.amazon.com/elasticloadbalancing/features/)
+
