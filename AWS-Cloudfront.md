@@ -8,4 +8,4 @@ throughout system processing so that only certain applications can see it.
 ```
 
 
-[Failover - Origin Group](https://disaster-recovery.workshop.aws/en/labs/basics/cloudfront.html)
+[Milti Region Failover - Origin Group](https://disaster-recovery.workshop.aws/en/labs/basics/cloudfront.html)
