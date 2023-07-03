@@ -55,6 +55,10 @@ https://aws.amazon.com/cloudfront/streaming/
 ## Compute Optimizer
 [Optimizing AWS Lambda cost and performance using AWS Compute Optimizer](https://aws.amazon.com/blogs/compute/optimizing-aws-lambda-cost-and-performance-using-aws-compute-optimizer/)
 
+## CloudTrail
+<img width="980" alt="Screenshot 2023-07-03 at 3 29 55 pm" src="https://github.com/s50600822/Notes/assets/5586453/cbfbdc27-7a1d-4d8d-ae66-33a30e4e66c3">
+
+
 ## DIRECT CONNECT 
 ### DIRECT CONNECT GATEWAY
 https://www.youtube.com/watch?v=X_4ekgRc4C8
