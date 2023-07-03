@@ -1,3 +1,8 @@
+
+![TLS](https://github.com/s50600822/Notes/assets/5586453/809e60f3-84b4-4c65-ac6a-471082621cd6)
+
+
+
 ## PKING TOOL
 ```
 openssl s_client -connect  google.com:443
