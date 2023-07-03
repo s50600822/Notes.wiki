@@ -8,3 +8,6 @@ https://aws.amazon.com/blogs/security/use-amazon-inspector-to-manage-your-build-
 git remote add origin  https://git-codecommit.us-east-1.amazonaws.com/v1/repos/aaa
 git push --set-upstream origin main
 ```
+
+
+[CodeDeploy - AppSpec - Lifecyclehook](https://docs.aws.amazon.com/codedeploy/latest/userguide/reference-appspec-file-structure-hooks.html)
