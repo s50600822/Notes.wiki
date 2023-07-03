@@ -1,5 +1,8 @@
 
 
+# OS Firewall
+https://www.cyberciti.biz/faq/set-up-a-basic-iptables-firewall-on-amazon-linux-ami/
+
 # process
 yum install -y procps
 
