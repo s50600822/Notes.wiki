@@ -6,3 +6,6 @@
 [Query for the latest Amazon Linux AMI IDs using AWS Systems Manager Parameter Store](https://aws.amazon.com/blogs/compute/query-for-the-latest-amazon-linux-ami-ids-using-aws-systems-manager-parameter-store/)
 
 https://github.com/aws-cloudformation/cloudformation-coverage-roadmap/issues/1097
+
+Using stack set:
+<img width="850" alt="Screenshot 2023-07-03 at 11 45 54 am" src="https://github.com/s50600822/Notes/assets/5586453/8a7f641f-8efb-4feb-8896-38ffbac48a1c">
