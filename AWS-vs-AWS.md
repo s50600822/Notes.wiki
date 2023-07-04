@@ -2,6 +2,21 @@
 ## Secrets
 https://acloudguru.com/blog/engineering/an-inside-look-at-aws-secrets-manager-vs-parameter-store
 
+
+Feature | Secret Manager | Parameter Store
+-- | -- | --
+Storage | Centralized storage for secrets | Key-value storage for configuration
+Secret Types | Supports various secret types | Only supports string values
+Encryption | Secrets encrypted at rest and in transit | Secrets encrypted at rest and in transit
+Access Control | Fine-grained IAM-based access control | Supports IAM-based access control
+Integration | Seamless integration with other Google Cloud services | Native integration with AWS services
+Versioning | Supports versioning of secrets | Does not support versioning
+Auditing | Logs and tracks secret access | Logs and tracks parameter access
+Secret Rotation | Supports automated secret rotation | Manual secret rotation
+Cross-Region Replication | Supports replication of secrets across regions | Does not support cross-region replication
+Cross Account | ✅︎ | ❌
+Cost | cheap | FREE for Standard
+
 ## Computer/Container
 <img width="595" alt="Screenshot 2023-06-29 at 3 52 58 pm" src="https://github.com/s50600822/Notes/assets/5586453/896a1ca2-f66d-4aa3-8d50-f96dfb04d99b">
 
