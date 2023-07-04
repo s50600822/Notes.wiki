@@ -117,6 +117,8 @@ https://docs.aws.amazon.com/pdfs/whitepapers/latest/aws-best-practices-ddos-resi
 ## Security Hub
 
 ![securityHub_OpenSearch_SIEM](https://github.com/s50600822/Notes/assets/5586453/dc6b1b3e-3126-4788-bc71-a855f9e89c75)
+[How to use AWS Security Hub and Amazon OpenSearch Service for SIEM](https://aws.amazon.com/blogs/security/how-to-use-aws-security-hub-and-amazon-opensearch-service-for-siem/)
+
 
 ## SQS
 https://docs.aws.amazon.com/autoscaling/ec2/userguide/ec2-auto-scaling-target-tracking-metric-math.html
