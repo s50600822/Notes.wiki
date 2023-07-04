@@ -114,6 +114,10 @@ https://www.youtube.com/watch?v=QaCfOatTIDA
 
 https://docs.aws.amazon.com/pdfs/whitepapers/latest/aws-best-practices-ddos-resiliency/aws-best-practices-ddos-resiliency.pdf
 
+## Security Hub
+
+![securityHub_OpenSearch_SIEM](https://github.com/s50600822/Notes/assets/5586453/dc6b1b3e-3126-4788-bc71-a855f9e89c75)
+
 ## SQS
 https://docs.aws.amazon.com/autoscaling/ec2/userguide/ec2-auto-scaling-target-tracking-metric-math.html
 
