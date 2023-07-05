@@ -105,6 +105,10 @@ https://catalog.us-east-1.prod.workshops.aws/workshops/31babd91-aa9a-4415-8ebf-c
 
 ### RDS For Oracle VS RDS For Custom Oracle - https://youtu.be/eWlgvtk6BpQ?t=343
 
+
+## Redshift
+[Connecting to Redshift](https://www.integrate.io/blog/generate-temporary-amazon-redshift-with-aws-iam/)
+
 ## S3
 https://docs.aws.amazon.com/AmazonS3/latest/userguide/PresignedUrlUploadObject.html
 AWS S3 Presigned URL Upload Tutorial in Python
