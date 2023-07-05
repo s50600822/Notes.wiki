@@ -56,6 +56,9 @@ https://aws.amazon.com/cloudfront/streaming/
 [Optimizing AWS Lambda cost and performance using AWS Compute Optimizer](https://aws.amazon.com/blogs/compute/optimizing-aws-lambda-cost-and-performance-using-aws-compute-optimizer/)
 
 ## CloudTrail
+
+[How to Easily Identify Your Federated Users by Using AWS CloudTrail](https://aws.amazon.com/blogs/security/how-to-easily-identify-your-federated-users-by-using-aws-cloudtrail/)
+
 <img width="980" alt="Screenshot 2023-07-03 at 3 29 55 pm" src="https://github.com/s50600822/Notes/assets/5586453/cbfbdc27-7a1d-4d8d-ae66-33a30e4e66c3">
 
 
