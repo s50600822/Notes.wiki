@@ -7,3 +7,5 @@ https://docs.aws.amazon.com/prescriptive-guidance/latest/patterns/automate-incid
 https://aws.amazon.com/blogs/security/how-to-perform-automated-incident-response-multi-account-environment
 
 https://docs.aws.amazon.com/guardduty/latest/ug/guardduty_findings_cloudwatch.html
+
+https://docs.aws.amazon.com/whitepapers/latest/aws-best-practices-ddos-resiliency/attack-surface-reduction.html
