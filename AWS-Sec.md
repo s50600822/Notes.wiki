@@ -1,3 +1,7 @@
 https://docs.aws.amazon.com/cloudhsm/latest/userguide/ssl-offload-overview.html
-https://docs.aws.amazon.com/prescriptive-guidance/latest/patterns/automate-incident-response-and-forensics.html
+
 https://docs.aws.amazon.com/cloudhsm/latest/userguide/ssl-offload.html
+
+https://docs.aws.amazon.com/prescriptive-guidance/latest/patterns/automate-incident-response-and-forensics.html
+
+https://aws.amazon.com/blogs/security/how-to-perform-automated-incident-response-multi-account-environment
