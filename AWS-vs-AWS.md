@@ -49,6 +49,7 @@ https://www.reddit.com/r/AWSCertifications/comments/uz4ow8/data_sync_vs_data_mig
 
 
 ###= Cloudfront
+
 https://aws.amazon.com/blogs/aws/introducing-cloudfront-functions-run-your-code-at-the-edge-with-low-latency-at-any-scale/
 <img width="629" alt="Screenshot 2023-07-07 at 3 02 45 pm" src="https://github.com/s50600822/Notes/assets/5586453/5e58d09d-2578-4197-878d-787952ae42e7">
 
