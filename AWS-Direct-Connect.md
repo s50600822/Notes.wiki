@@ -1,0 +1,1 @@
+https://repost.aws/knowledge-center/s3-bucket-access-direct-connect
