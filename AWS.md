@@ -132,6 +132,9 @@ https://docs.aws.amazon.com/autoscaling/ec2/userguide/ec2-auto-scaling-target-tr
 
 ## VPN
 [AWS re:Invent 2018: AWS VPN Solutions (NET304)](https://www.youtube.com/watch?v=qmKkbuS9gRs)
+
+[Introducing AWS Site-to-Site VPN Private IP VPNs](https://aws.amazon.com/de/blogs/networking-and-content-delivery/introducing-aws-site-to-site-vpn-private-ip-vpns/)
+
 ## WAF
 https://aws.amazon.com/blogs/security/centrally-manage-aws-waf-api-v2-and-aws-managed-rules-at-scale-with-firewall-manager/
 https://aws.amazon.com/about-aws/whats-new/2017/10/aws-waf-now-supports-geographic-match/
