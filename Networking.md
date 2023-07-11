@@ -1,5 +1,6 @@
 [iptables Demystified ](https://www.youtube.com/watch?v=-CraNvj48J0)
 
+[Border Gateway Protocol](https://www.youtube.com/watch?v=O6tCoD5c_U0)
 
 Over 10Gbps eg: [AWS Direct Connect](https://aws.amazon.com/directconnect/faqs/)
 
