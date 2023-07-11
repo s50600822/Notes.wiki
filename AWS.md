@@ -133,6 +133,8 @@ https://docs.aws.amazon.com/autoscaling/ec2/userguide/ec2-auto-scaling-target-tr
 ## VPN
 [AWS re:Invent 2018: AWS VPN Solutions (NET304)](https://www.youtube.com/watch?v=qmKkbuS9gRs)
 
+[AWS Summit DC 2022 - Connect your network to AWS with hybrid connectivity solutions](https://www.youtube.com/watch?v=uq8C-DmrKXc&t=535s)
+
 [Introducing AWS Site-to-Site VPN Private IP VPNs](https://aws.amazon.com/de/blogs/networking-and-content-delivery/introducing-aws-site-to-site-vpn-private-ip-vpns/)
 
 ## WAF
