@@ -103,8 +103,8 @@ https://github.com/thomas-schreiter/ingestion_benchmark
 https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.MultiAZSingleStandby.html
 https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/PostgreSQL-Lambda.html#PostgreSQL-Lambda-invoke
 https://www.linkedin.com/pulse/amazon-postgres-rds-integration-aws-lambda-match-made-anu-lyng/
-https://catalog.us-east-1.prod.workshops.aws/workshops/31babd91-aa9a-4415-8ebf-ce0a6556a216/en-US/enhanced-monitoring/review-em
-
+[Using Enhanced Monitoring to review OS metrics for RDS instance](https://catalog.us-east-1.prod.workshops.aws/workshops/31babd91-aa9a-4415-8ebf-ce0a6556a216/en-US/enhanced-monitoring/review-em)
+[Implement active-active replication with RDS Custom for Oracle](https://aws.amazon.com/blogs/database/part-1-implement-multi-master-replication-with-rds-custom-for-oracle-high-availability/)
 ### RDS For Oracle VS RDS For Custom Oracle - https://youtu.be/eWlgvtk6BpQ?t=343
 
 
