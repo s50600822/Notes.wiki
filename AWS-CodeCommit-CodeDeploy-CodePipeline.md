@@ -11,3 +11,5 @@ git push --set-upstream origin main
 
 
 [CodeDeploy - AppSpec - Lifecyclehook](https://docs.aws.amazon.com/codedeploy/latest/userguide/reference-appspec-file-structure-hooks.html)
+
+[CodeDeploy - Lambda - Appspec Shenanigan](https://repost.aws/en/questions/QUiKyt_-5-SdW2Gia9ICH7dA/canary-deployments-for-lambda-using-codedeploy-with-codepipeline)
