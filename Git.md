@@ -13,3 +13,7 @@ Thumbs.db
 
 ```
 git config --global core.excludesfile ~/.gitignore
+
+
+
+https://stackoverflow.com/questions/3959924/whats-the-difference-between-git-clone-mirror-and-git-clone-bare
