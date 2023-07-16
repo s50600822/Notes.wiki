@@ -14,7 +14,7 @@ https://www.youtube.com/watch?v=xH6hAW3EqLk
 https://www.oauth.com/playground/index.html
 
 
-| Feature | SAML | OpenID Connect |
+| Feature | SAML | [https://docs.github.com/en/actions/deployment/security-hardening-your-deployments/about-security-hardening-with-openid-connect](OIDC) |
 |---|---|---|
 | Protocol | XML | JSON |
 | Authentication data | Assertions | ID tokens |
