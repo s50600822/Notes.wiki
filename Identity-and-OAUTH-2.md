@@ -14,7 +14,7 @@ https://www.youtube.com/watch?v=xH6hAW3EqLk
 https://www.oauth.com/playground/index.html
 
 
-| Feature | SAML | [https://docs.github.com/en/actions/deployment/security-hardening-your-deployments/about-security-hardening-with-openid-connect](OIDC) |
+| Feature | SAML | OIDC |
 |---|---|---|
 | Protocol | XML | JSON |
 | Authentication data | Assertions | ID tokens |
@@ -29,3 +29,7 @@ Your existing infrastructure: If you already have an implementation of SAML, the
 Your developer resources: If you have a team of experienced developers, then you may be able to implement SAML. If you have limited developer resources, then OpenID Connect may be a better choice.
 
 Your compliance requirements: If you have strict compliance requirements, then SAML may be a better choice. OpenID Connect is still a relatively new standard, so it may not be the best choice for applications that need to meet strict compliance requirements.
+
+
+
+[https://docs.github.com/en/actions/deployment/security-hardening-your-deployments/about-security-hardening-with-openid-connect](OIDC)
