@@ -35,3 +35,5 @@ Your compliance requirements: If you have strict compliance requirements, then S
 https://docs.github.com/en/actions/deployment/security-hardening-your-deployments/about-security-hardening-with-openid-connect
 
 https://awsbites.com/45-what-s-the-magic-of-oidc-identity-providers
+
+https://faun.pub/how-to-access-aws-services-from-eks-ab5fa003a1b6
