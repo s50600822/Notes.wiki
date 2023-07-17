@@ -1,1 +1,0 @@
-AWS fixed it all within a week after the report, which is pretty cool.
