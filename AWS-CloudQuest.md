@@ -6,8 +6,10 @@ Labuser does not have permission to create the necessary S3 Endpoint.
 
 <img width="1337" alt="Screenshot 2023-07-17 at 10 38 12 pm" src="https://github.com/s50600822/Notes/assets/5586453/5662640e-8732-4d73-aae8-3ebc799040ad">
 
-
+Error on AWS Console:
+```
 You are not authorized to perform this operation. Encoded authorization failure message: FDOXu_c_YtORioaR476fIxxenaZBBKsA-sr2i5TwuYUoK-k_bEryU4XyNZxO3yeufJktzRohM4NhTUPTel3VJ0DdJ_8w4-TBKpl2O3AL0kDlgRzjquYaKwgtlHtdepqvTrt3fFf1HA2tihQ-djQzT2ODcl3kvpWBexpkuoK5UwMAp5KR3pqLpjS_ps0h8Xw4seDnORkaTOvWDd7i6yROEILdQ2CN2XgrEcugoL1ewdMa6yOUH6OgouCgQ0F9oeDYemSDB9ujBHHmwfas7bN7MP7afbCGbBcjaA6L_NX5kEN2-of942-qNgdvOekNZXIWaXZMq3qtaICfAJddHMw6IHpWsZe8MoPeHJhVob32wZ8Omobdbg0ub_zasqpZQHIwHVUyefzrbMTGiw60m8kyxr2bUpTvOV7sGAToK9koWPqu9fHGCqaxagPeFG7IiKnyHsEOyzCKBK4iJMOJwpk_O0FevvoOqiVTM4hEN3puA6Sg4zP8L58EOpz0WyDFnrOm9GzhzLvf7x9OqlXwytwTflmXWm1zGYdm9uv7KCpIB1mpB1EdTjElflMd_b079Rs1xxlS7NEynEZYs55eFf3czY9QUZwtft0xFSmbcM2MTZbzfiCMo7hppnfnnML7G1yfMlCxeA
+```
 
 Req header
 ```
