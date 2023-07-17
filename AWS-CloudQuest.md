@@ -24,7 +24,8 @@ Response
 
 
 # Networking - Intelligent Application Protection
-Labuser does not have permission to use Cloud9
+Labuser does not have permission to use Cloud9. There seems to be some necessary file inside cloud9 env that user needs to use to initiate shady requests to verify WAF Web ACL.
+
 <img width="1382" alt="Screenshot 2023-07-18 at 12 07 25 am" src="https://github.com/s50600822/Notes/assets/5586453/e82de667-9036-4d01-907c-f0e201f1c076">
 
 <img width="1410" alt="Screenshot 2023-07-18 at 12 06 22 am" src="https://github.com/s50600822/Notes/assets/5586453/d784c9ba-03c8-43bd-886d-0f53fbe7a8ed">
