@@ -1,7 +1,7 @@
 # Networking - Securing Hybrid Access
 Labuser does not have permission to create the necessary S3 Endpoint. 
 
-Issue: **The tagging ** - Remove the tag that added by default and all is good.
+Issue: **TAG** - Remove the tag that was added by default and all is good.
 
 <img width="1432" alt="Screenshot 2023-07-17 at 10 57 28 pm" src="https://github.com/s50600822/Notes/assets/5586453/ee5e7f98-2521-49dd-a0e3-94b6496db0ee">
 
