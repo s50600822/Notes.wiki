@@ -57,6 +57,10 @@ https://aws.amazon.com/cloudfront/streaming/
 ## Compute Optimizer
 [Optimizing AWS Lambda cost and performance using AWS Compute Optimizer](https://aws.amazon.com/blogs/compute/optimizing-aws-lambda-cost-and-performance-using-aws-compute-optimizer/)
 
+## Control Tower
+[AWS Summit DC 2022 - Building and governing multi-accounts using AWS Control Tower
+](https://www.youtube.com/watch?v=agpyuvRv5oo)
+
 ## CloudTrail
 
 [How to Easily Identify Your Federated Users by Using AWS CloudTrail](https://aws.amazon.com/blogs/security/how-to-easily-identify-your-federated-users-by-using-aws-cloudtrail/)
