@@ -15,3 +15,7 @@ Over 10Gbps eg: [AWS Direct Connect](https://aws.amazon.com/directconnect/faqs/)
 | 3600           | 60             | 1              | 0.041667     | 4.5                    | 4.5 terabytes   |
 | 86400          | 1440           | 24             | 1            | 108                    | 108 terabytes   |
 | 2592000        | 43200          | 720            | 30           | 3240                   | 3.24 petabytes  |
+
+
+
+https://xebia.com/blog/latency-based-routing-in-aws/
