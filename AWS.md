@@ -15,9 +15,7 @@ Availability (%) | Downtime (per year)
 https://app.diagrams.net/
 
 
-https://d1.awsstatic.com/training-and-certification/docs-sa-assoc/AWS-Certified-Solutions-Architect-Associate_Exam-Guide.pdf
 
-https://aws.amazon.com/blogs/mt/aws-offerings-available-to-support-your-cloud-migration/#:~:text=AWS%20Application%20Migration%20Service%20(MGN,premises%20and%20AWS%20storage%20services
 ## AMPLIFY
 
 [Build a Full-Stack React Application](https://aws.amazon.com/getting-started/hands-on/build-react-app-amplify-graphql/module-one/?e=gs2020&p=build-a-react-app-intro)
@@ -60,6 +58,8 @@ https://aws.amazon.com/cloudfront/streaming/
 ## Control Tower
 [AWS Summit DC 2022 - Building and governing multi-accounts using AWS Control Tower
 ](https://www.youtube.com/watch?v=agpyuvRv5oo)
+
+[Configure AWS Control Tower to Send Amazon VPC Flow Logs to Splunk](https://www.youtube.com/watch?v=OIxH_22SZy4)
 
 ## CloudTrail
 
