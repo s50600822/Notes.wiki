@@ -33,7 +33,7 @@ https://www.jeremydaly.com/aurora-serverless-the-good-the-bad-and-the-scalable/
 
 ![auroraserverless_capacity](https://github.com/s50600822/Notes/assets/5586453/8667330b-204b-4bc0-bf3c-6cb14d844c63)
 
-#### V2 
+#### AURORA SERVERLESS V2 
 https://www.youtube.com/watch?v=uZJMrciwBYo
 
 ## ASG
