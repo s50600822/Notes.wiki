@@ -24,6 +24,8 @@ https://app.diagrams.net/
 
 ## AURORA
 
+[aurora-global-database-write-forwarding](https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-global-database-write-forwarding.html)
+
 ### AURORA SERVERLESS
 
 incurs no cost when idle
