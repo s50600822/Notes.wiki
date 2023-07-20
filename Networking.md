@@ -19,4 +19,5 @@ Over 10Gbps eg: [AWS Direct Connect](https://aws.amazon.com/directconnect/faqs/)
 
 
 https://xebia.com/blog/latency-based-routing-in-aws/
+
 https://docs.aws.amazon.com/whitepapers/latest/building-scalable-secure-multi-vpc-network-infrastructure/transit-vpc-solution.html
