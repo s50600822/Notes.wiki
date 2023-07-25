@@ -1,3 +1,10 @@
+# Emmergency Care With Connected Ambulance
+No Cloud9 was provisioned for this lab and lab user don't have permission to create one
+<img width="1379" alt="Screenshot 2023-07-26 at 6 03 19 am" src="https://github.com/s50600822/Notes/assets/5586453/aabe2c7a-49f1-41db-9744-6fa147160560">
+
+<img width="1381" alt="Screenshot 2023-07-26 at 6 03 05 am" src="https://github.com/s50600822/Notes/assets/5586453/3363a6ed-1812-4c90-a646-d9d775662c17">
+
+
 # Remediate HIPPA Findings
 
 AWSConfigRemediation-DisablePublicAccessToRDSInstance has a validation on input DbiResourceId, that the id has to start with "db-", which our db is not "patientdata" is what provisioned. The LabUser has no permission to edit the RDSId or clone the Remediation document to change the validation.
