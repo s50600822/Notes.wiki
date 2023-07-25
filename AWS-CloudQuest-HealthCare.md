@@ -1,6 +1,6 @@
 # Remediate HIPPA Findings
 
-<img width="1315" alt="Screenshot 2023-07-26 at 2 33 14 am" src="https://github.com/s50600822/Notes/assets/5586453/2544e5bf-a61f-433d-be90-0218b8da5972">
+<img width="1315" alt="Screenshot 2023-07-26 at 2 33 14 am" src="https://github.com/s50600822/Notes/assets/5586453/4dfff8f0-3bf7-48c3-81a4-92c7e0095cd8">
 
 res
 ```
