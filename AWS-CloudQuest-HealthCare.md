@@ -11,7 +11,7 @@ AWSConfigRemediation-DisablePublicAccessToRDSInstance has a validation on input 
 
 
 
-res
+Error Response:
 ```
 {
     "payload": {
