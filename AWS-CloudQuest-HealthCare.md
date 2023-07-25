@@ -1,5 +1,7 @@
 # Remediate HIPPA Findings
 
+AWSConfigRemediation-DisablePublicAccessToRDSInstance has a validation on input DbiResourceId, that the id has to start with "db-", which our db is not "patientdata" is what provisioned. The LabUser has no permission to edit the RDSId or clone the Remediation document to change the validation.
+
 <img width="1315" alt="Screenshot 2023-07-26 at 2 33 14 am" src="https://github.com/s50600822/Notes/assets/5586453/4dfff8f0-3bf7-48c3-81a4-92c7e0095cd8">
 
 <img width="1349" alt="Screenshot 2023-07-26 at 2 32 39 am" src="https://github.com/s50600822/Notes/assets/5586453/00804ed6-19e2-4cf1-9deb-30bc10eb6ca7">
