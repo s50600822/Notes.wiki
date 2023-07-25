@@ -75,6 +75,7 @@ Error Response:
 ```
 
 # Insights with Amazon HealthLake
+The step where we need to grant Quicksight permission to datalake is broken, the UI will not prompt any value for auto-complete and won't let you input anything. I tried to edit page source of the field to submit but it didn't work either.
 
 <img width="1097" alt="Screenshot 2023-07-25 at 10 41 12 pm" src="https://github.com/s50600822/Notes/assets/5586453/2996dc3f-3b6f-4d1e-9842-d885598fad08">
 
