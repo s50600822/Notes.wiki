@@ -1,5 +1,5 @@
 # Emmergency Care With Connected Ambulance
-No Cloud9 was provisioned for this lab and lab user don't have permission to create one
+No Cloud9 was provisioned for this lab and lab users don't have permission to create one. There is a Cloudformation stack that seemingly mean to create Cloud9 - aws-cloud9-connected-ambulance - however it only creates EC2 and SecurityGroup.
 <img width="1379" alt="Screenshot 2023-07-26 at 6 03 19 am" src="https://github.com/s50600822/Notes/assets/5586453/aabe2c7a-49f1-41db-9744-6fa147160560">
 
 <img width="1381" alt="Screenshot 2023-07-26 at 6 03 05 am" src="https://github.com/s50600822/Notes/assets/5586453/3363a6ed-1812-4c90-a646-d9d775662c17">
