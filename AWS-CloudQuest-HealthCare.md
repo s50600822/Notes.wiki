@@ -1,3 +1,70 @@
+# Remediate HIPPA Findings
+
+<img width="1315" alt="Screenshot 2023-07-26 at 2 33 14 am" src="https://github.com/s50600822/Notes/assets/5586453/2544e5bf-a61f-433d-be90-0218b8da5972">
+
+res
+```
+{
+    "payload": {
+        "remediationExecutionStatuses": [
+            {
+                "resourceKey": {
+                    "resourceType": "AWS::RDS::DBInstance",
+                    "resourceId": "db-TAL4A76GQY4LGPPLATGBY4LPWA"
+                },
+                "state": "FAILED",
+                "stepDetails": [
+                    {
+                        "name": "Initialization",
+                        "state": "FAILED",
+                        "errorMessage": "Invalid execution parameters sent to Systems Automation. Parameter \"DbiResourceId\" has value \"patientdata\" not matching \"db-[A-Z0-9]{26}\".",
+                        "startTime": "2023-07-25T16:22:59.033Z",
+                        "stopTime": "2023-07-25T16:22:59.033Z"
+                    }
+                ],
+                "invocationTime": "2023-07-25T16:22:59.033Z",
+                "lastUpdatedTime": "2023-07-25T16:22:59.035Z"
+            }
+        ],
+        "sdkResponseMetadata": {
+            "metadata": {
+                "AWS_REQUEST_ID": "b89745a1-4798-4e30-bc97-090079a94f85"
+            }
+        },
+        "sdkHttpMetadata": {
+            "allHeaders": {
+                "Strict-Transport-Security": [
+                    "max-age\u003d86400"
+                ],
+                "x-amzn-RequestId": [
+                    "b89745a1-4798-4e30-bc97-090079a94f85"
+                ],
+                "Content-Length": [
+                    "499"
+                ],
+                "Date": [
+                    "Tue, 25 Jul 2023 16:25:17 GMT"
+                ],
+                "Content-Type": [
+                    "application/x-amz-json-1.1"
+                ]
+            },
+            "httpHeaders": {
+                "Content-Length": "499",
+                "Content-Type": "application/x-amz-json-1.1",
+                "Date": "Tue, 25 Jul 2023 16:25:17 GMT",
+                "Strict-Transport-Security": "max-age\u003d86400",
+                "x-amzn-RequestId": "b89745a1-4798-4e30-bc97-090079a94f85"
+            },
+            "httpStatusCode": 200
+        }
+    },
+    "message": null,
+    "errorCode": null,
+    "statusCode": "OK"
+}
+```
+
 # Insights with Amazon HealthLake
 
 <img width="1097" alt="Screenshot 2023-07-25 at 10 41 12 pm" src="https://github.com/s50600822/Notes/assets/5586453/2996dc3f-3b6f-4d1e-9842-d885598fad08">
