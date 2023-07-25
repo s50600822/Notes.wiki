@@ -5,6 +5,10 @@
 <img width="1349" alt="Screenshot 2023-07-26 at 2 32 39 am" src="https://github.com/s50600822/Notes/assets/5586453/00804ed6-19e2-4cf1-9deb-30bc10eb6ca7">
 
 
+<img width="1362" alt="Screenshot 2023-07-26 at 2 42 05 am" src="https://github.com/s50600822/Notes/assets/5586453/e669c60e-4894-4f44-a42c-585972c7871d">
+
+
+
 res
 ```
 {
