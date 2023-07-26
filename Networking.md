@@ -1,3 +1,5 @@
+[Global Accelerator speedtest](https://speedtest.globalaccelerator.aws/#/)
+
 [iptables Demystified ](https://www.youtube.com/watch?v=-CraNvj48J0)
 
 [Border Gateway Protocol](https://www.youtube.com/watch?v=O6tCoD5c_U0)
