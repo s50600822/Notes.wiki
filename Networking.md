@@ -19,9 +19,10 @@ Over 10Gbps eg: [AWS Direct Connect](https://aws.amazon.com/directconnect/faqs/)
 | 2592000        | 43200          | 720            | 30           | 3240                   | 3.24 petabytes  |
 
 
+[Latency](https://xebia.com/blog/latency-based-routing-in-aws/)
 
-https://xebia.com/blog/latency-based-routing-in-aws/
+[Transit VPC](https://docs.aws.amazon.com/whitepapers/latest/building-scalable-secure-multi-vpc-network-infrastructure/transit-vpc-solution.html)
 
-https://docs.aws.amazon.com/whitepapers/latest/building-scalable-secure-multi-vpc-network-infrastructure/transit-vpc-solution.html
+[Find Most talkative ENI ](https://repost.aws/en/knowledge-center/vpc-find-traffic-sources-nat-gateway)
 
-https://repost.aws/en/knowledge-center/vpc-find-traffic-sources-nat-gateway
+[Simplify DNS management in a multi-account environment with Route 53 Resolver](https://aws.amazon.com/blogs/security/simplify-dns-management-in-a-multiaccount-environment-with-route-53-resolver/)
