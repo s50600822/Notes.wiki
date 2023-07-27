@@ -30,3 +30,5 @@ Over 10Gbps eg: [AWS Direct Connect](https://aws.amazon.com/directconnect/faqs/)
 [VPC Sharing](https://aws.amazon.com/blogs/networking-and-content-delivery/vpc-sharing-key-considerations-and-best-practices/)
 
 [EC2 DNS](https://repost.aws/knowledge-center/ec2-static-dns-ubuntu-debian)
+
+[PrivateLink - VPC Endpoint to NLB](https://aws.amazon.com/blogs/networking-and-content-delivery/application-load-balancer-type-target-group-for-network-load-balancer/)
