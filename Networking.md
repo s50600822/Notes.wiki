@@ -28,3 +28,5 @@ Over 10Gbps eg: [AWS Direct Connect](https://aws.amazon.com/directconnect/faqs/)
 [Simplify DNS management in a multi-account environment with Route 53 Resolver](https://aws.amazon.com/blogs/security/simplify-dns-management-in-a-multiaccount-environment-with-route-53-resolver/)
 
 [VPC Sharing](https://aws.amazon.com/blogs/networking-and-content-delivery/vpc-sharing-key-considerations-and-best-practices/)
+
+[EC2 DNS](https://repost.aws/knowledge-center/ec2-static-dns-ubuntu-debian)
