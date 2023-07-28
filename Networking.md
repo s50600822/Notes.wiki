@@ -32,3 +32,6 @@ Over 10Gbps eg: [AWS Direct Connect](https://aws.amazon.com/directconnect/faqs/)
 [EC2 DNS](https://repost.aws/knowledge-center/ec2-static-dns-ubuntu-debian)
 
 [PrivateLink - VPC Endpoint to NLB](https://aws.amazon.com/blogs/networking-and-content-delivery/application-load-balancer-type-target-group-for-network-load-balancer/)
+
+# BGP
+[MED](https://www.youtube.com/watch?v=rEjaWqbOX_o)
