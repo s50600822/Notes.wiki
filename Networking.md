@@ -2,7 +2,6 @@
 
 [iptables Demystified ](https://www.youtube.com/watch?v=-CraNvj48J0)
 
-[Border Gateway Protocol](https://www.youtube.com/watch?v=O6tCoD5c_U0)
 
 Over 10Gbps eg: [AWS Direct Connect](https://aws.amazon.com/directconnect/faqs/)
 
@@ -37,6 +36,7 @@ Over 10Gbps eg: [AWS Direct Connect](https://aws.amazon.com/directconnect/faqs/)
 
 # BGP
 [BGP](https://www.youtube.com/watch?v=6XW5cRa3ZKM)
+[BGP](https://www.youtube.com/watch?v=O6tCoD5c_U0)
 
 [MED](https://www.youtube.com/watch?v=rEjaWqbOX_o)
 
