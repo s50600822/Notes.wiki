@@ -35,9 +35,9 @@ Over 10Gbps eg: [AWS Direct Connect](https://aws.amazon.com/directconnect/faqs/)
 [IPv6 Gravition](https://www.performancemagic.com/can_i_ipv6_graviton/)
 
 # BGP
-[BGP](https://www.youtube.com/watch?v=6XW5cRa3ZKM)
+[BGP - LearnCantrill](https://www.youtube.com/watch?v=6XW5cRa3ZKM)
 
-[BGP](https://www.youtube.com/watch?v=O6tCoD5c_U0)
+[BGP - Computerphile](https://www.youtube.com/watch?v=O6tCoD5c_U0)
 
 [MED](https://www.youtube.com/watch?v=rEjaWqbOX_o)
 
