@@ -33,6 +33,8 @@ Over 10Gbps eg: [AWS Direct Connect](https://aws.amazon.com/directconnect/faqs/)
 
 [PrivateLink - VPC Endpoint to NLB](https://aws.amazon.com/blogs/networking-and-content-delivery/application-load-balancer-type-target-group-for-network-load-balancer/)
 
+[IPv6 Gravition](https://www.performancemagic.com/can_i_ipv6_graviton/)
+
 # BGP
 [BGP](https://www.youtube.com/watch?v=6XW5cRa3ZKM)
 
