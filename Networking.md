@@ -37,3 +37,5 @@ Over 10Gbps eg: [AWS Direct Connect](https://aws.amazon.com/directconnect/faqs/)
 [BGP](https://www.youtube.com/watch?v=6XW5cRa3ZKM)
 
 [MED](https://www.youtube.com/watch?v=rEjaWqbOX_o)
+
+[BGP hijack origin detection](https://blog.cloudflare.com/bgp-hijack-detection/)
