@@ -9,3 +9,6 @@ https://github.com/aws-cloudformation/cloudformation-coverage-roadmap/issues/109
 
 Using stack set:
 <img width="850" alt="Screenshot 2023-07-03 at 11 45 54 am" src="https://github.com/s50600822/Notes/assets/5586453/8a7f641f-8efb-4feb-8896-38ffbac48a1c">
+
+
+https://github.com/awsdocs/aws-cloudformation-user-guide/blob/main/doc_source/intrinsic-function-reference-importvalue.md
