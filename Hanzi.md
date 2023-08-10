@@ -126,6 +126,7 @@ unknown
 杯莫停
 何必有我
 ```
+![biao-ren-blades-of-the-guardians](https://github.com/s50600822/Notes/assets/5586453/808a3ef6-b661-4211-8cc8-511b1126f8c6)
 
 -------
 
