@@ -3,6 +3,9 @@ https://en.wiktionary.org/wiki/Appendix:Mandarin_Pinyin/Table_of_General_Standar
 http://itre.cis.upenn.edu/~myl/languagelog/archives/002379.html
 
 https://languagelog.ldc.upenn.edu/nll/?p=93
+
+https://lingua.mtsu.edu/chinese-computing/statistics/char/list.php
+
 ***
 ### 无题
 ```
