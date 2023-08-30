@@ -2,3 +2,4 @@
 
 
 [LOSS F](https://www.cafe-encounter.net/p2735/why-use-y%E2%8B%85logy-1-y%E2%8B%85log1-y-as-a-loss-function)
+[LOSS F EXPLAINED](https://www.youtube.com/watch?v=QBbC3Cjsnjg)
