@@ -2,9 +2,12 @@
 
 LOSS FUNCTION
 
-[LEC](https://www.youtube.com/watch?v=h7iBpEHGVNc) 
+[Lecture 3 | Loss Functions and Optimization](https://www.youtube.com/watch?v=h7iBpEHGVNc) 
 
-[LOSS F](https://www.cafe-encounter.net/p2735/why-use-y%E2%8B%85logy-1-y%E2%8B%85log1-y-as-a-loss-function)
+[cafe-encounter.net](https://www.cafe-encounter.net/p2735/why-use-y%E2%8B%85logy-1-y%E2%8B%85log1-y-as-a-loss-function)
 
 
-[LOSS F EXPLAINED](https://www.youtube.com/watch?v=QBbC3Cjsnjg)
+[Loss Functions - EXPLAINED!](https://www.youtube.com/watch?v=QBbC3Cjsnjg)
+
+
+[Cross Entropy Loss Error Function - ML for beginners!](https://www.youtube.com/watch?v=EJRFP3WmS6Q)
