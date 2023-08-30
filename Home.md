@@ -6,4 +6,4 @@
 
 [AWS Solutions](https://aws.amazon.com/solutions/)
 
-[algo](https://algorithm-visualizer.org/)
+[Algo](https://algorithm-visualizer.org/)
