@@ -11,3 +11,6 @@ LOSS FUNCTION
 
 
 [Cross Entropy Loss Error Function - ML for beginners!](https://www.youtube.com/watch?v=EJRFP3WmS6Q)
+
+
+[customer segmentation](https://towardsdatascience.com/customer-segmentation-using-k-means-clustering-d33964f238c3)
