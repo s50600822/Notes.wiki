@@ -1,5 +1,8 @@
 [Precision Accuracy Recall](https://www.mage.ai/blog/definitive-guide-to-accuracy-precision-recall-for-product-developers)
 
+[Precision Accuracy Recall - Apples Oranges](https://www.youtube.com/watch?v=qWfzIYCvBqo)
+
+
 [DBSCAN](https://pro.arcgis.com/en/pro-app/latest/tool-reference/spatial-statistics/how-density-based-clustering-works.htm#:~:text=The%20Density%2Dbased%20Clustering%20tool,cluster%20are%20labeled%20as%20noise.)
 
 LOSS FUNCTION
