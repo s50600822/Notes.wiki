@@ -29,4 +29,4 @@ LOSS FUNCTION
 
 [customer segmentation](https://towardsdatascience.com/customer-segmentation-using-k-means-clustering-d33964f238c3)
 ---
-[Receiver Operating Characteristic curve](https://developers.google.com/machine-learning/crash-course/classification/roc-and-auc#:~:text=An%20ROC%20curve%20(receiver%20operating,model%20at%20all%20classification%20thresholds.)
+[Receiver Operating Characteristic curve](https://developers.google.com/machine-learning/crash-course/classification/roc-and-auc#:~:text=An%20ROC%20curve%20
