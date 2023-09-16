@@ -1,9 +1,9 @@
 
 
 ## Docker setting:
-for example when you need to disabled K8S
+for example when you need to disable K8S (set kubernetesEnabled --> false in settings.json)
 ```
-cd /Users/hoaphan/Library/Group Containers/group.com.docker
+cd /Users/hoaphan/Library/Group\ Containers/group.com.docker/
 ```
 ---
 There are two ways of configuring Docker to use another Docker Engine UNIX socket:
