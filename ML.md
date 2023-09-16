@@ -12,7 +12,7 @@ https://www.youtube.com/watch?v=lNgSBda0c7s
 [Precision Accuracy Recall - Apples Oranges](https://www.youtube.com/watch?v=qWfzIYCvBqo)
 
 
-[DBSCAN](https://pro.arcgis.com/en/pro-app/latest/tool-reference/spatial-statistics/how-density-based-clustering-works.htm#:~:text=The%20Density%2Dbased%20Clustering%20tool,cluster%20are%20labeled%20as%20noise.)
+[DBSCAN](https://developers.google.com/machine-learning/crash-course/classification/roc-and-auc)
 
 LOSS FUNCTION
 
