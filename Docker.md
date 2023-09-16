@@ -1,5 +1,11 @@
 
 
+## Docker setting:
+for example when you need to disabled K8S
+```
+cd /Users/hoaphan/Library/Group Containers/group.com.docker
+```
+---
 There are two ways of configuring Docker to use another Docker Engine UNIX socket:
 
 By setting the DOCKER_HOST environment variable to the other engine's socket path, like export DOCKER_HOST=unix:///var/run/docker.sock
