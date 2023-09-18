@@ -1,3 +1,10 @@
+### profile - similar to bash profile or zshrc
+
+```
+code  C:\Users\PC\Documents\WindowsPowerShell\profile.ps1
+```
+while `~` is intepreted as `C:\Users\PC`, `code  ~\Documents\WindowsPowerShell\profile.ps1` doesn't work. It's kind of retarded.
+
 ### Create Dir
 ```
 New-Item -Path C:\Users\PC\Website -ItemType Directory
