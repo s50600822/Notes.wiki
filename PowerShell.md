@@ -1,3 +1,8 @@
+### Create Dir
+```
+New-Item -Path C:\Users\PC\Website -ItemType Directory
+```
+
 ### find where an exec is
 ```
 (Get-Command SomeExec).Path
