@@ -42,18 +42,18 @@ function flatten {
   }
 ```
 
-Set Alias
+### Set Alias
 below is a bad example because the argument will not work
 ```
 Set-Alias -Name cdy -Value "cd Z:\dev\code\youtube-dl\"
 ```
-Remove Alias
+### Remove Alias
 ```
 Remove-Item alias:cdy
 ```
 
 
-DNS
+### DNS
 ```
 $domain = "services.gradle.org"
 $ip = Resolve-DnsName $domain | Where-Object {$_.IPAddress -ne $null} | Select-Object -First 1 -ExpandProperty IPAddress
@@ -61,7 +61,7 @@ Write-Host "Resolved $domain to IP address: $ip"
 ```
 
 
-get all H264
+### get all H264
 ```
 function Get-H264Mp4Files {
     # Get all MP4 files in current directory and subdirectories
@@ -83,7 +83,7 @@ function Get-H264Mp4Files {
 }  
 ```
 
-ToH265Mp4
+### ToH265Mp4
 ```
 function Convert-ToH265Mp4 {
     param(
