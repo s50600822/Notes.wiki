@@ -9,7 +9,8 @@ logging.level.io.netty.resolver.dns
 
 [structure](https://edmundkirwan.com/general/netty.html)
 
-
+---
 User guide
 
 [5x](https://github.com/netty/netty/wiki/User-guide-for-5.x)
+---
