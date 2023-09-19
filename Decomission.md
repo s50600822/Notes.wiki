@@ -1,0 +1,8 @@
+[no funeral](https://www.nsw.gov.au/family-and-relationships/deaths/after-a-death/organise-a-funeral-or-memorial-service/different-types-of-services#:~:text=You%20are%20not%20legally%20required%20to%20hold%20a%20service.)
+```
+If you do not want to hold a service 
+You are not legally required to hold a service.
+
+However, if you do not hold an official service, you will still need to organize what's referred to as a 'no service, no attendance' burial or cremation. The cheapest option for this is direct cremation.
+
+```
