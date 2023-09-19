@@ -14,7 +14,7 @@ Test and Debug Test
 Issues:
 - Java 17 now, com.netflix.conductor.core.events.ScriptEvaluator should be broken since:
 ```
-        // Unless plugging in a third party 
+        // Unless plugging in a third party, Nashorn was removed since 15
         
         ScriptEngine engine = new ScriptEngineManager().getEngineByName("Nashorn");
         System.out.println(engine);// should be null 
