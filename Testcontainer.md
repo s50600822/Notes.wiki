@@ -2,3 +2,6 @@ https://github.com/testcontainers/testcontainers-java/blob/main/core/src/main/ja
 
 
 https://testcontainers.com/
+
+
+[M1 Issue](https://github.com/testcontainers/testcontainers-java/issues/3610)
