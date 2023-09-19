@@ -6,7 +6,7 @@ for example when you need to disable K8S (set kubernetesEnabled --> false in set
 cd /Users/hoaphan/Library/Group\ Containers/group.com.docker/
 ```
 
-**It'd be cool if Docker had a non-blocking option to disable K8S**
+**It'd be cool if Docker had a non-blocking option to disable K8S so people can neutralize deadlock and reset their broken cluster **
 
 ---
 There are two ways of configuring Docker to use another Docker Engine UNIX socket:
