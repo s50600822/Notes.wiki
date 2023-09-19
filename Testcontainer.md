@@ -1,9 +1,16 @@
-https://github.com/testcontainers/testcontainers-java/blob/main/core/src/main/java/org/testcontainers/dockerclient/DockerClientProviderStrategy.java
 
 
-https://testcontainers.com/
+[web](https://testcontainers.com/)
 
+## Issues
 
-[M1 Issue](https://github.com/testcontainers/testcontainers-java/issues/3610)
+[M1](https://github.com/testcontainers/testcontainers-java/issues/3610)
 
-[JNA Github](https://github.com/java-native-access/jna)
+[src](https://github.com/testcontainers/testcontainers-java/blob/main/core/src/main/java/org/testcontainers/dockerclient/DockerClientProviderStrategy.java
+)
+
+## JNA
+
+[src](https://github.com/java-native-access/jna)
+
+[mvn](https://mvnrepository.com/artifact/net.java.dev.jna/jna)
