@@ -6,6 +6,19 @@
 
 
 
+Test and Debug Test
 ```
 ./gradlew :conductor-java-sdk:test --tests WorkflowCreationTests --debug-jvm
+```
+
+Issues:
+- Java 17 now, com.netflix.conductor.core.events.ScriptEvaluator should be broken since:
+```
+        // Unless plugging in a third party 
+        
+        ScriptEngine engine = new ScriptEngineManager().getEngineByName("Nashorn");
+        System.out.println(engine);// should be null 
+
+        java.util.List<ScriptEngineFactory> eF = new ScriptEngineManager().getEngineFactories();
+        System.out.println(eF.size());// should be empty 
 ```
