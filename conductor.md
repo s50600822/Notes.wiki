@@ -34,7 +34,7 @@ See [dep](https://github.com/Netflix/conductor/blob/main/build.gradle)
 
 ## Test Config
 ### Server
-eg at test-server.properties:
+eg at test-server.properties, enabling http://localhost:8080/actuator:
 ```
 management.endpoints.web.exposure.include=*
 management.endpoints.env.exposure.include=*
