@@ -30,4 +30,4 @@ classpath 'org.springframework.boot:spring-boot-gradle-plugin:2.7.3'
 ```
 See [dep](https://github.com/Netflix/conductor/blob/main/build.gradle)
 
-[doc](https://docs.spring.io/spring-boot/docs/2.7.3/reference/htmlsingle/#actuator)
+[springboot doc](https://docs.spring.io/spring-boot/docs/2.7.3/reference/htmlsingle/#actuator)
