@@ -31,3 +31,13 @@ classpath 'org.springframework.boot:spring-boot-gradle-plugin:2.7.3'
 See [dep](https://github.com/Netflix/conductor/blob/main/build.gradle)
 
 [springboot doc](https://docs.spring.io/spring-boot/docs/2.7.3/reference/htmlsingle/#actuator)
+
+## Test Config
+### Server
+eg at test-server.properties:
+```
+management.endpoints.web.exposure.include=*
+management.endpoints.env.exposure.include=*
+management.endpoint.info.enabled=true
+management.endpoint.env.enabled=true
+```
