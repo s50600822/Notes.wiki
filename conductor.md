@@ -22,3 +22,11 @@ Issues:
         java.util.List<ScriptEngineFactory> eF = new ScriptEngineManager().getEngineFactories();
         System.out.println(eF.size());// should be empty 
 ```
+
+## Base
+Springboot 
+```
+classpath 'org.springframework.boot:spring-boot-gradle-plugin:2.7.3'
+```
+
+[doc](https://docs.spring.io/spring-boot/docs/2.7.3/reference/htmlsingle/#actuator)
