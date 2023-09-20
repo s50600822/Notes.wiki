@@ -155,3 +155,7 @@ https://www.purpleculture.net/dictionary-details/?word=%E9%BE%96
 意义 yìyì
 
 异议 yìyì
+
+
+精诚 jīng chéng
+京城 jīng chéng
