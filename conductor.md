@@ -46,4 +46,5 @@ quick start a server
 `java -cp -Dserver.port=8080 -DCONDUCTOR_CONFIG_FILE=/Users/hoaphan/dev/code/s50600822/conductor/java-sdk/build/resources/main/test-server.properties -jar /var/folders/wn/x0vkfv490vzbrtczr894j8nm0000gn/T/conductor-server.jar`
 
 Note that you can't inject `-cp` because the Jar only loaded classed bundled and instructed by springboot packaging
-https://docs.spring.io/spring-boot/docs/current/reference/html/executable-jar.html
+https://docs.spring.io/spring-boot/docs/current/reference/html/executable-jar.html - if you do
+`java -verbose -cp ./nashorn-core-15.4.jar:./asm-9.1.jar -jar /var/folders/wn/x0vkfv490vzbrtczr894j8nm0000gn/T/conductor-server.jar` the JVM will simply ignore the extra jars.
