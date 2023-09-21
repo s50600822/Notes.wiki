@@ -165,7 +165,7 @@ https://www.purpleculture.net/dictionary-details/?word=%E9%BE%96
 -----
 
 Unnecessary variation
-| Character      | Description |
+| Character      | pinyin |
 | ----------- | ----------- |
 | 路       |lu       |
 | 露   | lu        |
