@@ -161,3 +161,11 @@ https://www.purpleculture.net/dictionary-details/?word=%E9%BE%96
 精诚 jīng chéng
 
 京城 jīng chéng
+
+-----
+
+Unnecessary variation
+| Syntax      | Description |
+| ----------- | ----------- |
+| 路       |lu       |
+| 露   | lu        |
