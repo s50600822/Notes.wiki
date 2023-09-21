@@ -169,3 +169,5 @@ Unnecessary variation
 | ----------- | ----------- |
 | 路       |lu       |
 | 露   | lu        |
+| 瘨   | dian        |
+| 癫   | dian        |
