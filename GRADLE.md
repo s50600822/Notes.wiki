@@ -1,4 +1,4 @@
-[Inferred versioning]
+## Inferred versioning
 Don't know who smoked what and come up with this idea. If you have a shallow clone, it's very bad:
 ```
 2023-09-21T14:57:37.360+1000 [DEBUG] [org.eclipse.jgit.internal.storage.file.FileSnapshot] file=/Users/hoaphan/.gitconfig, is unmodified
