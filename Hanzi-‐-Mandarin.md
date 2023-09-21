@@ -165,7 +165,7 @@ https://www.purpleculture.net/dictionary-details/?word=%E9%BE%96
 -----
 
 Unnecessary variation
-| Syntax      | Description |
+| Character      | Description |
 | ----------- | ----------- |
 | 路       |lu       |
 | 露   | lu        |
