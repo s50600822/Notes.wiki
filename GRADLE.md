@@ -43,7 +43,8 @@ for link in soup.find_all('a'):
 ## Gradle
 `./gradlew build -xtest -Dorg.gradle.debug=true`
 
-!!! NOTE THAT: this option will not pause and wait for remote debugger if the port is already occupied
+!!! NOTE THAT: this option will not pause and wait for remote debugger if the port is already occupied (don't ask why)
+You can check and free the port if necessary before attempt the debug:
 ```
 lsof -i:5005
 COMMAND  PID    USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
