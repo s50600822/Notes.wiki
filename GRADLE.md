@@ -37,3 +37,12 @@ for link in soup.find_all('a'):
 		with open(file, 'wb') as f:
 		    f.write(r.content)
 ```
+
+## DEBUG
+
+## Gradle
+`./gradlew build -xtest -Dorg.gradle.debug=true`
+
+## Test
+Note that this is different than above debugging
+`./gradlew :conductor-java-sdk:test --tests WorkflowCreationTests --debug-jvm`
