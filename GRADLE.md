@@ -43,6 +43,13 @@ for link in soup.find_all('a'):
 ## Gradle
 `./gradlew build -xtest -Dorg.gradle.debug=true`
 
+!!! NOTE THAT: this option will not pause and wait for remote debugger if the port is already occupied
+```
+lsof -i:5005
+COMMAND  PID    USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
+java    6535 hoaphan    6u  IPv4 0xd92e38058d57f939      0t0  TCP localhost:avt-profile-2 (LISTEN)
+```
+
 ## Test
 Note that this is different than above debugging
 `./gradlew :conductor-java-sdk:test --tests WorkflowCreationTests --debug-jvm`
