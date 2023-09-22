@@ -35,5 +35,8 @@ If you are running a container that needs to run as root.
 If you are not sure whether or not you need to use the -privileged flag, you should consult with a security expert.
 
 ---
+### Resources
+
+https://drive.google.com/drive/folders/1CJMjjT5Xlga7ti9M9twHQM68ctuX9VJq
 
 https://github.com/argoproj/argo-cd/pull/8831
