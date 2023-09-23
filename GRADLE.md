@@ -41,7 +41,9 @@ for link in soup.find_all('a'):
 ## DEBUG
 
 ## Gradle
+
 `./gradlew build -xtest -Dorg.gradle.debug=true`
+
 `./gradlew  build -xtest -Dorg.gradle.jvmargs='-Xdebug -Xrunjdwp:transport=dt_socket,server=y,address=5005,suspend=y'`
 
 !!! NOTE THAT: this option will not pause and wait for remote debugger if the port is already occupied (don't ask why)
