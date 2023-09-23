@@ -65,3 +65,9 @@ Note that this is different than above debugging
 ## Ref
 
 https://blog.gradle.org/alignment-with-gradle-module-metadata
+
+```
+JAVA_TOOL_OPTIONS="$JAVA_TOOL_OPTIONS -verbose"
+$JAVA_OPTS="$JAVA_OPTS -verbose "
+$GRADLE_OPTS="$GRADLE_OPTS -verbose "
+```
