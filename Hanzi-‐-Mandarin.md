@@ -133,10 +133,24 @@ unknown
 
 -------
 
+## Look alike
 
-Bad design:
+口 kǒu​
+囗 wéi​
 
-How often anyone would need to express: 
+人 rén
+入 rù 
+
+千 qiān
+干 gān
+
+已 yǐ 
+己 jǐ 
+
+## Bad design:
+
+
+### How often anyone would need to express: 
 
 https://www.purpleculture.net/dictionary-details/?word=%E9%BE%96
 
