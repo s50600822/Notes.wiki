@@ -135,17 +135,20 @@ unknown
 
 ## Look alike
 
-口 kǒu​
-囗 wéi​
+口 kǒu​ 
+囗 wéi​ 
 
-人 rén
+人 rén 
 入 rù 
 
-千 qiān
-干 gān
+千 qiān 
+干 gān 
 
 已 yǐ 
 己 jǐ 
+
+复 fù
+夏 xià 
 
 ## Bad design:
 
