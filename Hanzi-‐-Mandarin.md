@@ -135,7 +135,7 @@ unknown
 
 ## Look alike
 
-口 kǒu​ 
+口 kǒu​  
 囗 wéi​ 
 
 人 rén 
