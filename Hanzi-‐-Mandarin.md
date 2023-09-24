@@ -159,6 +159,9 @@ unknown
 未 wèi 
 末 mò
 
+幸 xìng 
+辛 xīn 
+
 
 ## Bad design:
 
