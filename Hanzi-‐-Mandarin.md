@@ -144,10 +144,13 @@ unknown
 千 qiān 
 干 gān 
 
+天 tiān 
+夭 yāo 
+
 已 yǐ 
 己 jǐ 
 
-复 fù
+复 fù 
 夏 xià 
 
 ## Bad design:
