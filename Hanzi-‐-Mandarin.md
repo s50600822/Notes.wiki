@@ -153,6 +153,13 @@ unknown
 复 fù 
 夏 xià 
 
+土 tǔ 
+士 shì
+
+未 wèi 
+末 mò
+
+
 ## Bad design:
 
 
