@@ -13,6 +13,9 @@ openssl s_client -connect  google.com:443
 curl -w "dns_resolution: %{time_namelookup}, tcp_established: %{time_connect}, ssl_handshake_done: %{time_appconnect}, TTFB: %{time_starttransfer}\n" -o /dev/null -s "https://sushi.herokuapp.com/"
 ```
 
+## PYTHON3
+https://docs.python.org/3/library/ssl.html
+
 ### JAVA
 https://docs.oracle.com/cd/E24191_01/common/tutorials/authz_cert_attributes.html
 
