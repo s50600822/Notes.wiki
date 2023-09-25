@@ -12,3 +12,5 @@ However, if you do not hold an official service, you will still need to organize
 ```
 
 [Selling On Morgate](https://www.ljhooker.com.au/blog/a-guide-to-selling-a-house-with-a-mortgage)
+
+[Super Deathbenefitpaymentstoforeignresidents](https://www.ato.gov.au/Super/APRA-regulated-funds/Paying-benefits/Paying-superannuation-death-benefits/#Deathbenefitpaymentstoforeignresidents)
