@@ -27,3 +27,5 @@ https://github.com/reactor/reactor-netty/issues/2151
 
 
 https://aws.amazon.com/about-aws/whats-new/2022/08/amazon-cloudfront-supports-http-3-quic/
+
+https://blog.apnic.net/2023/09/25/why-http-3-is-eating-the-world/
