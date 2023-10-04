@@ -1,3 +1,8 @@
+## Get dep
+```
+mvn dependency:get -DartifactId=spring-boot-dependencies -DgroupId=org.springframework.boot -Dversion=2.13.3
+```
+
 ## PURGE
 ```
 mvn dependency:purge-local-repository
