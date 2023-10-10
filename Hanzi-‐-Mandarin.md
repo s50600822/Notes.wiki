@@ -99,6 +99,13 @@ https://lingua.mtsu.edu/chinese-computing/statistics/char/list.php
 如今贫后复何为.
 ```
 
+除夜作
+```
+旅館寒燈獨不眠，
+客心何事轉凄.
+故鄉今夜思千里，
+愁鬢明朝又一年.
+```
 
 
 unknown
