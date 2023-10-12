@@ -33,4 +33,9 @@ alias grm='git pull --rebase origin '
 alias subl="/Applications/Sublime\ Text.app/Contents/SharedSupport/bin/subl"
 alias sub=subl
 alias zshrc='sub ~/.zshrc'
+
+han(){
+	open -a "Google Chrome"  'https://github.com/s50600822/Notes/wiki/Hanzi-%E2%80%90-Mandarin'
+}
+
 ```
