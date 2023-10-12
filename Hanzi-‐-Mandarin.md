@@ -8,6 +8,8 @@ https://lingua.mtsu.edu/chinese-computing/statistics/char/list.php
 
 https://hanzicraft.com/lists/frequency
 
+https://github.com/chinese-poetry/chinese-poetry
+
 ***
 ### 无题
 ```
