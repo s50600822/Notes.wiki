@@ -6,6 +6,8 @@ https://languagelog.ldc.upenn.edu/nll/?p=93
 
 https://lingua.mtsu.edu/chinese-computing/statistics/char/list.php
 
+https://hanzicraft.com/lists/frequency
+
 ***
 ### 无题
 ```
