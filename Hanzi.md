@@ -112,6 +112,14 @@ https://github.com/chinese-poetry/chinese-poetry
 ```
 
 
+无题
+```
+一甕糟糠麴酿成，
+几多智者没聪明.
+非惟独破缁流戒，
+败国亡家自此生.
+```
+
 unknown
 ```
 我本将心向明月，奈何明月照沟渠 - ???
