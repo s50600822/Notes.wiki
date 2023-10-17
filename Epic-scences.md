@@ -6,6 +6,8 @@
 
 [KingdomOfHeaven](https://www.youtube.com/watch?v=ykGP3-vnyOU)
 
+[Naruto](https://www.youtube.com/watch?v=MihlCysVWNs)
+
 [PeakyBlinders](https://www.youtube.com/watch?v=06RlyZxUnVM)
 
 [Vikings](https://www.youtube.com/watch?v=tJG-HVRK5GM)
