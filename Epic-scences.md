@@ -4,6 +4,8 @@
 
 [BridgeOfSpies](https://www.youtube.com/watch?v=rRSIPvuYwOY)
 
+[Castlevania](https://www.youtube.com/watch?v=2kgqU6v5McI)
+
 [HunterxHunter](https://www.youtube.com/watch?v=umS5m-bdqgQ)
 
 [KingdomOfHeaven](https://www.youtube.com/watch?v=ykGP3-vnyOU)
