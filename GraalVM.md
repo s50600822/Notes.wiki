@@ -1,3 +1,6 @@
+https://medium.com/graalvm/graalvm-for-jdk-21-is-here-ee01177dd12d
+
+---
 Verifying https://www.graalvm.org/22.1/examples/java-performance-examples/
 
 Sample System
