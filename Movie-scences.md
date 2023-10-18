@@ -8,6 +8,8 @@
 
 [HunterxHunter](https://www.youtube.com/watch?v=umS5m-bdqgQ)
 
+[ManchesterByTheSea](https://www.youtube.com/watch?v=ybsyQaIr1nw)
+
 [KingdomOfHeaven](https://www.youtube.com/watch?v=ykGP3-vnyOU)
 
 [Naruto](https://www.youtube.com/watch?v=MihlCysVWNs)
