@@ -2,6 +2,9 @@
 ### Gradle Plugins
 https://plugins.gradle.org/
 
+### Contribute
+https://plugins.gradle.org/docs/publish-plugin
+
 ## Inferred versioning
 Don't know who smoked what and come up with this idea. If you have a shallow clone, it's very bad:
 ```
