@@ -3,6 +3,7 @@
 alias jn='jx ns'
 alias jnc='jx ns conductor'
 alias jns='jx ns streamtech'
+
 alias k='kubectl'
 alias k_list_all_resources='kubectl api-resources |sort -k1'
 alias kg='kubectl get'
