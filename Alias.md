@@ -29,6 +29,8 @@ alias kpfw='k port-forward'
 alias krestart='kubectl rollout restart deployment '
 
 alias grm='git pull --rebase origin '
+alias gustag='git fetch upstream --tags'
+alias grsmain='git reset --hard origin/main'
 
 alias subl="/Applications/Sublime\ Text.app/Contents/SharedSupport/bin/subl"
 alias sub=subl
