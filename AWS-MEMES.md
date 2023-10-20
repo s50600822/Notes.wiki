@@ -1,5 +1,7 @@
 no explanation :trollface: 
 
+<img width="905" alt="Screenshot 2023-10-21 at 10 10 55 am" src="https://github.com/s50600822/Notes/assets/5586453/419904f0-37a2-4293-8c4f-e44a14208b24">
+
 
 <img width="1389" alt="Screenshot 2023-08-01 at 6 27 04 pm" src="https://github.com/s50600822/Notes/assets/5586453/0048a040-d177-4eee-bddd-15fdc81a5e5e">
 
