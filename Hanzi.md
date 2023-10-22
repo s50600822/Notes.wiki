@@ -214,11 +214,11 @@ https://www.purpleculture.net/dictionary-details/?word=%E9%BE%96
 -----
 
 Unnecessary variation
-| Character   | pinyin      | vn          |
-| ----------- | ----------- | ----------- |
-| 路   |lu           |    lộ         |
-| 露   | lu          |    lộ         |
-| 瘨   | dian        |    điên       |
-| 癫   | dian        |    điên       |
-| 仙   | xiān        |    tiên       |
-| 先   | xiān        |    tiên       |
+| Character   | pinyin      | vn          | eng          |
+| ----------- | ----------- | ----------- | eng          |
+| 路   |lu           |    lộ         |    street/way         |
+| 露   | lu          |    lộ         |    exposed/reveal     |
+| 瘨   | dian        |    điên       |    crazy              |
+| 癫   | dian        |    điên       |    crazy              |
+| 仙   | xiān        |    tiên       |    immortal/deity     |
+| 先   | xiān        |    tiên       |    first/before       |
