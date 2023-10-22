@@ -214,9 +214,9 @@ https://www.purpleculture.net/dictionary-details/?word=%E9%BE%96
 -----
 
 Unnecessary variation
-| Character      | pinyin |
-| ----------- | ----------- |
-| 路       |lu       |
-| 露   | lu        |
-| 瘨   | dian        |
-| 癫   | dian        |
+| Character      | pinyin | vn |
+| ----------- | ----------- | ----------- |
+| 路   |lu           |    lộ         |
+| 露   | lu          |    lộ         |
+| 瘨   | dian        |    điên       |
+| 癫   | dian        |    điên       |
