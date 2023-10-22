@@ -213,7 +213,8 @@ https://www.purpleculture.net/dictionary-details/?word=%E9%BE%96
 
 -----
 
-Unnecessary variation
+Unnecessary variation: From VN perspective, the same word, same sound, and same meanings don't cause confusion, due to context.
+
 | Character   | pinyin      | vn          | eng          |
 | ----------- | ----------- | ----------- | ----------- |
 | 人   | rén         |    nhân       |    human         |
