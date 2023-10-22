@@ -216,6 +216,8 @@ https://www.purpleculture.net/dictionary-details/?word=%E9%BE%96
 Unnecessary variation
 | Character   | pinyin      | vn          | eng          |
 | ----------- | ----------- | ----------- | ----------- |
+| 人   | rén         |    nhân       |    human         |
+| 仁   | rén         |    nhân       |    humane         |
 | 路   |lu           |    lộ         |    street/way         |
 | 露   | lu          |    lộ         |    exposed/reveal     |
 | 瘨   | dian        |    điên       |    crazy              |
