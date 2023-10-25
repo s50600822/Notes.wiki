@@ -181,6 +181,8 @@ unknown
 幸 xìng 
 辛 xīn 
 
+惧 jù
+怕 pà
 
 ## Bad design:
 
