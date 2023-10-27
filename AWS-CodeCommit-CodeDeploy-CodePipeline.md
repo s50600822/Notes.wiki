@@ -3,7 +3,7 @@ This suit is the worst among all products I have tried, including Atlassian whos
 - Code Commit, Code Build, Deploy ... are regional? 
 - Code Deploy is separate from Code Build? And then Code pipeline which is occasionally the only way to "deploy"?
 - Have to configure the build to post a badge to the commit(visible on PR).
-- No out-pf-the-box option to create basic merge conditions (like green builds) - possibly work around-able by event to remove approval or bot acc approval presenting builds... but other platforms support this naturally.
+- No out-of-the-box option to create basic merge conditions (like green builds) - possibly work around-able by event to remove approval or bot acc approval presenting builds... but other platforms support this naturally.
 
 
 
