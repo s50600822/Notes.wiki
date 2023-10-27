@@ -194,6 +194,9 @@ For example 'c' sounds like 't' instead. Makes it inconvenient later to learn po
 
 https://www.purpleculture.net/dictionary-details/?word=%E9%BE%96
 
+
+### Weird combination of same sounds: 
+
 [同 音 - TongYin]
 
 秘密 mìmì
