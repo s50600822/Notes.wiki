@@ -25,3 +25,8 @@ no explanation :trollface:
 
 -------
 <img width="1419" alt="Screenshot 2023-05-26 at 10 55 20 pm" src="https://github.com/s50600822/Notes/assets/5586453/6a0b1874-d085-4f57-af13-6916f58ce37b">
+
+
+-------
+<img width="943" alt="Screenshot 2023-10-28 at 11 23 46 am" src="https://github.com/s50600822/Notes/assets/5586453/e583856a-781d-434f-98ed-1d17cb7f4a90">
+
