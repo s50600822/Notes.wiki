@@ -24,6 +24,8 @@
 
 [The Dark Knight Returns](https://www.youtube.com/watch?v=hTxlJW9FuV4)
 
+[The Prestige](https://www.youtube.com/watch?v=C4Rrj5eRdy0)
+
 [True Detective](https://www.youtube.com/watch?v=_RfUj09pWfM)
 
 [Vikings](https://www.youtube.com/watch?v=tJG-HVRK5GM)
