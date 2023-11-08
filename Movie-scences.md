@@ -22,4 +22,6 @@
 
 [The Dark Knight Returns](https://www.youtube.com/watch?v=hTxlJW9FuV4)
 
+[True Detective](https://www.youtube.com/watch?v=_RfUj09pWfM)
+
 [Vikings](https://www.youtube.com/watch?v=tJG-HVRK5GM)
