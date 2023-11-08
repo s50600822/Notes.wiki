@@ -2,6 +2,8 @@
 
 [A Few Good Men](https://www.youtube.com/watch?v=2sLcfQKU_co)
 
+[The Dark Knight Returns](https://www.youtube.com/watch?v=hTxlJW9FuV4)
+
 [BladeRunner](https://www.youtube.com/watch?v=NoAzpa1x7jU)
 
 [BridgeOfSpies](https://www.youtube.com/watch?v=rRSIPvuYwOY)
