@@ -1,3 +1,3 @@
-```
-lim𝑛→∞log(1+𝑥𝑛)1/𝑛=lim𝑛→∞𝑛𝑛+𝑥−𝑥𝑛2(−𝑛2)=𝑥
-```
+
+
+\[ \lim_{{n \to \infty}} \frac{{\log(1 + \frac{{x}}{{n}})}}{{n}} = \lim_{{n \to \infty}} \frac{{n}}{{n + x - \frac{{x}}{{n^2}}}} = x \]
