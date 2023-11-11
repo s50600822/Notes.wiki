@@ -252,6 +252,8 @@ Unnecessary variation: From VN perspective, the same word, same sound, and same 
 
 | Character   | pinyin      | vn          | eng          |
 | ----------- | ----------- | ----------- | ----------- |
+| 才   | cái        |   tai       |    talent       |
+| 材   | cái        |    tai       |    talent       |
 | 人   | rén         |    nhân       |    human         |
 | 仁   | rén         |    nhân       |    humane         |
 | 路   |lu           |    lộ         |    street/way         |
