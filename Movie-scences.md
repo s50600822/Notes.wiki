@@ -1,6 +1,6 @@
 [AttackOnTitan](https://www.youtube.com/watch?v=btAFavxEDvc)
 
-[A Few Good Men](https://www.youtube.com/watch?v=2sLcfQKU_co)
+[AFewGoodMen](https://www.youtube.com/watch?v=2sLcfQKU_co)
 
 [BladeRunner](https://www.youtube.com/watch?v=NoAzpa1x7jU)
 
@@ -16,20 +16,20 @@
 
 [Naruto](https://www.youtube.com/watch?v=MihlCysVWNs)
 
-[No Country for Old Men](https://www.youtube.com/watch?v=ZY0DG8rUnCA)
+[NoCountryForOldMen](https://www.youtube.com/watch?v=ZY0DG8rUnCA)
 
 [PeakyBlinders](https://www.youtube.com/watch?v=06RlyZxUnVM)
 
-[Scent of a Woman ](https://www.youtube.com/watch?v=Jd10x8LiuBc)
+[ScentOfAWoman](https://www.youtube.com/watch?v=Jd10x8LiuBc)
 
-[The Dark Knight Returns](https://www.youtube.com/watch?v=hTxlJW9FuV4)
+[TheDarkKnightReturns](https://www.youtube.com/watch?v=hTxlJW9FuV4)
 
-[The great dictator](https://www.youtube.com/watch?v=J7GY1Xg6X20)
+[TheGreatDictator](https://www.youtube.com/watch?v=J7GY1Xg6X20)
 
-[The hitchhikers guide to the galaxy](https://www.youtube.com/watch?v=aboZctrHfK8)
+[TheHitchhikersGuideToTheGalaxy](https://www.youtube.com/watch?v=aboZctrHfK8)
 
-[The Prestige](https://www.youtube.com/watch?v=C4Rrj5eRdy0)
+[ThePrestige](https://www.youtube.com/watch?v=C4Rrj5eRdy0)
 
-[True Detective](https://www.youtube.com/watch?v=_RfUj09pWfM)
+[TrueDetective](https://www.youtube.com/watch?v=_RfUj09pWfM)
 
 [Vikings](https://www.youtube.com/watch?v=tJG-HVRK5GM)
