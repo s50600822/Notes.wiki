@@ -41,4 +41,14 @@ han(){
 	open -a "Google Chrome"  'https://github.com/s50600822/Notes/wiki/Hanzi-%E2%80%90-Mandarin'
 }
 
+#launch link from various browser
+openLink() {
+    local link="$1"
+    open -a "Google Chrome" "$link"
+    open -a "Safari" "$link"
+    open -a "Opera" "$link"
+    open -a "Brave Browser" "$link"
+}
+
+
 ```
