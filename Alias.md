@@ -48,7 +48,11 @@ openLink() {
     open -a "Safari" "$link"
     open -a "Opera" "$link"
     open -a "Brave Browser" "$link"
+    open -a "DuckDuckGo" "$link"
 }
 
+areview(){
+    openLink 'https://www.glassdoor.com.au/Reviews/Atlassian-Reviews-E115699.htm?sort.sortType=RD&sort.ascending=false'
+}
 
 ```
