@@ -62,3 +62,5 @@ fn main() {
 https://aws.amazon.com/blogs/media/aws-elemental-live-encoder-4k-uhd-advancements-and-workflows/
 
 https://aaron.cc/ffmpeg-hevc-apple-devices/
+
+https://streaminglearningcenter.com/articles/the-impact-of-gop-size-on-video-quality.html
