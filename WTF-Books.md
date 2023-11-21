@@ -1,7 +1,7 @@
 
 
 
-## AWS Certified Solutions Architect Study Guide Associate (SAA-C03) Exam.pdf
+## AWS Certified Solutions Architect Study Guide Associate (SAA-C03) Exam
 
 ![saac03](https://github.com/s50600822/Notes/assets/5586453/ba9966af-6890-436d-9881-96b8cfde72db)
 
@@ -65,4 +65,12 @@ https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-scheduled-instances.html
 ### p373
 ```
 D. Tie a string to your finger.
+```
+
+
+## Chinese For Dummies
+
+### p81
+```
+犬 - quǎn (NOT gǒu 狗 - both mean dog)
 ```
