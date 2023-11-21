@@ -2,9 +2,9 @@
 https://en.wikipedia.org/wiki/Java_version_history
 
 
-### Fun fact:
+### Fun/Subtle facts:
 
-### In consistent numeric presentation of Day in week
+### Inconsistent numeric presentation of Day in week
 https://github.com/openjdk/loom/blob/master/src/java.base/share/classes/java/time/DayOfWeek.java#L167
 https://github.com/openjdk/loom/blob/master/src/java.base/share/classes/java/util/Calendar.java#L597
 ```
