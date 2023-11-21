@@ -262,3 +262,8 @@ Unnecessary variation: From VN perspective, the same word, same sound, and same 
 | 癫   | dian        |    điên       |    crazy              |
 | 仙   | xiān        |    tiên       |    immortal/deity     |
 | 先   | xiān        |    tiên       |    first/before       |
+
+
+---
+### contents
+https://www.jianshu.com/
