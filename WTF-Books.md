@@ -69,6 +69,7 @@ D. Tie a string to your finger.
 
 
 ## Chinese For Dummies
+![c4dummies](https://github.com/s50600822/Notes/assets/5586453/b103cbef-4651-49c7-99fa-a16abec2e765)
 
 ### p81
 ```
