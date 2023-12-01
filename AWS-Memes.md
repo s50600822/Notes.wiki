@@ -10,6 +10,12 @@ no explanation :trollface:
 
 <img width="1389" alt="Screenshot 2023-08-01 at 6 27 04 pm" src="https://github.com/s50600822/Notes/assets/5586453/0048a040-d177-4eee-bddd-15fdc81a5e5e">
 
+
+<img width="866" alt="Screenshot 2023-12-02 at 6 09 49 am" src="https://github.com/s50600822/Notes/assets/5586453/a355f6bf-8209-4bf4-bf1c-9e982cebd6de">
+
+<img width="449" alt="Screenshot 2023-12-02 at 6 51 48 am" src="https://github.com/s50600822/Notes/assets/5586453/055802b4-b38e-4c1f-b7e6-902c6bfeb7a4">
+
+
 ---
 <img width="1371" alt="Screenshot 2023-07-29 at 10 17 38 pm" src="https://github.com/s50600822/Notes/assets/5586453/eda22a01-753b-4d7a-99b1-ee27f85383e7">
 
