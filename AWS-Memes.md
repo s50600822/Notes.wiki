@@ -1,4 +1,4 @@
-no explanation :trollface: 
+no explanation :trollface: (if you know, you know)
 
 <img width="893" alt="Screenshot 2023-12-01 at 11 05 28 pm" src="https://github.com/s50600822/Notes/assets/5586453/c3c3e640-c341-4f16-baaa-915622835c30">
 
