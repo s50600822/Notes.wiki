@@ -225,10 +225,17 @@ https://github.com/chinese-poetry/chinese-poetry
 People prob had to learn the alphabet aside from Chinese characters for pinyin. Why differ in the pronunciation?
 For example 'c' sounds like 't' instead. Makes it inconvenient later to learn popular languages like English(even Spanish only partially do 'th')
 
-### How often anyone would need to express: 
+----
+### How often anyone would need to express these objects: 
+
+The description could have been composed by other common words instead...
 
 https://www.purpleculture.net/dictionary-details/?word=%E9%BE%96
 
+https://www.purpleculture.net/dictionary-details/?word=%E9%9B%AF
+
+
+---
 
 ### Weird combination of same sounds: 
 
