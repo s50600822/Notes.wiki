@@ -283,6 +283,9 @@ Unnecessary variation: From VN perspective, the same word, same sound, and same 
 ### resources
 
 https://www.jianshu.com
+
 https://en.wiktionary.org/wiki/Appendix:Mandarin_Frequency_lists
+
 https://www.jiong3.com/gradedwatching
+
 https://www.iyf.tv/rank/all
