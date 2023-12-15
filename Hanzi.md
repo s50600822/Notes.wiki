@@ -267,6 +267,10 @@ https://www.purpleculture.net/dictionary-details/?word=%E9%9B%AF
 
 无谓 wú wèi
 
+赠与 zèng yǔ
+
+赠予 zèng yǔ
+
 
 -----
 
