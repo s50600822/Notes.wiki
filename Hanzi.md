@@ -274,7 +274,7 @@ https://www.purpleculture.net/dictionary-details/?word=%E9%9B%AF
 
 -----
 
-Unnecessary variation: From VN perspective, the same word, same sound, and same meanings don't cause confusion, due to context.
+Unnecessary variation: the same word, same sound, and same meanings don't cause confusion, due to context.
 
 | Character   | pinyin      | vn          | eng          |
 | ----------- | ----------- | ----------- | ----------- |
@@ -288,6 +288,8 @@ Unnecessary variation: From VN perspective, the same word, same sound, and same 
 | 癫   | dian        |    điên       |    crazy              |
 | 仙   | xiān        |    tiên       |    immortal/deity     |
 | 先   | xiān        |    tiên       |    first/before       |
+| 忧   | yōu        |    uu       |    worried       |
+| 悠   | yōu        |    du       |    worried       |
 
 
 ---
