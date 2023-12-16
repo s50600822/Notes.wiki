@@ -274,7 +274,7 @@ https://www.purpleculture.net/dictionary-details/?word=%E9%9B%AF
 
 -----
 
-Unnecessary variation: the same word, same sound, and same meanings don't cause confusion, due to context.
+Unnecessary variation: the same word, same sound, and same meanings don't cause confusion, due to context. The semantic are almost the same which makes the design quite retarded.
 
 | Character   | pinyin      | vn          | eng          |
 | ----------- | ----------- | ----------- | ----------- |
