@@ -290,6 +290,8 @@ Unnecessary variation: the same word, same sound, and same meanings don't cause 
 | 先   | xiān        |    tiên       |    first/before       |
 | 忧   | yōu        |    uu       |    worried       |
 | 悠   | yōu        |    du       |    worried       |
+| 熄   | xī        |          |    熄灯 (light off)      |
+| 息   | xī        |          |    息怒 (to quell one's anger)      |
 
 
 ---
