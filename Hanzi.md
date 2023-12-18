@@ -233,8 +233,9 @@ The description could have been composed by other common words instead...
 
 https://www.purpleculture.net/dictionary-details/?word=%E9%BE%96
 
-https://www.purpleculture.net/dictionary-details/?word=%E9%9B%AF
+https://www.purpleculture.net/dictionary-details/?word=%E9%9B%AF - two dragons means wat ?!
 
+https://www.purpleculture.net/dictionary-details/?word=%E9%BE%98 - three dragons ?!
 
 ---
 
