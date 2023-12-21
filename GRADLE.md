@@ -62,8 +62,11 @@ java    6535 hoaphan    6u  IPv4 0xd92e38058d57f939      0t0  TCP localhost:avt-
 ```
 
 ## Test
-Note that this is different than above debugging
-`./gradlew :conductor-java-sdk:test --tests WorkflowCreationTests --debug-jvm`
+Note that this is different from the above debugging
+```
+./gradlew :conductor-http-task:test --tests HttpTaskTest.testHTTPGetConnectionTimeOut -i
+./gradlew :conductor-java-sdk:test --tests WorkflowCreationTests --debug-jvm
+```
 
 ## Community
 [Slack](https://join.slack.com/t/gradle-community/shared_invite/zt-21x7eb2t1-e~rEmkYo0ZDO6vo9Bxx3YQ)
