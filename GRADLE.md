@@ -64,6 +64,7 @@ java    6535 hoaphan    6u  IPv4 0xd92e38058d57f939      0t0  TCP localhost:avt-
 ## Test
 Note that this is different from the above debugging
 ```
+./gradlew :conductor-http-task:test --no-build-cache
 ./gradlew :conductor-http-task:test --tests HttpTaskTest.testHTTPGetConnectionTimeOut -i
 ./gradlew :conductor-java-sdk:test --tests WorkflowCreationTests --debug-jvm
 ```
