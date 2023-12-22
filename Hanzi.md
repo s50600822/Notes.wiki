@@ -272,6 +272,9 @@ https://www.purpleculture.net/dictionary-details/?word=%E9%BE%98 - three dragons
 
 赠予 zèng yǔ
 
+事态 shì tài
+
+世态 shì tài
 
 -----
 
