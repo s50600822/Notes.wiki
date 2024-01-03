@@ -17,6 +17,13 @@ AV1 | - Higher compression efficiency than H.264 <br> - Royalty-free <br> - Good
 MPEG-2 | - Widely supported by hardware and software <br> - Good for broadcast and DVD video | - Lower compression efficiency than newer codecs <br> - Larger file sizes than newer codecs
 MPEG-4 | - Widely supported by hardware and software <br> - Good for streaming video and mobile devices | - Lower compression efficiency than newer codecs <br> - Larger file sizes than newer codecs
 
+
+ffmpeg src
+```
+git clone https://git.ffmpeg.org/ffmpeg.git
+```
+
+
 To H.265
 ```
 ffmpeg -i input.mp4 -c:v libx265 -crf 28 -preset medium -c:a copy output.mp4
@@ -61,6 +68,9 @@ fn main() {
     check_video_codec(file_path);
 }
 ```
+
+
+
 
 [GOP-Size_report_11_16.pdf](https://github.com/s50600822/Notes/files/13817532/GOP-Size_report_11_16.pdf)
 
