@@ -62,9 +62,12 @@ fn main() {
 }
 ```
 
+[GOP-Size_report_11_16.pdf](https://github.com/s50600822/Notes/files/13817532/GOP-Size_report_11_16.pdf)
+
 
 https://aws.amazon.com/blogs/media/aws-elemental-live-encoder-4k-uhd-advancements-and-workflows/
 
 https://aaron.cc/ffmpeg-hevc-apple-devices/
 
 https://streaminglearningcenter.com/articles/the-impact-of-gop-size-on-video-quality.html
+
