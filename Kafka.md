@@ -1,3 +1,6 @@
+## Pitfall
+https://www.confluent.io/blog/5-common-pitfalls-when-using-apache-kafka
+
 ## Clients diff
 https://docs.rackspace.com/blog/Apache-Kafka-Client-Benchmarks/
 
