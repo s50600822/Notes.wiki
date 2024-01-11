@@ -308,3 +308,7 @@ https://en.wiktionary.org/wiki/Appendix:Mandarin_Frequency_lists
 https://www.jiong3.com/gradedwatching
 
 https://www.iyf.tv/rank/all
+
+
+<img width="1187" alt="dalishirizhi" src="https://github.com/s50600822/Notes/assets/5586453/b8b64320-cd71-4272-96c0-bc663f82a56d">
+
