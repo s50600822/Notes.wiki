@@ -8,6 +8,8 @@ https://lingua.mtsu.edu/chinese-computing/statistics/char/list.php
 
 https://hanzicraft.com/lists/frequency
 
+http://hanzidb.org/character-list/by-stroke-count?page=749
+
 https://github.com/chinese-poetry/chinese-poetry
 
 https://github.com/s50600822/hanzi
@@ -297,6 +299,12 @@ Unnecessary variation: the same word, same sound, and same meanings don't cause 
 | 熄   | xī        |          |    熄灯 (light off)      |
 | 息   | xī        |          |    息怒 (to quell one's anger)      |
 
+---
+
+### Annoying characters: 
+Characters with many strokes are not necessarily the most annoying, though likely.
+The most annoying of them come from the fact that the components are really hard to squeeze into 1:
+憂慮
 
 ---
 ### resources
