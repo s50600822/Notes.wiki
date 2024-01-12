@@ -303,8 +303,12 @@ Unnecessary variation: the same word, same sound, and same meanings don't cause 
 
 ### Annoying characters: 
 Characters with many strokes are not necessarily the most annoying, though likely.
-The most annoying of them come from the fact that the components are really hard to squeeze into 1:
-憂慮
+The most annoying of them come from the fact that the components are really hard to squeeze into one:
+
+
+憂
+
+慮
 
 ---
 ### resources
