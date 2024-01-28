@@ -3,6 +3,10 @@
 
 https://developer.confluent.io/learn/kraft/
 
+## KRaft
+
+https://www.youtube.com/watch?v=6YL0L4lb9iM
+
 ## Pitfall
 https://www.confluent.io/blog/5-common-pitfalls-when-using-apache-kafka
 
