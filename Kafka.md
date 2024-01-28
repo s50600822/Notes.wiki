@@ -1,3 +1,8 @@
+
+## Zookeeper
+
+https://developer.confluent.io/learn/kraft/
+
 ## Pitfall
 https://www.confluent.io/blog/5-common-pitfalls-when-using-apache-kafka
 
