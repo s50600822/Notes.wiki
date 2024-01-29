@@ -1,9 +1,12 @@
 
-## Zookeeper
+## Deepdive
+https://www.youtube.com/watch?v=li2aowPnezA
+
+### Zookeeper
 
 https://developer.confluent.io/learn/kraft/
 
-## KRaft
+### KRaft
 
 https://www.youtube.com/watch?v=6YL0L4lb9iM
 
