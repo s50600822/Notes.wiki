@@ -13,6 +13,9 @@ http://hanzidb.org/character-list/by-stroke-count?page=749
 https://github.com/chinese-poetry/chinese-poetry
 
 https://github.com/s50600822/hanzi
+
+https://nguvandhag.wordpress.com/2011/11/23/lu%E1%BA%ADn-ng%E1%BB%AF-kh%E1%BB%95ng-t%E1%BB%AD/
+
 ***
 ### 无题
 ```
