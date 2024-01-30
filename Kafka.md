@@ -10,6 +10,10 @@ https://developer.confluent.io/learn/kraft/
 
 https://www.youtube.com/watch?v=6YL0L4lb9iM
 
+#### RAF
+
+https://www.youtube.com/watch?v=uXEYuDwm7e4
+
 ## Pitfall
 https://www.confluent.io/blog/5-common-pitfalls-when-using-apache-kafka
 
