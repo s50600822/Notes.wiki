@@ -51,4 +51,11 @@ openLink() {
     open -a "DuckDuckGo" "$link"
 }
 
+
+# https://stackoverflow.com/questions/69692842/error-message-error0308010cdigital-envelope-routinesunsupported/73465262#73465262
+
+npmLegacy(){
+   export NODE_OPTIONS=--openssl-legacy-provider
+}
+
 ```
