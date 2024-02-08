@@ -225,6 +225,14 @@ https://nguvandhag.wordpress.com/2011/11/23/lu%E1%BA%ADn-ng%E1%BB%AF-kh%E1%BB%95
 惧 jù
 怕 pà
 
+
+享 xiǎng
+亨 hēng
+
+啍 tūn
+哼 hēng
+
+
 ## Bad design:
 
 ### Alphabet
@@ -244,7 +252,7 @@ https://www.purpleculture.net/dictionary-details/?word=%E9%BE%98 - three dragons
 
 ---
 
-### Weird combination of same sounds: 
+### Weird combination of the same sounds: 
 
 [同 音 - TongYin]
 
