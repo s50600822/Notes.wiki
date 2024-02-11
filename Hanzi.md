@@ -322,6 +322,17 @@ The most annoying of them come from the fact that the components are really hard
 慮
 
 ---
+
+### Not all char are pictograph
+
+Most chars do not represent the meaning, not even close, eg:
+
+牖 yǒu windows
+
+岛 dǎo island
+
+
+---
 ### resources
 
 https://www.jianshu.com
