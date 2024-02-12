@@ -331,6 +331,14 @@ Most chars do not represent the meaning, not even close, eg:
 
 岛 dǎo island
 
+---
+### Autocomplete
+
+葡 - grape
+
+萄 - grape
+
+because 葡萄 - grape
 
 ---
 ### resources
