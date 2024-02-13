@@ -340,7 +340,13 @@ Most chars do not represent the meaning, not even close, eg:
 
 because 葡萄 - grape
 
-same with: 愚蠢(yúchǔn), ...
+
+same with: 
+愚蠢(yúchǔn)/愚/蠢,
+蛾(é)/蛾子/飞蛾, 
+...
+
+
 
 ---
 ### resources
