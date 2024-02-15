@@ -58,4 +58,15 @@ npmLegacy(){
    export NODE_OPTIONS=--openssl-legacy-provider
 }
 
+
+jbenchPrj(){
+echo "Java Microbenchmark Harness https://github.com/openjdk/jmh"
+mvn archetype:generate \
+  -DinteractiveMode=false \
+  -DarchetypeGroupId=org.openjdk.jmh \
+  -DarchetypeArtifactId=jmh-java-benchmark-archetype \
+  -DgroupId=org.sample \
+  -DartifactId=test \
+  -Dversion=1.0
+}
 ```
