@@ -6,7 +6,7 @@ func main() {
     values := []string{"a", "b", "c"}
     for _, v := range values {
         go func() {
-            fmt.Println(v)
+            fmt.Println(v) // all 'c'
             done <- true
         }()
     }
