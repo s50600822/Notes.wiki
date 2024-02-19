@@ -233,6 +233,7 @@ https://nguvandhag.wordpress.com/2011/11/23/lu%E1%BA%ADn-ng%E1%BB%AF-kh%E1%BB%95
 哼 hēng
 
 孔 eg: 孔融 Kǒng Róng
+
 礼 eg: 礼仪 lǐ yí
 
 
