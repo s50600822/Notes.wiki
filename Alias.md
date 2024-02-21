@@ -70,3 +70,8 @@ mvn archetype:generate \
   -Dversion=1.0
 }
 ```
+
+alias n20='nvm use v20.11.0'
+alias n16='nvm use v16.20.2'
+
+
