@@ -52,11 +52,7 @@ openLink() {
 }
 
 
-# https://stackoverflow.com/questions/69692842/error-message-error0308010cdigital-envelope-routinesunsupported/73465262#73465262
 
-npmLegacy(){
-   export NODE_OPTIONS=--openssl-legacy-provider
-}
 
 
 jbenchPrj(){
@@ -76,7 +72,15 @@ alias n18='nvm use v18.19.1'
 alias n16='nvm use v16.20.2'
 alias n14='nvm use v14.21.3'
 alias n10='nvm use v10.24.1'
+# https://stackoverflow.com/questions/69692842/error-message-error0308010cdigital-envelope-routinesunsupported/73465262#73465262
+npmLegacySSL(){
+   export NODE_OPTIONS=--openssl-legacy-provider
+}
 
+
+alias ngroot='cd /opt/homebrew/var/www'
+alias ngxsta='brew services start nginx'
+alias ngxsto='brew services stop nginx'
 ```
 
 
