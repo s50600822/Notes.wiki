@@ -38,7 +38,7 @@ alias sub=subl
 alias zshrc='sub ~/.zshrc'
 
 han(){
-	open -a "Google Chrome"  'https://github.com/s50600822/Notes/wiki/Hanzi-%E2%80%90-Mandarin'
+	open -a "Google Chrome"  'https://github.com/s50600822/Notes/wiki/Hanzi'
 }
 
 #launch link from various browser
