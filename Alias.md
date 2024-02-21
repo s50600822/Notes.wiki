@@ -71,8 +71,11 @@ mvn archetype:generate \
 }
 
 
-alias n20='nvm use v20.11.0'
+alias n20='nvm use v20.11.1'
+alias n18='nvm use v18.19.1'
 alias n16='nvm use v16.20.2'
+alias n14='nvm use v14.21.3'
+alias n10='nvm use v10.24.1'
 
 ```
 
