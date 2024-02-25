@@ -12,3 +12,6 @@
 | **Resource Distribution**  | Complex distribution due to separate hierarchies | Unified and consistent resource distribution    |
 | **Backward Compatibility** | Maintains backward compatibility with older kernels | Requires newer kernel, may lack compatibility   |
 | **Features**               | Limited features and flexibility               | More features and flexibility, including per-thread cgroups |
+
+
+https://bugs.openjdk.org/browse/JDK-8230305
