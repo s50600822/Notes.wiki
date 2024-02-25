@@ -49,3 +49,25 @@ public class CheckOperatingSystemMXBean {
 
 }
 ```
+
+
+check container
+```
+bash-5.2# java  -XshowSettings:system -version
+Operating System Metrics:
+    Provider: cgroupv2
+    Effective CPU Count: 10
+    CPU Period: 100000us
+    CPU Quota: -1
+    CPU Shares: 1024us
+    List of Processors: N/A
+    List of Effective Processors, 10 total:
+    0 1 2 3 4 5 6 7 8 9
+    List of Memory Nodes: N/A
+    List of Available Memory Nodes, 1 total:
+    0
+    Memory Limit: Unlimited
+    Memory Soft Limit: 0.00K
+    Memory & Swap Limit: Unlimited
+    Maximum Processes Limit: Unlimited
+```
