@@ -77,6 +77,11 @@ npmLegacySSL(){
    export NODE_OPTIONS=--openssl-legacy-provider
 }
 
+# list all docker images sorted by size
+dimg(){
+docker images --format "{{.Repository}}:{{.Tag}} - {{.Size}}" | awk '{print $NF, $0}' | sort -h
+}
+
 
 alias ngroot='cd /opt/homebrew/var/www'
 alias ngxsta='brew services start nginx'
