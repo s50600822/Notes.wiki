@@ -56,4 +56,5 @@ docker images --format "{{.Repository}}:{{.Tag}} - {{.Size}}" | awk '{print $NF,
 830MB golang:latest - 830MB
 860MB my-go-app:latest - 860MB
 919MB openjdk:10 - 919MB
+1.1GB node:latest - 1.1GB
 ```
