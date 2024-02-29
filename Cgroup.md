@@ -24,3 +24,11 @@ nodev	cgroup2
 
 
 https://bugs.openjdk.org/browse/JDK-8230305
+
+https://kubernetes.io/docs/concepts/architecture/cgroups/
+
+https://github.com/containerd/cgroups
+
+https://github.com/KimMachineGun/automemlimit
+
+https://github.com/google/cadvisor
