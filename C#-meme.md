@@ -1,0 +1,1 @@
+https://github.com/dotnet/sdk/issues/8742
