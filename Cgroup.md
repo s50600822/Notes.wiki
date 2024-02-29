@@ -2,6 +2,13 @@
 
 [Cgroups V2: Before You Jump In](https://www.youtube.com/watch?v=WxZK-UXKvXk)
 
+if your system support cgroupv2, you should see both:
+```bash
+bash-4.4# grep cgroup /proc/filesystems
+nodev	cgroup
+nodev	cgroup2
+```
+
 [systemd core: refuse cgroupv1 unless SYSTEMD_CGROUP_ENABLE_LEGACY_FORCE](https://github.com/systemd/systemd/pull/31442/files)
 
 
