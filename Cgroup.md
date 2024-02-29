@@ -32,3 +32,5 @@ https://github.com/containerd/cgroups
 https://github.com/KimMachineGun/automemlimit
 
 https://github.com/google/cadvisor
+
+https://github.com/kubernetes/kubernetes/tree/master/vendor/github.com/containerd/cgroups
