@@ -1,3 +1,8 @@
+## K8S
+https://cloud.google.com/blog/products/containers-kubernetes/kubernetes-best-practices-resource-requests-and-limits
+<img width="818" alt="Screenshot 2024-03-01 at 5 53 19 am" src="https://github.com/s50600822/Notes/assets/5586453/ebb6497b-b8c8-46aa-ba75-bb3f6641fd49">
+Kubernetes itself does not throttle containers directly, it relies on the underlying Linux kernel mechanisms to enforce CPU limits (cgroup). Application developers should be mindful of CPU limits and design their applications to handle resource constraints gracefully, utilizing mechanisms like liveness probes to maintain container health and performance.
+
 ## The job description:
 
 ... blah blah.. exp... data structure, algorithm ...blah blah...
