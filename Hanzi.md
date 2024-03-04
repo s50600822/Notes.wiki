@@ -244,6 +244,10 @@ People prob had to learn the alphabet aside from Chinese characters for pinyin. 
 For example 'c' sounds like 't' instead. Makes it inconvenient later to learn popular languages like English(even Spanish only partially do 'th')
 
 ----
+Indexing, Sorting
+When you have a list of words, it's almost impossible to find if a certain value is there with human senses. You can't sort and jump the way alphabet languages behave. You'll know the words when you see them, however it's extremely difficult to jump to its proximity among other words. There are ways to index Chinese chars but none would be effective at this.
+
+----
 ### How often anyone would need to express these objects: 
 
 The description could have been composed by other common words instead...
@@ -295,7 +299,7 @@ https://www.purpleculture.net/dictionary-details/?word=%E9%BE%98 - three dragons
 
 -----
 
-Unnecessary variation: the same word, same sound, and same meanings don't cause confusion, due to context. The semantic are almost the same which makes the design quite retarded.
+Unnecessary variation: the same word, same sound, and same meanings don't cause confusion, due to context. The semantic are almost the same.
 
 | Character   | pinyin      | vn          | eng          |
 | ----------- | ----------- | ----------- | ----------- |
