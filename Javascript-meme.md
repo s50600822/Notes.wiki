@@ -4,9 +4,15 @@ if (0 == "0") {
   console.log("true!");
 }
 
+console.log(0 == "0"); //true
+
 if ("") {
   console.log("false!");
 }
+
+console.log(""); //empty
+
+console.log([] == false); // true
 
 console.log(++[[]][+[]]+[+[]]) // 10
 ```
