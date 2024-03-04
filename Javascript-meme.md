@@ -1,5 +1,13 @@
 
 ```javascript
+if (0 == "0") {
+  console.log("true!");
+}
+
+if ("") {
+  console.log("false!");
+}
+
 console.log(++[[]][+[]]+[+[]]) // 10
 ```
 
@@ -10,7 +18,6 @@ function f() {
 let a = [f];
 a[0]()
 ```
-
 
 
 ```bash
