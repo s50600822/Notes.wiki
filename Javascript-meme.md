@@ -3,6 +3,14 @@
 console.log(++[[]][+[]]+[+[]]) // 10
 ```
 
+```javascript
+function f() {
+    return this[0];
+}
+let a = [f];
+a[0]()
+```
+
 
 
 ```bash
