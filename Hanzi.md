@@ -247,7 +247,7 @@ For example 'c' sounds like 't' instead. Makes it inconvenient later to learn po
 ### Composition
 
 
-醒(xing sober) may be as related to 日 (day) and 生(life) as Understand relates to "under" or "stand". However, in alphabet language, you have virtually limitless space to perform composition, eg: Pneumonoultramicroscopicsilicovolcanoconiosis 
+醒(xing sober) may be as related to 日 (day) and 生(life) as "understand" relates to "under" or "stand". However, in alphabet language, you have virtually limitless space to perform composition, eg: Pneumonoultramicroscopicsilicovolcanoconiosis 
 Whether in Chinese, it gets more and more difficult as you try to shove more characters into one while trying to keep the parts recognizable, eg: 雾(mist)/繁(rich) - it's nowhere near the characters with the most number of strokes however it's quite annoying trying to keep the parts in shapes. On the computer, you can't scan them mentally partially like alphabet composition where you can mentally discard the prefixes as you pass through them. 
 
 
