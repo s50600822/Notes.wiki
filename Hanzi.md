@@ -239,12 +239,17 @@ https://nguvandhag.wordpress.com/2011/11/23/lu%E1%BA%ADn-ng%E1%BB%AF-kh%E1%BB%95
 
 ## Bad design:
 
+
 ### Alphabet
+
 People prob had to learn the alphabet aside from Chinese characters for pinyin. Why differ in the pronunciation?
 For example 'c' sounds like 't' instead. Makes it inconvenient later to learn popular languages like English(even Spanish only partially do 'th')
+
 ---
 
 ### Annoying characters: 
+
+
 Characters with many strokes are not necessarily the most annoying, though likely.
 The most annoying of them come from the fact that the components are really hard to squeeze into one:
 
