@@ -86,6 +86,9 @@ docker images --format "{{.Repository}}:{{.Tag}} - {{.Size}}" | awk '{print $NF,
 alias ngroot='cd /opt/homebrew/var/www'
 alias ngxsta='brew services start nginx'
 alias ngxsto='brew services stop nginx'
+
+export GOPATH=$HOME/go
+export PATH="$GOPATH/bin:$PATH"
 ```
 
 
