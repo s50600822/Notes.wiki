@@ -15,3 +15,10 @@ time format
 	fmt.Println(t.Format("Jan 2nd 2006"))
 	fmt.Println(t.Format(time.Kitchen))
 ```
+
+
+profile
+```
+export GOPATH=$HOME/go
+export PATH="$GOPATH/bin:$PATH"
+```
