@@ -181,3 +181,8 @@ optional arguments:
   --transaction-duration-ms TRANSACTION-DURATION
                          The max age of each transaction. The commitTransaction will be called after this this time has elapsed. Transactions are only enabled if this value is positive. (default: 0)
 ```
+
+
+### Perf
+
+https://blog.allegro.tech/2024/03/kafka-performance-analysis.html
