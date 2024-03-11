@@ -1,5 +1,8 @@
 
 ```
+alias algo='cd dev/code/s50600822/Notes/interview_prep/algorithm/java/ide_handicapped'
+
+
 alias jn='jx ns'
 alias jnc='jx ns conductor'
 alias jns='jx ns streamtech'
