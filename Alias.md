@@ -1,6 +1,6 @@
 
 ```
-alias algo='cd dev/code/s50600822/Notes/interview_prep/algorithm/java/ide_handicapped'
+alias algo='cd /Users/hoaphan/dev/code/s50600822/Notes/interview_prep/algorithm/java/ide_handicapped'
 
 
 alias jn='jx ns'
