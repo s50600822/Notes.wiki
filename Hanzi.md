@@ -260,6 +260,7 @@ The most annoying of them come from the fact that the components are really hard
 
 ----
 ### Composition
+It does not scale well
 | hanzi       | eng          |
 | ----------- | -----------  |
 | 多元不饱和脂肪酸(duō yuán bù bǎo hé zhī fáng suān) | polyunsaturated fatty acid |  
