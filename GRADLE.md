@@ -82,3 +82,12 @@ JAVA_TOOL_OPTIONS="$JAVA_TOOL_OPTIONS -verbose"
 $JAVA_OPTS="$JAVA_OPTS -verbose "
 $GRADLE_OPTS="$GRADLE_OPTS -verbose "
 ```
+
+
+<img width="2133" alt="Screenshot 2023-09-23 at 6 58 32 pm" src="https://github.com/s50600822/Notes/assets/5586453/bbecf334-ff48-4b91-9ae8-9f28398c04b7">
+
+<img width="2141" alt="Screenshot 2023-09-23 at 6 57 30 pm" src="https://github.com/s50600822/Notes/assets/5586453/d2f4e035-e871-46ce-9b1a-7a4e6b777ab7">
+
+<img width="2098" alt="Screenshot 2023-09-23 at 6 50 04 pm" src="https://github.com/s50600822/Notes/assets/5586453/6155f692-25f5-4f6a-962c-2741dd9254d5">
+
+<img width="2034" alt="Screenshot 2023-09-23 at 6 48 25 pm" src="https://github.com/s50600822/Notes/assets/5586453/aaed9797-0f62-4330-bddd-b2a9ca1a572c">
