@@ -92,6 +92,19 @@ alias ngxsto='brew services stop nginx'
 
 export GOPATH=$HOME/go
 export PATH="$GOPATH/bin:$PATH"
+
+
+dirname__dash2underscore() {
+# rename dirs like a-b-c in current dir to a_b_c    
+  for dir in */; do
+    # Check if the directory name contains '-'
+    if [[ $dir == *-* ]]; then
+      # Replace '-' with '_' in the directory name
+      new_dir=$(echo "$dir" | tr '-' '_')
+      mv -v "$dir" "$new_dir"
+    fi
+  done
+}
 ```
 
 
