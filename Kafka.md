@@ -183,6 +183,15 @@ optional arguments:
 ```
 
 
+### Docker
+
+```bash
+#brew install confluentinc/tap/cli
+#confluent local kafka start
+confluentinc/confluent-local:7.6.0
+```
+
+
 ### Perf
 
 https://blog.allegro.tech/2024/03/kafka-performance-analysis.html
