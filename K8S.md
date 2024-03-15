@@ -13,3 +13,6 @@ https://github.com/kubernetes/kubernetes/blob/master/pkg/kubelet/kuberuntime/kub
 		return true, err.Error(), kubecontainer.ErrCrashLoopBackOff
 	}
 ```
+
+
+https://www.reddit.com/r/kubernetes/comments/1be15b8/helm_templating_language_was_a_mistake_90_of_helm/
