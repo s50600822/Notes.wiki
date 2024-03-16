@@ -71,3 +71,8 @@ Operating System Metrics:
     Memory & Swap Limit: Unlimited
     Maximum Processes Limit: Unlimited
 ```
+
+
+### Memes
+
+https://docs.oracle.com/javase/9/docs/api///java/util/Map.html#of--
