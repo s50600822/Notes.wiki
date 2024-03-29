@@ -219,6 +219,9 @@ https://nguvandhag.wordpress.com/2011/11/23/lu%E1%BA%ADn-ng%E1%BB%AF-kh%E1%BB%95
 未 wèi 
 末 mò
 
+失  shī
+朱  zhū
+
 幸 xìng 
 辛 xīn 
 
