@@ -261,6 +261,7 @@ The most annoying of them come from the fact that the components are really hard
 
 慮
 
+囊 (锦囊)
 ----
 ### Composition
 It does not scale well
