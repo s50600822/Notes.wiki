@@ -1,3 +1,6 @@
+https://central.sonatype.com/artifact/org.springframework.boot/spring-boot-starter-parent/2.6.7?smo=true
+
+
 https://docs.spring.io/spring-boot/docs/current/reference/html/appendix-dependency-versions.html
 
 https://github.com/spring-projects/spring-framework/blob/main/spring-core/src/main/java/org/springframework/core/env/SystemEnvironmentPropertySource.java
