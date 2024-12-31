@@ -9,6 +9,8 @@ https://developer.confluent.io/learn/kraft/
 ### KRaft
 
 https://www.youtube.com/watch?v=6YL0L4lb9iM
+<img width="1261" alt="Screenshot 2025-01-01 at 10 45 41 am" src="https://github.com/user-attachments/assets/d735a715-fb63-4a5e-a854-08837df9c32f" />
+
 
 #### RAF
 
