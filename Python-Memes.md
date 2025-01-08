@@ -1,3 +1,5 @@
+[Why is hash(-1) == hash(-2) in Python](https://omairmajid.com/posts/2021-07-16-why-is-hash-in-python/)
+
 
 ```
 python3 -c "import platform; print(platform.python_implementation())"
