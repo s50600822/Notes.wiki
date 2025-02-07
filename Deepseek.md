@@ -1,3 +1,5 @@
+https://github.com/deepseek-ai/DeepSeek-V3/blob/main/DeepSeek_V3.pdf
+
 <img width="859" alt="Screenshot 2025-02-03 at 10 55 38 pm" src="https://github.com/user-attachments/assets/ab37040d-0aa6-4155-82bc-b2e623e1128d" />
 
 
