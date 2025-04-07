@@ -6,7 +6,7 @@ Retarded illiterate dick-riders who would prob suggest we switch to using imperi
 ### Regarding bad design of Hanzi/Kanji/Hanja
 - The characters does not record the sound
 - The object described changed overtime
-- Words are used in context - which show how low IQ the design was
+- Words are used in context - which shows how low-IQ the design is
 - Ability to index - attempt was made multiple times, not at all effective
 - Ability to compose and extend is next to nothing
 
