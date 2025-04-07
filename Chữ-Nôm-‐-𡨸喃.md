@@ -1,1 +1,12 @@
 # 𡨸喃
+
+### Regarding those who want to bring it back as the 
+Retarded illiterate dick riders who would prob suggest we switch to using imperial metric or 110V powerline so we could be like the USA.
+
+### Regarding bad design of Hanzi/Kanji/Hanja
+- The characters does not record the sound
+- The object described changed overtime
+- Words are used in context - which show how low IQ the design was
+- Ability to index - attempt was made multiple times, not at all effective
+- Ability to compose and extend is next to nothing
+
