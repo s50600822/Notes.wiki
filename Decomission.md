@@ -25,3 +25,7 @@ However, if you do not hold an official service, you will still need to organize
 | Netherlands     | 3,300–8,300             | 3,550–7,900           | 6,850–16,200          | Similar to Belgium; non-resident access challenging. |
 | Luxembourg     | 3,300–8,300             | 3,750–8,400           | 7,050–16,700          | Similar to Belgium/Netherlands; least accessible for non-residents. |
 | Switzerland    | 16,500–24,750           | 3,550–7,900           | 20,050–32,650         | Most accessible for non-residents, but significantly more expensive. |
+
+
+
+http://dignitas.ch/index.php?option=com_content&view=article&id=20&Itemid=60&lang=en
