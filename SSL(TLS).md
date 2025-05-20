@@ -190,6 +190,8 @@ kotlin
 https://www.cloudflare.com/en-au/learning/ssl/what-is-sni/
 https://aws.amazon.com/blogs/aws/new-application-load-balancer-sni/
 https://aws.amazon.com/blogs/security/how-to-help-achieve-mobile-app-transport-security-compliance-by-using-amazon-cloudfront-and-aws-certificate-manager/
+https://www.reddit.com/r/australia/comments/17u64fp/why_doesnt_the_bureau_of_meteorology_website_use/
+
 
 ### BOZOS
 www.bom.gov.au  
