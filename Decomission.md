@@ -14,3 +14,14 @@ However, if you do not hold an official service, you will still need to organize
 [Selling On Morgate](https://www.ljhooker.com.au/blog/a-guide-to-selling-a-house-with-a-mortgage)
 
 [Super Deathbenefitpaymentstoforeignresidents](https://www.ato.gov.au/Super/APRA-regulated-funds/Paying-benefits/Paying-superannuation-death-benefits/#Deathbenefitpaymentstoforeignresidents)
+
+
+
+| **Location**   | **Procedure Cost (AUD)** | **Travel Cost (AUD)** | **Total Cost (AUD)** | **Key Notes** |
+|-----------------|--------------------------|-----------------------|-----------------------|---------------|
+| Colombia       | 1,500–4,500             | 3,410–6,800           | 4,910–11,300          | Cheapest, but access for non-residents is uncertain; language and safety concerns. |
+| Canada         | 2,200–5,500             | 3,750–6,500           | 5,950–12,000          | Affordable, but non-resident access is complex; 90-day waiting period for non-terminal cases. |
+| Belgium        | 3,300–8,300             | 3,550–7,900           | 6,850–16,200          | Moderate cost, but non-resident access is limited; language barriers possible. |
+| Netherlands     | 3,300–8,300             | 3,550–7,900           | 6,850–16,200          | Similar to Belgium; non-resident access challenging. |
+| Luxembourg     | 3,300–8,300             | 3,750–8,400           | 7,050–16,700          | Similar to Belgium/Netherlands; least accessible for non-residents. |
+| Switzerland    | 16,500–24,750           | 3,550–7,900           | 20,050–32,650         | Most accessible for non-residents, but significantly more expensive. |
