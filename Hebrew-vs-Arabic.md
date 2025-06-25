@@ -20,7 +20,13 @@ Arabic Letter | Sound | Hebrew Letter | Notes
 م (mīm) | /m/ | מ (mem) | Both /m/
 ن (nūn) | /n/ | נ (nun) | Both /n/
 ه (hāʾ) | /h/ | ה (he) | Both /h/
-
+و (wāw) | /w/ | ו (vav) | Both originally /w/; modern Hebrew uses /v/
+ي (yāʾ) | /j/ | י (yod) | Both /j/ (like "y" in "yes")
+ذ (dhāl) | /ð/ | No exact match | Sometimes approximated with ז or ד
+غ (ghayn) | /ɣ/ | No modern match | Sometimes compared to ר or ע in ancient Hebrew
+ث (thāʾ) | /θ/ | No exact match | Sometimes approximated with ת or ס
+ظ (ẓāʾ) | /ðˤ/ | No match | No pharyngealized sounds in Hebrew
+ض (ḍād) | /dˤ/ | No exact match | No emphatic counterpart in Hebrew
 
 ----
 
@@ -45,11 +51,4 @@ To go | הָלַךְ (halakh) | ذَهَبَ (dhahaba) | Not the same root, but 
 
 
 
-و (wāw) | /w/ | ו (vav) | Both originally /w/; modern Hebrew uses /v/
-ي (yāʾ) | /j/ | י (yod) | Both /j/ (like "y" in "yes")
-ذ (dhāl) | /ð/ | No exact match | Sometimes approximated with ז or ד
-غ (ghayn) | /ɣ/ | No modern match | Sometimes compared to ר or ע in ancient Hebrew
-ث (thāʾ) | /θ/ | No exact match | Sometimes approximated with ת or ס
-ظ (ẓāʾ) | /ðˤ/ | No match | No pharyngealized sounds in Hebrew
-ض (ḍād) | /dˤ/ | No exact match | No emphatic counterpart in Hebrew
 
