@@ -45,9 +45,7 @@ House | בַּיִת (bayit) | بَيْت (bayt) | Almost exact; used in Arabic 
 Hand | יָד (yad) | يَد (yad) | Completely identical
 Son | בֵּן (ben) | اِبْن (ibn) | Same root B-N — difference in vowel prefix
 To write | כָּתַב (katav) | كَتَبَ (kataba) | Same root K-T-B — core Semitic verb
-To speak | דִּבֵּר (diber) | تَكَلَّمَ (takallama) | Both use root K-L-M
 To eat | אָכַל (akhal) | أَكَلَ (akala) | Almost identical — root ʾ-K-L
-To go | הָלַךְ (halakh) | ذَهَبَ (dhahaba) | Not the same root, but used similarly
 
 
 
