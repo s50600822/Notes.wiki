@@ -20,6 +20,31 @@ Arabic Letter | Sound | Hebrew Letter | Notes
 م (mīm) | /m/ | מ (mem) | Both /m/
 ن (nūn) | /n/ | נ (nun) | Both /n/
 ه (hāʾ) | /h/ | ה (he) | Both /h/
+
+
+----
+
+
+English | Hebrew (עברית) | Arabic (العربية) | Notes
+-- | -- | -- | --
+Peace | שָׁלוֹם (shalom) | سَلَام (salām) | Same root: Š-L-M — peace, completeness
+God | אֱלֹהִים (Elohim) | اللّٰه (Allah) | Both from root ʾ-L-H (god, deity)
+Day | יוֹם (yom) | يَوْم (yawm) | Nearly identical
+Book | סֵפֶר (sefer) | سِفْر (sifr) | Especially in classical/archaic Arabic
+Name | שֵׁם (shem) | اِسْم (ism) | Same meaning, slight consonant shift
+Heart | לֵב (lev) | قَلْب (qalb) | Similar root L-B; consonants evolved
+Father | אָב (av) | أَب (ʾab) | Nearly identical
+Mother | אֵם (em) | أُمّ (ʾumm) | Same root ʾ-M-M
+House | בַּיִת (bayit) | بَيْت (bayt) | Almost exact; used in Arabic poetry too
+Hand | יָד (yad) | يَد (yad) | Completely identical
+Son | בֵּן (ben) | اِبْن (ibn) | Same root B-N — difference in vowel prefix
+To write | כָּתַב (katav) | كَتَبَ (kataba) | Same root K-T-B — core Semitic verb
+To speak | דִּבֵּר (diber) | تَكَلَّمَ (takallama) | Both use root K-L-M
+To eat | אָכַל (akhal) | أَكَلَ (akala) | Almost identical — root ʾ-K-L
+To go | הָלַךְ (halakh) | ذَهَبَ (dhahaba) | Not the same root, but used similarly
+
+
+
 و (wāw) | /w/ | ו (vav) | Both originally /w/; modern Hebrew uses /v/
 ي (yāʾ) | /j/ | י (yod) | Both /j/ (like "y" in "yes")
 ذ (dhāl) | /ð/ | No exact match | Sometimes approximated with ז or ד
